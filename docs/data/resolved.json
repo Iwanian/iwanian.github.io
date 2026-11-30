@@ -1,5 +1,5 @@
 {
- "t": "2026-11-28T02:26:04.633Z",
+ "t": "2026-11-30T02:47:41.408Z",
  "links": {
   "https://github.com/hiddify/hiddify-app/releases": [
    {
@@ -62133,9 +62133,9 @@
     "plat": "windows",
     "arch": "",
     "fmt": "installer",
-    "href": "https://z3d9.com/6ays8gw3vw/X-VPN_79.1.1_6533_213594dab_2026-11-20-10-11-16.exe",
-    "name": "X-VPN_79.1.1_6533_213594dab_2026-11-20-10-11-16.exe",
-    "ver": "79.1.1"
+    "href": "https://z3d9.com/6ays8gw3vw/X-VPN_79.2.0_6558_29b844397_2026-11-27-13-18-53.exe",
+    "name": "X-VPN_79.2.0_6558_29b844397_2026-11-27-13-18-53.exe",
+    "ver": "79.2.0"
    }
   ],
   "https://xvpn.io/fa/download/vpn-mac?isAutoDownload=true&os=mac": [
@@ -62144,9 +62144,9 @@
     "plat": "macos",
     "arch": "arm64",
     "fmt": "dmg",
-    "href": "https://z3d9.com/6ays8gw3vw/X-VPN_78.3.1_6441_844da841c_arm64_2026-11-04-09-05-52.dmg",
-    "name": "X-VPN_78.3.1_6441_844da841c_arm64_2026-11-04-09-05-52.dmg",
-    "ver": "78.3.1"
+    "href": "https://z3d9.com/6ays8gw3vw/X-VPN_78.3.2_6554_1c60ca713_arm64_2026-11-27-12-35-16.dmg",
+    "name": "X-VPN_78.3.2_6554_1c60ca713_arm64_2026-11-27-12-35-16.dmg",
+    "ver": "78.3.2"
    }
   ],
   "https://z3d9.com/6ays8gw3vw/X-VPN_77.5.4_5765_0c8712af_2026-07-10-10-15-05.dmg": [

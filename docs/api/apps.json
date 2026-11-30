@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-28T02:26:04.633Z",
+ "generated": "2026-11-30T02:47:41.408Z",
  "site": "https://iwanian.github.io/",
  "count": 25,
  "apps": [
@@ -2164,7 +2164,7 @@
    "homepage": "",
    "guide_url": "",
    "guide_steps": [],
-   "version": "79.1.1",
+   "version": "79.2.0",
    "published": "",
    "downloads": [
     {
@@ -2199,9 +2199,9 @@
      "format": "installer",
      "kind": "file",
      "store": "",
-     "url": "https://z3d9.com/6ays8gw3vw/X-VPN_79.1.1_6533_213594dab_2026-11-20-10-11-16.exe",
-     "name": "X-VPN_79.1.1_6533_213594dab_2026-11-20-10-11-16.exe",
-     "version": "79.1.1",
+     "url": "https://z3d9.com/6ays8gw3vw/X-VPN_79.2.0_6558_29b844397_2026-11-27-13-18-53.exe",
+     "name": "X-VPN_79.2.0_6558_29b844397_2026-11-27-13-18-53.exe",
+     "version": "79.2.0",
      "prerelease": false,
      "size": 0,
      "published": ""
@@ -2225,9 +2225,9 @@
      "format": "dmg",
      "kind": "file",
      "store": "",
-     "url": "https://z3d9.com/6ays8gw3vw/X-VPN_78.3.1_6441_844da841c_arm64_2026-11-04-09-05-52.dmg",
-     "name": "X-VPN_78.3.1_6441_844da841c_arm64_2026-11-04-09-05-52.dmg",
-     "version": "78.3.1",
+     "url": "https://z3d9.com/6ays8gw3vw/X-VPN_78.3.2_6554_1c60ca713_arm64_2026-11-27-12-35-16.dmg",
+     "name": "X-VPN_78.3.2_6554_1c60ca713_arm64_2026-11-27-12-35-16.dmg",
+     "version": "78.3.2",
      "prerelease": false,
      "size": 0,
      "published": ""

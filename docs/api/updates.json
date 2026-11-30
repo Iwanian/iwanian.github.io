@@ -1,7 +1,16 @@
 {
- "generated": "2026-11-28T02:26:04.633Z",
- "seq": 190,
+ "generated": "2026-11-30T02:47:41.408Z",
+ "seq": 191,
  "updates": [
+  {
+   "app": "a2ag89w",
+   "name": "X VPN",
+   "type": "update",
+   "version": "79.2.0",
+   "previous": "79.1.1",
+   "t": "2026-11-30T02:47:41.408Z",
+   "id": 191
+  },
   {
    "app": "singbox",
    "name": "sing-box",
@@ -892,15 +901,6 @@
    "previous": "",
    "t": "2026-10-15T22:00:00.116Z",
    "id": 92
-  },
-  {
-   "app": "a93y0iy",
-   "name": "BD NET VPN",
-   "type": "new",
-   "version": "",
-   "previous": "",
-   "t": "2026-10-15T22:00:00.116Z",
-   "id": 91
   }
  ]
 }
