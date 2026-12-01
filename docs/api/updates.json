@@ -1,7 +1,25 @@
 {
- "generated": "2026-11-30T12:23:40.695Z",
- "seq": 192,
+ "generated": "2026-12-01T19:56:35.497Z",
+ "seq": 194,
  "updates": [
+  {
+   "app": "singbox",
+   "name": "sing-box",
+   "type": "update",
+   "version": "v1.14.7",
+   "previous": "v1.14.6",
+   "t": "2026-12-01T19:56:35.497Z",
+   "id": 194
+  },
+  {
+   "app": "ab128fb",
+   "name": "LANTERN",
+   "type": "update",
+   "version": "v11.0.0",
+   "previous": "v11.0.0",
+   "t": "2026-12-01T19:56:35.497Z",
+   "id": 193
+  },
   {
    "app": "a2ag89w",
    "name": "X VPN",
@@ -883,24 +901,6 @@
    "previous": "",
    "t": "2026-10-15T22:00:00.116Z",
    "id": 95
-  },
-  {
-   "app": "a3cfhiw",
-   "name": "OTTER VPN",
-   "type": "new",
-   "version": "",
-   "previous": "",
-   "t": "2026-10-15T22:00:00.116Z",
-   "id": 94
-  },
-  {
-   "app": "ab128fb",
-   "name": "LANTERN",
-   "type": "new",
-   "version": "v10.0.3-beta-4",
-   "previous": "",
-   "t": "2026-10-15T22:00:00.116Z",
-   "id": 93
   }
  ]
 }
