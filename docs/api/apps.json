@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-01T19:56:35.497Z",
+ "generated": "2026-12-04T18:00:09.194Z",
  "site": "https://iwanian.github.io/",
  "count": 25,
  "apps": [
@@ -20,7 +20,7 @@
     "اگر وصل نشد، حالت اتصال (پراکسی یا VPN) را عوض کنید."
    ],
    "version": "v5.9.15",
-   "published": "2026-11-19T07:44:59Z",
+   "published": "2026-12-04T15:35:50Z",
    "downloads": [
     {
      "platform": "android",
@@ -112,6 +112,19 @@
      "prerelease": false,
      "size": 0,
      "published": ""
+    },
+    {
+     "platform": "windows",
+     "arch": "",
+     "format": "installer",
+     "kind": "file",
+     "store": "",
+     "url": "https://github.com/hiddify/hiddify-app/releases/download/draft/Hiddify.exe",
+     "name": "Hiddify.exe",
+     "version": "draft",
+     "prerelease": true,
+     "size": 110592,
+     "published": "2026-12-04T15:35:50Z"
     },
     {
      "platform": "windows",
@@ -402,8 +415,8 @@
     "در نوار پایین، System proxy را روی «Set system proxy» بگذارید.",
     "برای حالت VPN، Enable Tun را روشن کنید (نیاز به اجرا با دسترسی ادمین)."
    ],
-   "version": "8.0.2",
-   "published": "2026-11-27T02:12:24Z",
+   "version": "8.0.3",
+   "published": "2026-12-04T09:50:24Z",
    "downloads": [
     {
      "platform": "windows",
@@ -411,12 +424,12 @@
      "format": "installer",
      "kind": "file",
      "store": "",
-     "url": "https://github.com/2dust/v2rayN/releases/download/8.0.2/v2rayN-windows-86-desktop.exe",
+     "url": "https://github.com/2dust/v2rayN/releases/download/8.0.3/v2rayN-windows-86-desktop.exe",
      "name": "v2rayN-windows-86-desktop.exe",
-     "version": "8.0.2",
+     "version": "8.0.3",
      "prerelease": true,
-     "size": 118712591,
-     "published": "2026-11-27T02:12:24Z"
+     "size": 119271759,
+     "published": "2026-12-04T09:50:24Z"
     },
     {
      "platform": "windows",
@@ -450,12 +463,12 @@
      "format": "installer",
      "kind": "file",
      "store": "",
-     "url": "https://github.com/2dust/v2rayN/releases/download/8.0.2/v2rayN-windows-arm64-desktop.exe",
+     "url": "https://github.com/2dust/v2rayN/releases/download/8.0.3/v2rayN-windows-arm64-desktop.exe",
      "name": "v2rayN-windows-arm64-desktop.exe",
-     "version": "8.0.2",
+     "version": "8.0.3",
      "prerelease": true,
-     "size": 120438685,
-     "published": "2026-11-27T02:12:24Z"
+     "size": 121084539,
+     "published": "2026-12-04T09:50:24Z"
     },
     {
      "platform": "windows",
@@ -476,12 +489,12 @@
      "format": "installer",
      "kind": "file",
      "store": "",
-     "url": "https://github.com/2dust/v2rayN/releases/download/8.0.2/v2rayN-windows-64-desktop.exe",
+     "url": "https://github.com/2dust/v2rayN/releases/download/8.0.3/v2rayN-windows-64-desktop.exe",
      "name": "v2rayN-windows-64-desktop.exe",
-     "version": "8.0.2",
+     "version": "8.0.3",
      "prerelease": true,
-     "size": 128206591,
-     "published": "2026-11-27T02:12:24Z"
+     "size": 128897495,
+     "published": "2026-12-04T09:50:24Z"
     },
     {
      "platform": "macos",
@@ -554,12 +567,12 @@
      "format": "archive",
      "kind": "file",
      "store": "",
-     "url": "https://github.com/2dust/v2rayN/releases/download/8.0.2/v2rayN-linux-loong64-WebAPI-update.zip",
+     "url": "https://github.com/2dust/v2rayN/releases/download/8.0.3/v2rayN-linux-loong64-WebAPI-update.zip",
      "name": "v2rayN-linux-loong64-WebAPI-update.zip",
-     "version": "8.0.2",
+     "version": "8.0.3",
      "prerelease": true,
-     "size": 44749447,
-     "published": "2026-11-27T02:12:24Z"
+     "size": 43975206,
+     "published": "2026-12-04T09:50:24Z"
     },
     {
      "platform": "linux",
@@ -2199,8 +2212,8 @@
      "format": "installer",
      "kind": "file",
      "store": "",
-     "url": "https://z3d9.com/6ays8gw3vw/X-VPN_79.2.0_6559_c358f8b3d_2026-11-30-06-36-02.exe",
-     "name": "X-VPN_79.2.0_6559_c358f8b3d_2026-11-30-06-36-02.exe",
+     "url": "https://z3d9.com/6ays8gw3vw/X-VPN_79.2.0_6574_2be65d177d_2026-12-04-10-51-46.exe",
+     "name": "X-VPN_79.2.0_6574_2be65d177d_2026-12-04-10-51-46.exe",
      "version": "79.2.0",
      "prerelease": false,
      "size": 0,
