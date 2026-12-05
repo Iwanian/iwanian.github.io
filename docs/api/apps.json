@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-05T08:28:51.047Z",
+ "generated": "2026-12-05T23:20:32.424Z",
  "site": "https://iwanian.github.io/",
  "count": 25,
  "apps": [
@@ -20,7 +20,7 @@
     "اگر وصل نشد، حالت اتصال (پراکسی یا VPN) را عوض کنید."
    ],
    "version": "v5.9.15",
-   "published": "2026-12-04T15:35:50Z",
+   "published": "2026-12-05T23:12:35Z",
    "downloads": [
     {
      "platform": "android",
@@ -123,8 +123,8 @@
      "name": "Hiddify.exe",
      "version": "draft",
      "prerelease": true,
-     "size": 110592,
-     "published": "2026-12-04T15:35:50Z"
+     "size": 110080,
+     "published": "2026-12-05T23:12:35Z"
     },
     {
      "platform": "windows",
