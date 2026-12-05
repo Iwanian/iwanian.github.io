@@ -1,7 +1,16 @@
 {
- "generated": "2026-12-04T18:00:09.194Z",
- "seq": 197,
+ "generated": "2026-12-05T08:28:51.047Z",
+ "seq": 198,
  "updates": [
+  {
+   "app": "a2ag89w",
+   "name": "X VPN",
+   "type": "update",
+   "version": "79.2.0",
+   "previous": "79.2.0",
+   "t": "2026-12-05T08:28:51.047Z",
+   "id": 198
+  },
   {
    "app": "hiddify",
    "name": "Hiddify",
@@ -892,15 +901,6 @@
    "previous": "",
    "t": "2026-10-15T22:00:00.116Z",
    "id": 99
-  },
-  {
-   "app": "tor",
-   "name": "Tor Browser",
-   "type": "update",
-   "version": "",
-   "previous": "",
-   "t": "2026-10-15T22:00:00.116Z",
-   "id": 98
   }
  ]
 }

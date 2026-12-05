@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04T18:00:09.194Z",
+ "generated": "2026-12-05T08:28:51.047Z",
  "site": "https://iwanian.github.io/",
  "count": 25,
  "apps": [
@@ -2238,9 +2238,9 @@
      "format": "dmg",
      "kind": "file",
      "store": "",
-     "url": "https://z3d9.com/6ays8gw3vw/X-VPN_78.3.2_6560_13472d45d_arm64_2026-11-30-06-47-35.dmg",
-     "name": "X-VPN_78.3.2_6560_13472d45d_arm64_2026-11-30-06-47-35.dmg",
-     "version": "78.3.2",
+     "url": "https://z3d9.com/6ays8gw3vw/X-VPN_78.3.3_6573_877cbc195_arm64_2026-12-04-10-38-57.dmg",
+     "name": "X-VPN_78.3.3_6573_877cbc195_arm64_2026-12-04-10-38-57.dmg",
+     "version": "78.3.3",
      "prerelease": false,
      "size": 0,
      "published": ""
