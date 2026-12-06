@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-05T23:20:32.424Z",
+ "generated": "2026-12-06T04:05:53.013Z",
  "site": "https://iwanian.github.io/",
  "count": 25,
  "apps": [
@@ -20,7 +20,7 @@
     "اگر وصل نشد، حالت اتصال (پراکسی یا VPN) را عوض کنید."
    ],
    "version": "v5.9.15",
-   "published": "2026-12-05T23:12:35Z",
+   "published": "2026-12-06T00:04:23Z",
    "downloads": [
     {
      "platform": "android",
@@ -124,7 +124,7 @@
      "version": "draft",
      "prerelease": true,
      "size": 110080,
-     "published": "2026-12-05T23:12:35Z"
+     "published": "2026-12-06T00:04:23Z"
     },
     {
      "platform": "windows",

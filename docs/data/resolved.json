@@ -1,7 +1,63 @@
 {
- "t": "2026-12-05T23:20:32.424Z",
+ "t": "2026-12-06T04:05:53.013Z",
  "links": {
   "https://github.com/hiddify/hiddify-app/releases": [
+   {
+    "kind": "asset",
+    "src": "hiddify/hiddify-app",
+    "ri": 0,
+    "plat": "android",
+    "arch": "arm64",
+    "fmt": "apk",
+    "href": "https://github.com/hiddify/hiddify-app/releases/download/draft/Hiddify-Android-arm64.apk",
+    "name": "Hiddify-Android-arm64.apk",
+    "size": 69098634,
+    "tag": "draft",
+    "pre": true,
+    "date": "2026-12-06T00:04:23Z"
+   },
+   {
+    "kind": "asset",
+    "src": "hiddify/hiddify-app",
+    "ri": 0,
+    "plat": "android",
+    "arch": "",
+    "fmt": "apk",
+    "href": "https://github.com/hiddify/hiddify-app/releases/download/draft/Hiddify-Android-arm7.apk",
+    "name": "Hiddify-Android-arm7.apk",
+    "size": 67537414,
+    "tag": "draft",
+    "pre": true,
+    "date": "2026-12-06T00:04:23Z"
+   },
+   {
+    "kind": "asset",
+    "src": "hiddify/hiddify-app",
+    "ri": 0,
+    "plat": "android",
+    "arch": "universal",
+    "fmt": "apk",
+    "href": "https://github.com/hiddify/hiddify-app/releases/download/draft/Hiddify-Android-universal.apk",
+    "name": "Hiddify-Android-universal.apk",
+    "size": 196122386,
+    "tag": "draft",
+    "pre": true,
+    "date": "2026-12-06T00:04:23Z"
+   },
+   {
+    "kind": "asset",
+    "src": "hiddify/hiddify-app",
+    "ri": 0,
+    "plat": "android",
+    "arch": "x64",
+    "fmt": "apk",
+    "href": "https://github.com/hiddify/hiddify-app/releases/download/draft/Hiddify-Android-x86_64.apk",
+    "name": "Hiddify-Android-x86_64.apk",
+    "size": 72409380,
+    "tag": "draft",
+    "pre": true,
+    "date": "2026-12-06T00:04:23Z"
+   },
    {
     "kind": "asset",
     "src": "hiddify/hiddify-app",
@@ -11,10 +67,10 @@
     "fmt": "deb",
     "href": "https://github.com/hiddify/hiddify-app/releases/download/draft/Hiddify-Debian-arm64.deb",
     "name": "Hiddify-Debian-arm64.deb",
-    "size": 49768536,
+    "size": 49771064,
     "tag": "draft",
     "pre": true,
-    "date": "2026-12-05T23:12:35Z"
+    "date": "2026-12-06T00:04:23Z"
    },
    {
     "kind": "asset",
@@ -25,10 +81,24 @@
     "fmt": "deb",
     "href": "https://github.com/hiddify/hiddify-app/releases/download/draft/Hiddify-Debian-x64.deb",
     "name": "Hiddify-Debian-x64.deb",
-    "size": 53176322,
+    "size": 53176162,
     "tag": "draft",
     "pre": true,
-    "date": "2026-12-05T23:12:35Z"
+    "date": "2026-12-06T00:04:23Z"
+   },
+   {
+    "kind": "asset",
+    "src": "hiddify/hiddify-app",
+    "ri": 0,
+    "plat": "ios",
+    "arch": "",
+    "fmt": "ipa",
+    "href": "https://github.com/hiddify/hiddify-app/releases/download/draft/Hiddify-iOS.ipa",
+    "name": "Hiddify-iOS.ipa",
+    "size": 122865549,
+    "tag": "draft",
+    "pre": true,
+    "date": "2026-12-06T00:04:23Z"
    },
    {
     "kind": "asset",
@@ -42,7 +112,7 @@
     "size": 64969224,
     "tag": "draft",
     "pre": true,
-    "date": "2026-12-05T23:12:35Z"
+    "date": "2026-12-06T00:04:23Z"
    },
    {
     "kind": "asset",
@@ -53,10 +123,10 @@
     "fmt": "archive",
     "href": "https://github.com/hiddify/hiddify-app/releases/download/draft/Hiddify-Linux-arm64.AppImage.tar.gz",
     "name": "Hiddify-Linux-arm64.AppImage.tar.gz",
-    "size": 64419267,
+    "size": 64418783,
     "tag": "draft",
     "pre": true,
-    "date": "2026-12-05T23:12:35Z"
+    "date": "2026-12-06T00:04:23Z"
    },
    {
     "kind": "asset",
@@ -67,10 +137,10 @@
     "fmt": "appimage",
     "href": "https://github.com/hiddify/hiddify-app/releases/download/draft/Hiddify-Linux-x64.AppImage",
     "name": "Hiddify-Linux-x64.AppImage",
-    "size": 70011384,
+    "size": 70015480,
     "tag": "draft",
     "pre": true,
-    "date": "2026-12-05T23:12:35Z"
+    "date": "2026-12-06T00:04:23Z"
    },
    {
     "kind": "asset",
@@ -81,10 +151,10 @@
     "fmt": "archive",
     "href": "https://github.com/hiddify/hiddify-app/releases/download/draft/Hiddify-Linux-x64.AppImage.tar.gz",
     "name": "Hiddify-Linux-x64.AppImage.tar.gz",
-    "size": 69460922,
+    "size": 69463128,
     "tag": "draft",
     "pre": true,
-    "date": "2026-12-05T23:12:35Z"
+    "date": "2026-12-06T00:04:23Z"
    },
    {
     "kind": "asset",
@@ -95,10 +165,10 @@
     "fmt": "pkg",
     "href": "https://github.com/hiddify/hiddify-app/releases/download/draft/Hiddify-MacOS-Installer.pkg",
     "name": "Hiddify-MacOS-Installer.pkg",
-    "size": 130497165,
+    "size": 130497479,
     "tag": "draft",
     "pre": true,
-    "date": "2026-12-05T23:12:35Z"
+    "date": "2026-12-06T00:04:23Z"
    },
    {
     "kind": "asset",
@@ -109,10 +179,10 @@
     "fmt": "dmg",
     "href": "https://github.com/hiddify/hiddify-app/releases/download/draft/Hiddify-MacOS.dmg",
     "name": "Hiddify-MacOS.dmg",
-    "size": 130103878,
+    "size": 130103759,
     "tag": "draft",
     "pre": true,
-    "date": "2026-12-05T23:12:35Z"
+    "date": "2026-12-06T00:04:23Z"
    },
    {
     "kind": "asset",
@@ -123,10 +193,10 @@
     "fmt": "rpm",
     "href": "https://github.com/hiddify/hiddify-app/releases/download/draft/Hiddify-rpm-arm64.rpm",
     "name": "Hiddify-rpm-arm64.rpm",
-    "size": 63750893,
+    "size": 63751403,
     "tag": "draft",
     "pre": true,
-    "date": "2026-12-05T23:12:35Z"
+    "date": "2026-12-06T00:04:23Z"
    },
    {
     "kind": "asset",
@@ -137,10 +207,10 @@
     "fmt": "rpm",
     "href": "https://github.com/hiddify/hiddify-app/releases/download/draft/Hiddify-rpm-x64.rpm",
     "name": "Hiddify-rpm-x64.rpm",
-    "size": 67326981,
+    "size": 67327107,
     "tag": "draft",
     "pre": true,
-    "date": "2026-12-05T23:12:35Z"
+    "date": "2026-12-06T00:04:23Z"
    },
    {
     "kind": "asset",
@@ -151,10 +221,10 @@
     "fmt": "portable",
     "href": "https://github.com/hiddify/hiddify-app/releases/download/draft/Hiddify-Windows-Portable-x64.zip",
     "name": "Hiddify-Windows-Portable-x64.zip",
-    "size": 67463432,
+    "size": 67466491,
     "tag": "draft",
     "pre": true,
-    "date": "2026-12-05T23:12:35Z"
+    "date": "2026-12-06T00:04:23Z"
    },
    {
     "kind": "asset",
@@ -165,10 +235,10 @@
     "fmt": "installer",
     "href": "https://github.com/hiddify/hiddify-app/releases/download/draft/Hiddify-Windows-Setup-x64.exe",
     "name": "Hiddify-Windows-Setup-x64.exe",
-    "size": 50908256,
+    "size": 50930416,
     "tag": "draft",
     "pre": true,
-    "date": "2026-12-05T23:12:35Z"
+    "date": "2026-12-06T00:04:23Z"
    },
    {
     "kind": "asset",
@@ -179,10 +249,10 @@
     "fmt": "installer",
     "href": "https://github.com/hiddify/hiddify-app/releases/download/draft/Hiddify-Windows-Setup-x64.Msix",
     "name": "Hiddify-Windows-Setup-x64.Msix",
-    "size": 72306293,
+    "size": 72306379,
     "tag": "draft",
     "pre": true,
-    "date": "2026-12-05T23:12:35Z"
+    "date": "2026-12-06T00:04:23Z"
    },
    {
     "kind": "asset",
@@ -196,7 +266,7 @@
     "size": 110080,
     "tag": "draft",
     "pre": true,
-    "date": "2026-12-05T23:12:35Z"
+    "date": "2026-12-06T00:04:23Z"
    },
    {
     "kind": "asset",
@@ -210,7 +280,7 @@
     "size": 141645,
     "tag": "draft",
     "pre": true,
-    "date": "2026-12-05T23:12:35Z"
+    "date": "2026-12-06T00:04:23Z"
    },
    {
     "kind": "asset",
@@ -224,7 +294,7 @@
     "size": 142433,
     "tag": "draft",
     "pre": true,
-    "date": "2026-12-05T23:12:35Z"
+    "date": "2026-12-06T00:04:23Z"
    },
    {
     "kind": "asset",
@@ -238,7 +308,7 @@
     "size": 149325,
     "tag": "draft",
     "pre": true,
-    "date": "2026-12-05T23:12:35Z"
+    "date": "2026-12-06T00:04:23Z"
    },
    {
     "kind": "asset",
@@ -252,7 +322,7 @@
     "size": 32768,
     "tag": "draft",
     "pre": true,
-    "date": "2026-12-05T23:12:35Z"
+    "date": "2026-12-06T00:04:23Z"
    },
    {
     "kind": "asset",
@@ -266,7 +336,7 @@
     "size": 4341760,
     "tag": "draft",
     "pre": true,
-    "date": "2026-12-05T23:12:35Z"
+    "date": "2026-12-06T00:04:23Z"
    },
    {
     "kind": "asset",
