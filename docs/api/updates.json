@@ -1,7 +1,25 @@
 {
- "generated": "2026-12-05T08:28:51.047Z",
- "seq": 198,
+ "generated": "2026-12-06T13:15:41.647Z",
+ "seq": 200,
  "updates": [
+  {
+   "app": "hiddify",
+   "name": "Hiddify",
+   "type": "update",
+   "version": "v5.9.15",
+   "previous": "v5.9.15",
+   "t": "2026-12-06T13:15:41.647Z",
+   "id": 200
+  },
+  {
+   "app": "singbox",
+   "name": "sing-box",
+   "type": "update",
+   "version": "v1.14.8",
+   "previous": "v1.14.7",
+   "t": "2026-12-06T13:15:41.647Z",
+   "id": 199
+  },
   {
    "app": "a2ag89w",
    "name": "X VPN",
@@ -883,24 +901,6 @@
    "previous": "",
    "t": "2026-10-15T22:00:00.116Z",
    "id": 101
-  },
-  {
-   "app": "singbox",
-   "name": "sing-box",
-   "type": "update",
-   "version": "v1.15.0-alpha.12",
-   "previous": "",
-   "t": "2026-10-15T22:00:00.116Z",
-   "id": 100
-  },
-  {
-   "app": "outline",
-   "name": "Outline",
-   "type": "update",
-   "version": "",
-   "previous": "",
-   "t": "2026-10-15T22:00:00.116Z",
-   "id": 99
   }
  ]
 }
