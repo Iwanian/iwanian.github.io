@@ -1,5 +1,5 @@
 {
- "t": "2026-12-06T13:15:41.647Z",
+ "t": "2026-12-09T07:37:07.276Z",
  "links": {
   "https://github.com/hiddify/hiddify-app/releases": [
    {
@@ -14217,6 +14217,160 @@
     "plat": "linux",
     "arch": "x64",
     "fmt": "appimage",
+    "href": "https://github.com/WhiteDNS/WhiteDNS-Desktop/releases/download/desktop-v1.4.11/WhiteDNS-Desktop-1.4.11-linux-amd64.AppImage",
+    "name": "WhiteDNS-Desktop-1.4.11-linux-amd64.AppImage",
+    "size": 103705080,
+    "tag": "desktop-v1.4.11",
+    "pre": false,
+    "date": "2026-12-09T04:55:35Z"
+   },
+   {
+    "kind": "asset",
+    "src": "WhiteDNS/WhiteDNS-Desktop",
+    "ri": 0,
+    "plat": "linux",
+    "arch": "x64",
+    "fmt": "deb",
+    "href": "https://github.com/WhiteDNS/WhiteDNS-Desktop/releases/download/desktop-v1.4.11/WhiteDNS-Desktop-1.4.11-linux-amd64.deb",
+    "name": "WhiteDNS-Desktop-1.4.11-linux-amd64.deb",
+    "size": 28199264,
+    "tag": "desktop-v1.4.11",
+    "pre": false,
+    "date": "2026-12-09T04:55:35Z"
+   },
+   {
+    "kind": "asset",
+    "src": "WhiteDNS/WhiteDNS-Desktop",
+    "ri": 0,
+    "plat": "linux",
+    "arch": "x64",
+    "fmt": "rpm",
+    "href": "https://github.com/WhiteDNS/WhiteDNS-Desktop/releases/download/desktop-v1.4.11/WhiteDNS-Desktop-1.4.11-linux-amd64.rpm",
+    "name": "WhiteDNS-Desktop-1.4.11-linux-amd64.rpm",
+    "size": 36885436,
+    "tag": "desktop-v1.4.11",
+    "pre": false,
+    "date": "2026-12-09T04:55:35Z"
+   },
+   {
+    "kind": "asset",
+    "src": "WhiteDNS/WhiteDNS-Desktop",
+    "ri": 0,
+    "plat": "linux",
+    "arch": "x64",
+    "fmt": "archive",
+    "href": "https://github.com/WhiteDNS/WhiteDNS-Desktop/releases/download/desktop-v1.4.11/WhiteDNS-Desktop-1.4.11-linux-amd64.tar.gz",
+    "name": "WhiteDNS-Desktop-1.4.11-linux-amd64.tar.gz",
+    "size": 37220068,
+    "tag": "desktop-v1.4.11",
+    "pre": false,
+    "date": "2026-12-09T04:55:35Z"
+   },
+   {
+    "kind": "asset",
+    "src": "WhiteDNS/WhiteDNS-Desktop",
+    "ri": 0,
+    "plat": "linux",
+    "arch": "arm64",
+    "fmt": "deb",
+    "href": "https://github.com/WhiteDNS/WhiteDNS-Desktop/releases/download/desktop-v1.4.11/WhiteDNS-Desktop-1.4.11-linux-arm64.deb",
+    "name": "WhiteDNS-Desktop-1.4.11-linux-arm64.deb",
+    "size": 25401740,
+    "tag": "desktop-v1.4.11",
+    "pre": false,
+    "date": "2026-12-09T04:55:35Z"
+   },
+   {
+    "kind": "asset",
+    "src": "WhiteDNS/WhiteDNS-Desktop",
+    "ri": 0,
+    "plat": "linux",
+    "arch": "arm64",
+    "fmt": "rpm",
+    "href": "https://github.com/WhiteDNS/WhiteDNS-Desktop/releases/download/desktop-v1.4.11/WhiteDNS-Desktop-1.4.11-linux-arm64.rpm",
+    "name": "WhiteDNS-Desktop-1.4.11-linux-arm64.rpm",
+    "size": 33900722,
+    "tag": "desktop-v1.4.11",
+    "pre": false,
+    "date": "2026-12-09T04:55:35Z"
+   },
+   {
+    "kind": "asset",
+    "src": "WhiteDNS/WhiteDNS-Desktop",
+    "ri": 0,
+    "plat": "linux",
+    "arch": "arm64",
+    "fmt": "archive",
+    "href": "https://github.com/WhiteDNS/WhiteDNS-Desktop/releases/download/desktop-v1.4.11/WhiteDNS-Desktop-1.4.11-linux-arm64.tar.gz",
+    "name": "WhiteDNS-Desktop-1.4.11-linux-arm64.tar.gz",
+    "size": 34160339,
+    "tag": "desktop-v1.4.11",
+    "pre": false,
+    "date": "2026-12-09T04:55:35Z"
+   },
+   {
+    "kind": "asset",
+    "src": "WhiteDNS/WhiteDNS-Desktop",
+    "ri": 0,
+    "plat": "macos",
+    "arch": "x64",
+    "fmt": "zip",
+    "href": "https://github.com/WhiteDNS/WhiteDNS-Desktop/releases/download/desktop-v1.4.11/WhiteDNS-Desktop-1.4.11-macos-amd64.zip",
+    "name": "WhiteDNS-Desktop-1.4.11-macos-amd64.zip",
+    "size": 36707139,
+    "tag": "desktop-v1.4.11",
+    "pre": false,
+    "date": "2026-12-09T04:55:35Z"
+   },
+   {
+    "kind": "asset",
+    "src": "WhiteDNS/WhiteDNS-Desktop",
+    "ri": 0,
+    "plat": "macos",
+    "arch": "arm64",
+    "fmt": "zip",
+    "href": "https://github.com/WhiteDNS/WhiteDNS-Desktop/releases/download/desktop-v1.4.11/WhiteDNS-Desktop-1.4.11-macos-arm64.zip",
+    "name": "WhiteDNS-Desktop-1.4.11-macos-arm64.zip",
+    "size": 34999645,
+    "tag": "desktop-v1.4.11",
+    "pre": false,
+    "date": "2026-12-09T04:55:35Z"
+   },
+   {
+    "kind": "asset",
+    "src": "WhiteDNS/WhiteDNS-Desktop",
+    "ri": 0,
+    "plat": "windows",
+    "arch": "arm64",
+    "fmt": "portable",
+    "href": "https://github.com/WhiteDNS/WhiteDNS-Desktop/releases/download/desktop-v1.4.11/WhiteDNS-Desktop-1.4.11-windows-arm64-windows-on-arm.zip",
+    "name": "WhiteDNS-Desktop-1.4.11-windows-arm64-windows-on-arm.zip",
+    "size": 34047089,
+    "tag": "desktop-v1.4.11",
+    "pre": false,
+    "date": "2026-12-09T04:55:35Z"
+   },
+   {
+    "kind": "asset",
+    "src": "WhiteDNS/WhiteDNS-Desktop",
+    "ri": 0,
+    "plat": "windows",
+    "arch": "x64",
+    "fmt": "portable",
+    "href": "https://github.com/WhiteDNS/WhiteDNS-Desktop/releases/download/desktop-v1.4.11/WhiteDNS-Desktop-1.4.11-windows-x64.zip",
+    "name": "WhiteDNS-Desktop-1.4.11-windows-x64.zip",
+    "size": 37467758,
+    "tag": "desktop-v1.4.11",
+    "pre": false,
+    "date": "2026-12-09T04:55:35Z"
+   },
+   {
+    "kind": "asset",
+    "src": "WhiteDNS/WhiteDNS-Desktop",
+    "ri": 1,
+    "plat": "linux",
+    "arch": "x64",
+    "fmt": "appimage",
     "href": "https://github.com/WhiteDNS/WhiteDNS-Desktop/releases/download/desktop-v1.4.10/WhiteDNS-Desktop-1.4.10-linux-amd64.AppImage",
     "name": "WhiteDNS-Desktop-1.4.10-linux-amd64.AppImage",
     "size": 103721464,
@@ -14227,7 +14381,7 @@
    {
     "kind": "asset",
     "src": "WhiteDNS/WhiteDNS-Desktop",
-    "ri": 0,
+    "ri": 1,
     "plat": "linux",
     "arch": "x64",
     "fmt": "deb",
@@ -14241,7 +14395,7 @@
    {
     "kind": "asset",
     "src": "WhiteDNS/WhiteDNS-Desktop",
-    "ri": 0,
+    "ri": 1,
     "plat": "linux",
     "arch": "x64",
     "fmt": "rpm",
@@ -14255,7 +14409,7 @@
    {
     "kind": "asset",
     "src": "WhiteDNS/WhiteDNS-Desktop",
-    "ri": 0,
+    "ri": 1,
     "plat": "linux",
     "arch": "x64",
     "fmt": "archive",
@@ -14269,7 +14423,7 @@
    {
     "kind": "asset",
     "src": "WhiteDNS/WhiteDNS-Desktop",
-    "ri": 0,
+    "ri": 1,
     "plat": "linux",
     "arch": "arm64",
     "fmt": "deb",
@@ -14283,7 +14437,7 @@
    {
     "kind": "asset",
     "src": "WhiteDNS/WhiteDNS-Desktop",
-    "ri": 0,
+    "ri": 1,
     "plat": "linux",
     "arch": "arm64",
     "fmt": "rpm",
@@ -14297,7 +14451,7 @@
    {
     "kind": "asset",
     "src": "WhiteDNS/WhiteDNS-Desktop",
-    "ri": 0,
+    "ri": 1,
     "plat": "linux",
     "arch": "arm64",
     "fmt": "archive",
@@ -14311,7 +14465,7 @@
    {
     "kind": "asset",
     "src": "WhiteDNS/WhiteDNS-Desktop",
-    "ri": 0,
+    "ri": 1,
     "plat": "macos",
     "arch": "x64",
     "fmt": "zip",
@@ -14325,7 +14479,7 @@
    {
     "kind": "asset",
     "src": "WhiteDNS/WhiteDNS-Desktop",
-    "ri": 0,
+    "ri": 1,
     "plat": "macos",
     "arch": "arm64",
     "fmt": "zip",
@@ -14339,7 +14493,7 @@
    {
     "kind": "asset",
     "src": "WhiteDNS/WhiteDNS-Desktop",
-    "ri": 0,
+    "ri": 1,
     "plat": "windows",
     "arch": "arm64",
     "fmt": "portable",
@@ -14353,7 +14507,7 @@
    {
     "kind": "asset",
     "src": "WhiteDNS/WhiteDNS-Desktop",
-    "ri": 0,
+    "ri": 1,
     "plat": "windows",
     "arch": "x64",
     "fmt": "portable",
@@ -14367,7 +14521,7 @@
    {
     "kind": "asset",
     "src": "WhiteDNS/WhiteDNS-Desktop",
-    "ri": 1,
+    "ri": 2,
     "plat": "linux",
     "arch": "x64",
     "fmt": "appimage",
@@ -14381,7 +14535,7 @@
    {
     "kind": "asset",
     "src": "WhiteDNS/WhiteDNS-Desktop",
-    "ri": 1,
+    "ri": 2,
     "plat": "linux",
     "arch": "x64",
     "fmt": "deb",
@@ -14395,7 +14549,7 @@
    {
     "kind": "asset",
     "src": "WhiteDNS/WhiteDNS-Desktop",
-    "ri": 1,
+    "ri": 2,
     "plat": "linux",
     "arch": "x64",
     "fmt": "rpm",
@@ -14409,7 +14563,7 @@
    {
     "kind": "asset",
     "src": "WhiteDNS/WhiteDNS-Desktop",
-    "ri": 1,
+    "ri": 2,
     "plat": "linux",
     "arch": "x64",
     "fmt": "archive",
@@ -14423,7 +14577,7 @@
    {
     "kind": "asset",
     "src": "WhiteDNS/WhiteDNS-Desktop",
-    "ri": 1,
+    "ri": 2,
     "plat": "linux",
     "arch": "arm64",
     "fmt": "deb",
@@ -14437,7 +14591,7 @@
    {
     "kind": "asset",
     "src": "WhiteDNS/WhiteDNS-Desktop",
-    "ri": 1,
+    "ri": 2,
     "plat": "linux",
     "arch": "arm64",
     "fmt": "rpm",
@@ -14451,7 +14605,7 @@
    {
     "kind": "asset",
     "src": "WhiteDNS/WhiteDNS-Desktop",
-    "ri": 1,
+    "ri": 2,
     "plat": "linux",
     "arch": "arm64",
     "fmt": "archive",
@@ -14465,7 +14619,7 @@
    {
     "kind": "asset",
     "src": "WhiteDNS/WhiteDNS-Desktop",
-    "ri": 1,
+    "ri": 2,
     "plat": "macos",
     "arch": "x64",
     "fmt": "zip",
@@ -14479,7 +14633,7 @@
    {
     "kind": "asset",
     "src": "WhiteDNS/WhiteDNS-Desktop",
-    "ri": 1,
+    "ri": 2,
     "plat": "macos",
     "arch": "arm64",
     "fmt": "zip",
@@ -14493,7 +14647,7 @@
    {
     "kind": "asset",
     "src": "WhiteDNS/WhiteDNS-Desktop",
-    "ri": 1,
+    "ri": 2,
     "plat": "windows",
     "arch": "arm64",
     "fmt": "portable",
@@ -14507,7 +14661,7 @@
    {
     "kind": "asset",
     "src": "WhiteDNS/WhiteDNS-Desktop",
-    "ri": 1,
+    "ri": 2,
     "plat": "windows",
     "arch": "x64",
     "fmt": "portable",
@@ -14521,7 +14675,7 @@
    {
     "kind": "asset",
     "src": "WhiteDNS/WhiteDNS-Desktop",
-    "ri": 2,
+    "ri": 3,
     "plat": "linux",
     "arch": "x64",
     "fmt": "appimage",
@@ -14535,7 +14689,7 @@
    {
     "kind": "asset",
     "src": "WhiteDNS/WhiteDNS-Desktop",
-    "ri": 2,
+    "ri": 3,
     "plat": "linux",
     "arch": "x64",
     "fmt": "deb",
@@ -14549,7 +14703,7 @@
    {
     "kind": "asset",
     "src": "WhiteDNS/WhiteDNS-Desktop",
-    "ri": 2,
+    "ri": 3,
     "plat": "linux",
     "arch": "x64",
     "fmt": "rpm",
@@ -14563,7 +14717,7 @@
    {
     "kind": "asset",
     "src": "WhiteDNS/WhiteDNS-Desktop",
-    "ri": 2,
+    "ri": 3,
     "plat": "linux",
     "arch": "x64",
     "fmt": "archive",
@@ -14577,7 +14731,7 @@
    {
     "kind": "asset",
     "src": "WhiteDNS/WhiteDNS-Desktop",
-    "ri": 2,
+    "ri": 3,
     "plat": "linux",
     "arch": "arm64",
     "fmt": "deb",
@@ -14591,7 +14745,7 @@
    {
     "kind": "asset",
     "src": "WhiteDNS/WhiteDNS-Desktop",
-    "ri": 2,
+    "ri": 3,
     "plat": "linux",
     "arch": "arm64",
     "fmt": "rpm",
@@ -14605,7 +14759,7 @@
    {
     "kind": "asset",
     "src": "WhiteDNS/WhiteDNS-Desktop",
-    "ri": 2,
+    "ri": 3,
     "plat": "linux",
     "arch": "arm64",
     "fmt": "archive",
@@ -14619,7 +14773,7 @@
    {
     "kind": "asset",
     "src": "WhiteDNS/WhiteDNS-Desktop",
-    "ri": 2,
+    "ri": 3,
     "plat": "macos",
     "arch": "x64",
     "fmt": "zip",
@@ -14633,7 +14787,7 @@
    {
     "kind": "asset",
     "src": "WhiteDNS/WhiteDNS-Desktop",
-    "ri": 2,
+    "ri": 3,
     "plat": "macos",
     "arch": "arm64",
     "fmt": "zip",
@@ -14647,7 +14801,7 @@
    {
     "kind": "asset",
     "src": "WhiteDNS/WhiteDNS-Desktop",
-    "ri": 2,
+    "ri": 3,
     "plat": "windows",
     "arch": "arm64",
     "fmt": "portable",
@@ -14661,7 +14815,7 @@
    {
     "kind": "asset",
     "src": "WhiteDNS/WhiteDNS-Desktop",
-    "ri": 2,
+    "ri": 3,
     "plat": "windows",
     "arch": "x64",
     "fmt": "portable",
@@ -14675,7 +14829,7 @@
    {
     "kind": "asset",
     "src": "WhiteDNS/WhiteDNS-Desktop",
-    "ri": 3,
+    "ri": 4,
     "plat": "linux",
     "arch": "x64",
     "fmt": "appimage",
@@ -14689,7 +14843,7 @@
    {
     "kind": "asset",
     "src": "WhiteDNS/WhiteDNS-Desktop",
-    "ri": 3,
+    "ri": 4,
     "plat": "linux",
     "arch": "x64",
     "fmt": "deb",
@@ -14703,7 +14857,7 @@
    {
     "kind": "asset",
     "src": "WhiteDNS/WhiteDNS-Desktop",
-    "ri": 3,
+    "ri": 4,
     "plat": "linux",
     "arch": "x64",
     "fmt": "rpm",
@@ -14717,7 +14871,7 @@
    {
     "kind": "asset",
     "src": "WhiteDNS/WhiteDNS-Desktop",
-    "ri": 3,
+    "ri": 4,
     "plat": "linux",
     "arch": "x64",
     "fmt": "archive",
@@ -14731,7 +14885,7 @@
    {
     "kind": "asset",
     "src": "WhiteDNS/WhiteDNS-Desktop",
-    "ri": 3,
+    "ri": 4,
     "plat": "linux",
     "arch": "arm64",
     "fmt": "deb",
@@ -14745,7 +14899,7 @@
    {
     "kind": "asset",
     "src": "WhiteDNS/WhiteDNS-Desktop",
-    "ri": 3,
+    "ri": 4,
     "plat": "linux",
     "arch": "arm64",
     "fmt": "rpm",
@@ -14759,7 +14913,7 @@
    {
     "kind": "asset",
     "src": "WhiteDNS/WhiteDNS-Desktop",
-    "ri": 3,
+    "ri": 4,
     "plat": "linux",
     "arch": "arm64",
     "fmt": "archive",
@@ -14773,7 +14927,7 @@
    {
     "kind": "asset",
     "src": "WhiteDNS/WhiteDNS-Desktop",
-    "ri": 3,
+    "ri": 4,
     "plat": "macos",
     "arch": "x64",
     "fmt": "zip",
@@ -14787,7 +14941,7 @@
    {
     "kind": "asset",
     "src": "WhiteDNS/WhiteDNS-Desktop",
-    "ri": 3,
+    "ri": 4,
     "plat": "macos",
     "arch": "arm64",
     "fmt": "zip",
@@ -14801,7 +14955,7 @@
    {
     "kind": "asset",
     "src": "WhiteDNS/WhiteDNS-Desktop",
-    "ri": 3,
+    "ri": 4,
     "plat": "windows",
     "arch": "arm64",
     "fmt": "portable",
@@ -14815,7 +14969,7 @@
    {
     "kind": "asset",
     "src": "WhiteDNS/WhiteDNS-Desktop",
-    "ri": 3,
+    "ri": 4,
     "plat": "windows",
     "arch": "x64",
     "fmt": "portable",
@@ -14829,7 +14983,7 @@
    {
     "kind": "asset",
     "src": "WhiteDNS/WhiteDNS-Desktop",
-    "ri": 4,
+    "ri": 5,
     "plat": "linux",
     "arch": "x64",
     "fmt": "appimage",
@@ -14843,7 +14997,7 @@
    {
     "kind": "asset",
     "src": "WhiteDNS/WhiteDNS-Desktop",
-    "ri": 4,
+    "ri": 5,
     "plat": "linux",
     "arch": "x64",
     "fmt": "deb",
@@ -14857,7 +15011,7 @@
    {
     "kind": "asset",
     "src": "WhiteDNS/WhiteDNS-Desktop",
-    "ri": 4,
+    "ri": 5,
     "plat": "linux",
     "arch": "x64",
     "fmt": "rpm",
@@ -14871,7 +15025,7 @@
    {
     "kind": "asset",
     "src": "WhiteDNS/WhiteDNS-Desktop",
-    "ri": 4,
+    "ri": 5,
     "plat": "linux",
     "arch": "x64",
     "fmt": "archive",
@@ -14885,7 +15039,7 @@
    {
     "kind": "asset",
     "src": "WhiteDNS/WhiteDNS-Desktop",
-    "ri": 4,
+    "ri": 5,
     "plat": "linux",
     "arch": "arm64",
     "fmt": "deb",
@@ -14899,7 +15053,7 @@
    {
     "kind": "asset",
     "src": "WhiteDNS/WhiteDNS-Desktop",
-    "ri": 4,
+    "ri": 5,
     "plat": "linux",
     "arch": "arm64",
     "fmt": "rpm",
@@ -14913,7 +15067,7 @@
    {
     "kind": "asset",
     "src": "WhiteDNS/WhiteDNS-Desktop",
-    "ri": 4,
+    "ri": 5,
     "plat": "linux",
     "arch": "arm64",
     "fmt": "archive",
@@ -14927,7 +15081,7 @@
    {
     "kind": "asset",
     "src": "WhiteDNS/WhiteDNS-Desktop",
-    "ri": 4,
+    "ri": 5,
     "plat": "macos",
     "arch": "x64",
     "fmt": "zip",
@@ -14941,7 +15095,7 @@
    {
     "kind": "asset",
     "src": "WhiteDNS/WhiteDNS-Desktop",
-    "ri": 4,
+    "ri": 5,
     "plat": "macos",
     "arch": "arm64",
     "fmt": "zip",
@@ -14955,7 +15109,7 @@
    {
     "kind": "asset",
     "src": "WhiteDNS/WhiteDNS-Desktop",
-    "ri": 4,
+    "ri": 5,
     "plat": "windows",
     "arch": "arm64",
     "fmt": "portable",
@@ -14969,7 +15123,7 @@
    {
     "kind": "asset",
     "src": "WhiteDNS/WhiteDNS-Desktop",
-    "ri": 4,
+    "ri": 5,
     "plat": "windows",
     "arch": "x64",
     "fmt": "portable",
@@ -14983,7 +15137,7 @@
    {
     "kind": "asset",
     "src": "WhiteDNS/WhiteDNS-Desktop",
-    "ri": 5,
+    "ri": 6,
     "plat": "linux",
     "arch": "x64",
     "fmt": "appimage",
@@ -14997,7 +15151,7 @@
    {
     "kind": "asset",
     "src": "WhiteDNS/WhiteDNS-Desktop",
-    "ri": 5,
+    "ri": 6,
     "plat": "linux",
     "arch": "x64",
     "fmt": "deb",
@@ -15011,7 +15165,7 @@
    {
     "kind": "asset",
     "src": "WhiteDNS/WhiteDNS-Desktop",
-    "ri": 5,
+    "ri": 6,
     "plat": "linux",
     "arch": "x64",
     "fmt": "rpm",
@@ -15025,7 +15179,7 @@
    {
     "kind": "asset",
     "src": "WhiteDNS/WhiteDNS-Desktop",
-    "ri": 5,
+    "ri": 6,
     "plat": "linux",
     "arch": "x64",
     "fmt": "archive",
@@ -15039,7 +15193,7 @@
    {
     "kind": "asset",
     "src": "WhiteDNS/WhiteDNS-Desktop",
-    "ri": 5,
+    "ri": 6,
     "plat": "linux",
     "arch": "arm64",
     "fmt": "deb",
@@ -15053,7 +15207,7 @@
    {
     "kind": "asset",
     "src": "WhiteDNS/WhiteDNS-Desktop",
-    "ri": 5,
+    "ri": 6,
     "plat": "linux",
     "arch": "arm64",
     "fmt": "rpm",
@@ -15067,7 +15221,7 @@
    {
     "kind": "asset",
     "src": "WhiteDNS/WhiteDNS-Desktop",
-    "ri": 5,
+    "ri": 6,
     "plat": "linux",
     "arch": "arm64",
     "fmt": "archive",
@@ -15081,7 +15235,7 @@
    {
     "kind": "asset",
     "src": "WhiteDNS/WhiteDNS-Desktop",
-    "ri": 5,
+    "ri": 6,
     "plat": "macos",
     "arch": "x64",
     "fmt": "zip",
@@ -15095,7 +15249,7 @@
    {
     "kind": "asset",
     "src": "WhiteDNS/WhiteDNS-Desktop",
-    "ri": 5,
+    "ri": 6,
     "plat": "macos",
     "arch": "arm64",
     "fmt": "zip",
@@ -15109,7 +15263,7 @@
    {
     "kind": "asset",
     "src": "WhiteDNS/WhiteDNS-Desktop",
-    "ri": 5,
+    "ri": 6,
     "plat": "windows",
     "arch": "arm64",
     "fmt": "portable",
@@ -15123,7 +15277,7 @@
    {
     "kind": "asset",
     "src": "WhiteDNS/WhiteDNS-Desktop",
-    "ri": 5,
+    "ri": 6,
     "plat": "windows",
     "arch": "x64",
     "fmt": "portable",
@@ -15137,7 +15291,7 @@
    {
     "kind": "asset",
     "src": "WhiteDNS/WhiteDNS-Desktop",
-    "ri": 6,
+    "ri": 7,
     "plat": "linux",
     "arch": "x64",
     "fmt": "appimage",
@@ -15151,7 +15305,7 @@
    {
     "kind": "asset",
     "src": "WhiteDNS/WhiteDNS-Desktop",
-    "ri": 6,
+    "ri": 7,
     "plat": "linux",
     "arch": "x64",
     "fmt": "deb",
@@ -15165,7 +15319,7 @@
    {
     "kind": "asset",
     "src": "WhiteDNS/WhiteDNS-Desktop",
-    "ri": 6,
+    "ri": 7,
     "plat": "linux",
     "arch": "x64",
     "fmt": "rpm",
@@ -15179,7 +15333,7 @@
    {
     "kind": "asset",
     "src": "WhiteDNS/WhiteDNS-Desktop",
-    "ri": 6,
+    "ri": 7,
     "plat": "linux",
     "arch": "x64",
     "fmt": "archive",
@@ -15193,7 +15347,7 @@
    {
     "kind": "asset",
     "src": "WhiteDNS/WhiteDNS-Desktop",
-    "ri": 6,
+    "ri": 7,
     "plat": "linux",
     "arch": "arm64",
     "fmt": "deb",
@@ -15207,7 +15361,7 @@
    {
     "kind": "asset",
     "src": "WhiteDNS/WhiteDNS-Desktop",
-    "ri": 6,
+    "ri": 7,
     "plat": "linux",
     "arch": "arm64",
     "fmt": "rpm",
@@ -15221,7 +15375,7 @@
    {
     "kind": "asset",
     "src": "WhiteDNS/WhiteDNS-Desktop",
-    "ri": 6,
+    "ri": 7,
     "plat": "linux",
     "arch": "arm64",
     "fmt": "archive",
@@ -15235,7 +15389,7 @@
    {
     "kind": "asset",
     "src": "WhiteDNS/WhiteDNS-Desktop",
-    "ri": 6,
+    "ri": 7,
     "plat": "macos",
     "arch": "x64",
     "fmt": "zip",
@@ -15249,7 +15403,7 @@
    {
     "kind": "asset",
     "src": "WhiteDNS/WhiteDNS-Desktop",
-    "ri": 6,
+    "ri": 7,
     "plat": "macos",
     "arch": "arm64",
     "fmt": "zip",
@@ -15263,7 +15417,7 @@
    {
     "kind": "asset",
     "src": "WhiteDNS/WhiteDNS-Desktop",
-    "ri": 6,
+    "ri": 7,
     "plat": "windows",
     "arch": "arm64",
     "fmt": "portable",
@@ -15277,7 +15431,7 @@
    {
     "kind": "asset",
     "src": "WhiteDNS/WhiteDNS-Desktop",
-    "ri": 6,
+    "ri": 7,
     "plat": "windows",
     "arch": "x64",
     "fmt": "portable",
@@ -15291,7 +15445,7 @@
    {
     "kind": "asset",
     "src": "WhiteDNS/WhiteDNS-Desktop",
-    "ri": 7,
+    "ri": 8,
     "plat": "linux",
     "arch": "x64",
     "fmt": "appimage",
@@ -15305,7 +15459,7 @@
    {
     "kind": "asset",
     "src": "WhiteDNS/WhiteDNS-Desktop",
-    "ri": 7,
+    "ri": 8,
     "plat": "linux",
     "arch": "x64",
     "fmt": "deb",
@@ -15319,7 +15473,7 @@
    {
     "kind": "asset",
     "src": "WhiteDNS/WhiteDNS-Desktop",
-    "ri": 7,
+    "ri": 8,
     "plat": "linux",
     "arch": "x64",
     "fmt": "rpm",
@@ -15333,7 +15487,7 @@
    {
     "kind": "asset",
     "src": "WhiteDNS/WhiteDNS-Desktop",
-    "ri": 7,
+    "ri": 8,
     "plat": "linux",
     "arch": "x64",
     "fmt": "archive",
@@ -15347,7 +15501,7 @@
    {
     "kind": "asset",
     "src": "WhiteDNS/WhiteDNS-Desktop",
-    "ri": 7,
+    "ri": 8,
     "plat": "linux",
     "arch": "arm64",
     "fmt": "deb",
@@ -15361,7 +15515,7 @@
    {
     "kind": "asset",
     "src": "WhiteDNS/WhiteDNS-Desktop",
-    "ri": 7,
+    "ri": 8,
     "plat": "linux",
     "arch": "arm64",
     "fmt": "rpm",
@@ -15375,7 +15529,7 @@
    {
     "kind": "asset",
     "src": "WhiteDNS/WhiteDNS-Desktop",
-    "ri": 7,
+    "ri": 8,
     "plat": "linux",
     "arch": "arm64",
     "fmt": "archive",
@@ -15389,7 +15543,7 @@
    {
     "kind": "asset",
     "src": "WhiteDNS/WhiteDNS-Desktop",
-    "ri": 7,
+    "ri": 8,
     "plat": "macos",
     "arch": "x64",
     "fmt": "zip",
@@ -15403,7 +15557,7 @@
    {
     "kind": "asset",
     "src": "WhiteDNS/WhiteDNS-Desktop",
-    "ri": 7,
+    "ri": 8,
     "plat": "macos",
     "arch": "arm64",
     "fmt": "zip",
@@ -15417,7 +15571,7 @@
    {
     "kind": "asset",
     "src": "WhiteDNS/WhiteDNS-Desktop",
-    "ri": 7,
+    "ri": 8,
     "plat": "windows",
     "arch": "arm64",
     "fmt": "portable",
@@ -15431,7 +15585,7 @@
    {
     "kind": "asset",
     "src": "WhiteDNS/WhiteDNS-Desktop",
-    "ri": 7,
+    "ri": 8,
     "plat": "windows",
     "arch": "x64",
     "fmt": "portable",
@@ -15445,7 +15599,7 @@
    {
     "kind": "asset",
     "src": "WhiteDNS/WhiteDNS-Desktop",
-    "ri": 8,
+    "ri": 9,
     "plat": "linux",
     "arch": "x64",
     "fmt": "appimage",
@@ -15459,7 +15613,7 @@
    {
     "kind": "asset",
     "src": "WhiteDNS/WhiteDNS-Desktop",
-    "ri": 8,
+    "ri": 9,
     "plat": "linux",
     "arch": "x64",
     "fmt": "deb",
@@ -15473,7 +15627,7 @@
    {
     "kind": "asset",
     "src": "WhiteDNS/WhiteDNS-Desktop",
-    "ri": 8,
+    "ri": 9,
     "plat": "linux",
     "arch": "x64",
     "fmt": "rpm",
@@ -15487,7 +15641,7 @@
    {
     "kind": "asset",
     "src": "WhiteDNS/WhiteDNS-Desktop",
-    "ri": 8,
+    "ri": 9,
     "plat": "linux",
     "arch": "x64",
     "fmt": "archive",
@@ -15501,7 +15655,7 @@
    {
     "kind": "asset",
     "src": "WhiteDNS/WhiteDNS-Desktop",
-    "ri": 8,
+    "ri": 9,
     "plat": "linux",
     "arch": "arm64",
     "fmt": "deb",
@@ -15515,7 +15669,7 @@
    {
     "kind": "asset",
     "src": "WhiteDNS/WhiteDNS-Desktop",
-    "ri": 8,
+    "ri": 9,
     "plat": "linux",
     "arch": "arm64",
     "fmt": "rpm",
@@ -15529,7 +15683,7 @@
    {
     "kind": "asset",
     "src": "WhiteDNS/WhiteDNS-Desktop",
-    "ri": 8,
+    "ri": 9,
     "plat": "linux",
     "arch": "arm64",
     "fmt": "archive",
@@ -15543,7 +15697,7 @@
    {
     "kind": "asset",
     "src": "WhiteDNS/WhiteDNS-Desktop",
-    "ri": 8,
+    "ri": 9,
     "plat": "macos",
     "arch": "x64",
     "fmt": "zip",
@@ -15557,7 +15711,7 @@
    {
     "kind": "asset",
     "src": "WhiteDNS/WhiteDNS-Desktop",
-    "ri": 8,
+    "ri": 9,
     "plat": "macos",
     "arch": "arm64",
     "fmt": "zip",
@@ -15571,7 +15725,7 @@
    {
     "kind": "asset",
     "src": "WhiteDNS/WhiteDNS-Desktop",
-    "ri": 8,
+    "ri": 9,
     "plat": "windows",
     "arch": "arm64",
     "fmt": "portable",
@@ -15585,7 +15739,7 @@
    {
     "kind": "asset",
     "src": "WhiteDNS/WhiteDNS-Desktop",
-    "ri": 8,
+    "ri": 9,
     "plat": "windows",
     "arch": "x64",
     "fmt": "portable",
@@ -15599,7 +15753,7 @@
    {
     "kind": "asset",
     "src": "WhiteDNS/WhiteDNS-Desktop",
-    "ri": 9,
+    "ri": 10,
     "plat": "linux",
     "arch": "x64",
     "fmt": "appimage",
@@ -15613,7 +15767,7 @@
    {
     "kind": "asset",
     "src": "WhiteDNS/WhiteDNS-Desktop",
-    "ri": 9,
+    "ri": 10,
     "plat": "linux",
     "arch": "x64",
     "fmt": "deb",
@@ -15627,7 +15781,7 @@
    {
     "kind": "asset",
     "src": "WhiteDNS/WhiteDNS-Desktop",
-    "ri": 9,
+    "ri": 10,
     "plat": "linux",
     "arch": "x64",
     "fmt": "rpm",
@@ -15641,7 +15795,7 @@
    {
     "kind": "asset",
     "src": "WhiteDNS/WhiteDNS-Desktop",
-    "ri": 9,
+    "ri": 10,
     "plat": "linux",
     "arch": "x64",
     "fmt": "archive",
@@ -15655,7 +15809,7 @@
    {
     "kind": "asset",
     "src": "WhiteDNS/WhiteDNS-Desktop",
-    "ri": 9,
+    "ri": 10,
     "plat": "linux",
     "arch": "arm64",
     "fmt": "deb",
@@ -15669,7 +15823,7 @@
    {
     "kind": "asset",
     "src": "WhiteDNS/WhiteDNS-Desktop",
-    "ri": 9,
+    "ri": 10,
     "plat": "linux",
     "arch": "arm64",
     "fmt": "rpm",
@@ -15683,7 +15837,7 @@
    {
     "kind": "asset",
     "src": "WhiteDNS/WhiteDNS-Desktop",
-    "ri": 9,
+    "ri": 10,
     "plat": "linux",
     "arch": "arm64",
     "fmt": "archive",
@@ -15697,7 +15851,7 @@
    {
     "kind": "asset",
     "src": "WhiteDNS/WhiteDNS-Desktop",
-    "ri": 9,
+    "ri": 10,
     "plat": "macos",
     "arch": "x64",
     "fmt": "zip",
@@ -15711,7 +15865,7 @@
    {
     "kind": "asset",
     "src": "WhiteDNS/WhiteDNS-Desktop",
-    "ri": 9,
+    "ri": 10,
     "plat": "macos",
     "arch": "arm64",
     "fmt": "zip",
@@ -15725,7 +15879,7 @@
    {
     "kind": "asset",
     "src": "WhiteDNS/WhiteDNS-Desktop",
-    "ri": 9,
+    "ri": 10,
     "plat": "windows",
     "arch": "arm64",
     "fmt": "portable",
@@ -15739,7 +15893,7 @@
    {
     "kind": "asset",
     "src": "WhiteDNS/WhiteDNS-Desktop",
-    "ri": 9,
+    "ri": 10,
     "plat": "windows",
     "arch": "x64",
     "fmt": "portable",
@@ -15753,7 +15907,7 @@
    {
     "kind": "asset",
     "src": "WhiteDNS/WhiteDNS-Desktop",
-    "ri": 10,
+    "ri": 11,
     "plat": "linux",
     "arch": "x64",
     "fmt": "appimage",
@@ -15767,7 +15921,7 @@
    {
     "kind": "asset",
     "src": "WhiteDNS/WhiteDNS-Desktop",
-    "ri": 10,
+    "ri": 11,
     "plat": "linux",
     "arch": "x64",
     "fmt": "deb",
@@ -15781,7 +15935,7 @@
    {
     "kind": "asset",
     "src": "WhiteDNS/WhiteDNS-Desktop",
-    "ri": 10,
+    "ri": 11,
     "plat": "linux",
     "arch": "x64",
     "fmt": "rpm",
@@ -15795,7 +15949,7 @@
    {
     "kind": "asset",
     "src": "WhiteDNS/WhiteDNS-Desktop",
-    "ri": 10,
+    "ri": 11,
     "plat": "linux",
     "arch": "x64",
     "fmt": "archive",
@@ -15809,7 +15963,7 @@
    {
     "kind": "asset",
     "src": "WhiteDNS/WhiteDNS-Desktop",
-    "ri": 10,
+    "ri": 11,
     "plat": "linux",
     "arch": "arm64",
     "fmt": "deb",
@@ -15823,7 +15977,7 @@
    {
     "kind": "asset",
     "src": "WhiteDNS/WhiteDNS-Desktop",
-    "ri": 10,
+    "ri": 11,
     "plat": "linux",
     "arch": "arm64",
     "fmt": "rpm",
@@ -15837,7 +15991,7 @@
    {
     "kind": "asset",
     "src": "WhiteDNS/WhiteDNS-Desktop",
-    "ri": 10,
+    "ri": 11,
     "plat": "linux",
     "arch": "arm64",
     "fmt": "archive",
@@ -15851,7 +16005,7 @@
    {
     "kind": "asset",
     "src": "WhiteDNS/WhiteDNS-Desktop",
-    "ri": 10,
+    "ri": 11,
     "plat": "macos",
     "arch": "x64",
     "fmt": "zip",
@@ -15865,7 +16019,7 @@
    {
     "kind": "asset",
     "src": "WhiteDNS/WhiteDNS-Desktop",
-    "ri": 10,
+    "ri": 11,
     "plat": "macos",
     "arch": "arm64",
     "fmt": "zip",
@@ -15879,7 +16033,7 @@
    {
     "kind": "asset",
     "src": "WhiteDNS/WhiteDNS-Desktop",
-    "ri": 10,
+    "ri": 11,
     "plat": "windows",
     "arch": "arm64",
     "fmt": "portable",
@@ -15893,7 +16047,7 @@
    {
     "kind": "asset",
     "src": "WhiteDNS/WhiteDNS-Desktop",
-    "ri": 10,
+    "ri": 11,
     "plat": "windows",
     "arch": "x64",
     "fmt": "portable",
@@ -15903,160 +16057,6 @@
     "tag": "desktop-v1.4.0",
     "pre": false,
     "date": "2026-10-22T16:43:17Z"
-   },
-   {
-    "kind": "asset",
-    "src": "WhiteDNS/WhiteDNS-Desktop",
-    "ri": 11,
-    "plat": "linux",
-    "arch": "x64",
-    "fmt": "appimage",
-    "href": "https://github.com/WhiteDNS/WhiteDNS-Desktop/releases/download/desktop-v1.3.1/WhiteDNS-Desktop-1.3.1-linux-amd64.AppImage",
-    "name": "WhiteDNS-Desktop-1.3.1-linux-amd64.AppImage",
-    "size": 102763000,
-    "tag": "desktop-v1.3.1",
-    "pre": false,
-    "date": "2026-10-18T16:44:58Z"
-   },
-   {
-    "kind": "asset",
-    "src": "WhiteDNS/WhiteDNS-Desktop",
-    "ri": 11,
-    "plat": "linux",
-    "arch": "x64",
-    "fmt": "deb",
-    "href": "https://github.com/WhiteDNS/WhiteDNS-Desktop/releases/download/desktop-v1.3.1/WhiteDNS-Desktop-1.3.1-linux-amd64.deb",
-    "name": "WhiteDNS-Desktop-1.3.1-linux-amd64.deb",
-    "size": 27383696,
-    "tag": "desktop-v1.3.1",
-    "pre": false,
-    "date": "2026-10-18T16:44:58Z"
-   },
-   {
-    "kind": "asset",
-    "src": "WhiteDNS/WhiteDNS-Desktop",
-    "ri": 11,
-    "plat": "linux",
-    "arch": "x64",
-    "fmt": "rpm",
-    "href": "https://github.com/WhiteDNS/WhiteDNS-Desktop/releases/download/desktop-v1.3.1/WhiteDNS-Desktop-1.3.1-linux-amd64.rpm",
-    "name": "WhiteDNS-Desktop-1.3.1-linux-amd64.rpm",
-    "size": 35843231,
-    "tag": "desktop-v1.3.1",
-    "pre": false,
-    "date": "2026-10-18T16:44:58Z"
-   },
-   {
-    "kind": "asset",
-    "src": "WhiteDNS/WhiteDNS-Desktop",
-    "ri": 11,
-    "plat": "linux",
-    "arch": "x64",
-    "fmt": "archive",
-    "href": "https://github.com/WhiteDNS/WhiteDNS-Desktop/releases/download/desktop-v1.3.1/WhiteDNS-Desktop-1.3.1-linux-amd64.tar.gz",
-    "name": "WhiteDNS-Desktop-1.3.1-linux-amd64.tar.gz",
-    "size": 36167111,
-    "tag": "desktop-v1.3.1",
-    "pre": false,
-    "date": "2026-10-18T16:44:58Z"
-   },
-   {
-    "kind": "asset",
-    "src": "WhiteDNS/WhiteDNS-Desktop",
-    "ri": 11,
-    "plat": "linux",
-    "arch": "arm64",
-    "fmt": "deb",
-    "href": "https://github.com/WhiteDNS/WhiteDNS-Desktop/releases/download/desktop-v1.3.1/WhiteDNS-Desktop-1.3.1-linux-arm64.deb",
-    "name": "WhiteDNS-Desktop-1.3.1-linux-arm64.deb",
-    "size": 23478386,
-    "tag": "desktop-v1.3.1",
-    "pre": false,
-    "date": "2026-10-18T16:44:58Z"
-   },
-   {
-    "kind": "asset",
-    "src": "WhiteDNS/WhiteDNS-Desktop",
-    "ri": 11,
-    "plat": "linux",
-    "arch": "arm64",
-    "fmt": "rpm",
-    "href": "https://github.com/WhiteDNS/WhiteDNS-Desktop/releases/download/desktop-v1.3.1/WhiteDNS-Desktop-1.3.1-linux-arm64.rpm",
-    "name": "WhiteDNS-Desktop-1.3.1-linux-arm64.rpm",
-    "size": 32972440,
-    "tag": "desktop-v1.3.1",
-    "pre": false,
-    "date": "2026-10-18T16:44:58Z"
-   },
-   {
-    "kind": "asset",
-    "src": "WhiteDNS/WhiteDNS-Desktop",
-    "ri": 11,
-    "plat": "linux",
-    "arch": "arm64",
-    "fmt": "archive",
-    "href": "https://github.com/WhiteDNS/WhiteDNS-Desktop/releases/download/desktop-v1.3.1/WhiteDNS-Desktop-1.3.1-linux-arm64.tar.gz",
-    "name": "WhiteDNS-Desktop-1.3.1-linux-arm64.tar.gz",
-    "size": 33227052,
-    "tag": "desktop-v1.3.1",
-    "pre": false,
-    "date": "2026-10-18T16:44:58Z"
-   },
-   {
-    "kind": "asset",
-    "src": "WhiteDNS/WhiteDNS-Desktop",
-    "ri": 11,
-    "plat": "macos",
-    "arch": "x64",
-    "fmt": "zip",
-    "href": "https://github.com/WhiteDNS/WhiteDNS-Desktop/releases/download/desktop-v1.3.1/WhiteDNS-Desktop-1.3.1-macos-amd64.zip",
-    "name": "WhiteDNS-Desktop-1.3.1-macos-amd64.zip",
-    "size": 35636603,
-    "tag": "desktop-v1.3.1",
-    "pre": false,
-    "date": "2026-10-18T16:44:58Z"
-   },
-   {
-    "kind": "asset",
-    "src": "WhiteDNS/WhiteDNS-Desktop",
-    "ri": 11,
-    "plat": "macos",
-    "arch": "arm64",
-    "fmt": "zip",
-    "href": "https://github.com/WhiteDNS/WhiteDNS-Desktop/releases/download/desktop-v1.3.1/WhiteDNS-Desktop-1.3.1-macos-arm64.zip",
-    "name": "WhiteDNS-Desktop-1.3.1-macos-arm64.zip",
-    "size": 34001905,
-    "tag": "desktop-v1.3.1",
-    "pre": false,
-    "date": "2026-10-18T16:44:58Z"
-   },
-   {
-    "kind": "asset",
-    "src": "WhiteDNS/WhiteDNS-Desktop",
-    "ri": 11,
-    "plat": "windows",
-    "arch": "arm64",
-    "fmt": "portable",
-    "href": "https://github.com/WhiteDNS/WhiteDNS-Desktop/releases/download/desktop-v1.3.1/WhiteDNS-Desktop-1.3.1-windows-arm64-windows-on-arm.zip",
-    "name": "WhiteDNS-Desktop-1.3.1-windows-arm64-windows-on-arm.zip",
-    "size": 33123446,
-    "tag": "desktop-v1.3.1",
-    "pre": false,
-    "date": "2026-10-18T16:44:58Z"
-   },
-   {
-    "kind": "asset",
-    "src": "WhiteDNS/WhiteDNS-Desktop",
-    "ri": 11,
-    "plat": "windows",
-    "arch": "x64",
-    "fmt": "portable",
-    "href": "https://github.com/WhiteDNS/WhiteDNS-Desktop/releases/download/desktop-v1.3.1/WhiteDNS-Desktop-1.3.1-windows-x64.zip",
-    "name": "WhiteDNS-Desktop-1.3.1-windows-x64.zip",
-    "size": 36418297,
-    "tag": "desktop-v1.3.1",
-    "pre": false,
-    "date": "2026-10-18T16:44:58Z"
    }
   ],
   "https://github.com/WhiteDNS/WhiteDNS-Android/releases/": [
@@ -16064,6 +16064,76 @@
     "kind": "asset",
     "src": "WhiteDNS/WhiteDNS-Android",
     "ri": 0,
+    "plat": "android",
+    "arch": "arm64",
+    "fmt": "apk",
+    "href": "https://github.com/WhiteDNS/WhiteDNS-Android/releases/download/1.6.18/WhiteDNS-1.6.18-arm64-v8a.apk",
+    "name": "WhiteDNS-1.6.18-arm64-v8a.apk",
+    "size": 12954775,
+    "tag": "1.6.18",
+    "pre": false,
+    "date": "2026-12-09T05:18:12Z"
+   },
+   {
+    "kind": "asset",
+    "src": "WhiteDNS/WhiteDNS-Android",
+    "ri": 0,
+    "plat": "android",
+    "arch": "armv7",
+    "fmt": "apk",
+    "href": "https://github.com/WhiteDNS/WhiteDNS-Android/releases/download/1.6.18/WhiteDNS-1.6.18-armeabi-v7a.apk",
+    "name": "WhiteDNS-1.6.18-armeabi-v7a.apk",
+    "size": 13233313,
+    "tag": "1.6.18",
+    "pre": false,
+    "date": "2026-12-09T05:18:12Z"
+   },
+   {
+    "kind": "asset",
+    "src": "WhiteDNS/WhiteDNS-Android",
+    "ri": 0,
+    "plat": "android",
+    "arch": "universal",
+    "fmt": "apk",
+    "href": "https://github.com/WhiteDNS/WhiteDNS-Android/releases/download/1.6.18/WhiteDNS-1.6.18-universal.apk",
+    "name": "WhiteDNS-1.6.18-universal.apk",
+    "size": 47644973,
+    "tag": "1.6.18",
+    "pre": false,
+    "date": "2026-12-09T05:18:12Z"
+   },
+   {
+    "kind": "asset",
+    "src": "WhiteDNS/WhiteDNS-Android",
+    "ri": 0,
+    "plat": "android",
+    "arch": "x86",
+    "fmt": "apk",
+    "href": "https://github.com/WhiteDNS/WhiteDNS-Android/releases/download/1.6.18/WhiteDNS-1.6.18-x86.apk",
+    "name": "WhiteDNS-1.6.18-x86.apk",
+    "size": 14408825,
+    "tag": "1.6.18",
+    "pre": false,
+    "date": "2026-12-09T05:18:12Z"
+   },
+   {
+    "kind": "asset",
+    "src": "WhiteDNS/WhiteDNS-Android",
+    "ri": 0,
+    "plat": "android",
+    "arch": "x64",
+    "fmt": "apk",
+    "href": "https://github.com/WhiteDNS/WhiteDNS-Android/releases/download/1.6.18/WhiteDNS-1.6.18-x86_64.apk",
+    "name": "WhiteDNS-1.6.18-x86_64.apk",
+    "size": 14003336,
+    "tag": "1.6.18",
+    "pre": false,
+    "date": "2026-12-09T05:18:12Z"
+   },
+   {
+    "kind": "asset",
+    "src": "WhiteDNS/WhiteDNS-Android",
+    "ri": 1,
     "plat": "android",
     "arch": "arm64",
     "fmt": "apk",
@@ -16077,7 +16147,7 @@
    {
     "kind": "asset",
     "src": "WhiteDNS/WhiteDNS-Android",
-    "ri": 0,
+    "ri": 1,
     "plat": "android",
     "arch": "armv7",
     "fmt": "apk",
@@ -16091,7 +16161,7 @@
    {
     "kind": "asset",
     "src": "WhiteDNS/WhiteDNS-Android",
-    "ri": 0,
+    "ri": 1,
     "plat": "android",
     "arch": "universal",
     "fmt": "apk",
@@ -16105,7 +16175,7 @@
    {
     "kind": "asset",
     "src": "WhiteDNS/WhiteDNS-Android",
-    "ri": 0,
+    "ri": 1,
     "plat": "android",
     "arch": "x86",
     "fmt": "apk",
@@ -16119,7 +16189,7 @@
    {
     "kind": "asset",
     "src": "WhiteDNS/WhiteDNS-Android",
-    "ri": 0,
+    "ri": 1,
     "plat": "android",
     "arch": "x64",
     "fmt": "apk",
@@ -16133,7 +16203,7 @@
    {
     "kind": "asset",
     "src": "WhiteDNS/WhiteDNS-Android",
-    "ri": 1,
+    "ri": 2,
     "plat": "android",
     "arch": "arm64",
     "fmt": "apk",
@@ -16147,7 +16217,7 @@
    {
     "kind": "asset",
     "src": "WhiteDNS/WhiteDNS-Android",
-    "ri": 1,
+    "ri": 2,
     "plat": "android",
     "arch": "armv7",
     "fmt": "apk",
@@ -16161,7 +16231,7 @@
    {
     "kind": "asset",
     "src": "WhiteDNS/WhiteDNS-Android",
-    "ri": 1,
+    "ri": 2,
     "plat": "android",
     "arch": "universal",
     "fmt": "apk",
@@ -16175,7 +16245,7 @@
    {
     "kind": "asset",
     "src": "WhiteDNS/WhiteDNS-Android",
-    "ri": 1,
+    "ri": 2,
     "plat": "android",
     "arch": "x86",
     "fmt": "apk",
@@ -16189,7 +16259,7 @@
    {
     "kind": "asset",
     "src": "WhiteDNS/WhiteDNS-Android",
-    "ri": 1,
+    "ri": 2,
     "plat": "android",
     "arch": "x64",
     "fmt": "apk",
@@ -16203,7 +16273,7 @@
    {
     "kind": "asset",
     "src": "WhiteDNS/WhiteDNS-Android",
-    "ri": 2,
+    "ri": 3,
     "plat": "android",
     "arch": "arm64",
     "fmt": "apk",
@@ -16217,7 +16287,7 @@
    {
     "kind": "asset",
     "src": "WhiteDNS/WhiteDNS-Android",
-    "ri": 2,
+    "ri": 3,
     "plat": "android",
     "arch": "armv7",
     "fmt": "apk",
@@ -16231,7 +16301,7 @@
    {
     "kind": "asset",
     "src": "WhiteDNS/WhiteDNS-Android",
-    "ri": 2,
+    "ri": 3,
     "plat": "android",
     "arch": "universal",
     "fmt": "apk",
@@ -16245,7 +16315,7 @@
    {
     "kind": "asset",
     "src": "WhiteDNS/WhiteDNS-Android",
-    "ri": 2,
+    "ri": 3,
     "plat": "android",
     "arch": "x86",
     "fmt": "apk",
@@ -16259,7 +16329,7 @@
    {
     "kind": "asset",
     "src": "WhiteDNS/WhiteDNS-Android",
-    "ri": 2,
+    "ri": 3,
     "plat": "android",
     "arch": "x64",
     "fmt": "apk",
@@ -16273,7 +16343,7 @@
    {
     "kind": "asset",
     "src": "WhiteDNS/WhiteDNS-Android",
-    "ri": 3,
+    "ri": 4,
     "plat": "android",
     "arch": "arm64",
     "fmt": "apk",
@@ -16287,7 +16357,7 @@
    {
     "kind": "asset",
     "src": "WhiteDNS/WhiteDNS-Android",
-    "ri": 3,
+    "ri": 4,
     "plat": "android",
     "arch": "armv7",
     "fmt": "apk",
@@ -16301,7 +16371,7 @@
    {
     "kind": "asset",
     "src": "WhiteDNS/WhiteDNS-Android",
-    "ri": 3,
+    "ri": 4,
     "plat": "android",
     "arch": "universal",
     "fmt": "apk",
@@ -16315,7 +16385,7 @@
    {
     "kind": "asset",
     "src": "WhiteDNS/WhiteDNS-Android",
-    "ri": 3,
+    "ri": 4,
     "plat": "android",
     "arch": "x86",
     "fmt": "apk",
@@ -16329,7 +16399,7 @@
    {
     "kind": "asset",
     "src": "WhiteDNS/WhiteDNS-Android",
-    "ri": 3,
+    "ri": 4,
     "plat": "android",
     "arch": "x64",
     "fmt": "apk",
@@ -16343,7 +16413,7 @@
    {
     "kind": "asset",
     "src": "WhiteDNS/WhiteDNS-Android",
-    "ri": 4,
+    "ri": 5,
     "plat": "android",
     "arch": "arm64",
     "fmt": "apk",
@@ -16357,7 +16427,7 @@
    {
     "kind": "asset",
     "src": "WhiteDNS/WhiteDNS-Android",
-    "ri": 4,
+    "ri": 5,
     "plat": "android",
     "arch": "armv7",
     "fmt": "apk",
@@ -16371,7 +16441,7 @@
    {
     "kind": "asset",
     "src": "WhiteDNS/WhiteDNS-Android",
-    "ri": 4,
+    "ri": 5,
     "plat": "android",
     "arch": "universal",
     "fmt": "apk",
@@ -16385,7 +16455,7 @@
    {
     "kind": "asset",
     "src": "WhiteDNS/WhiteDNS-Android",
-    "ri": 4,
+    "ri": 5,
     "plat": "android",
     "arch": "x86",
     "fmt": "apk",
@@ -16399,7 +16469,7 @@
    {
     "kind": "asset",
     "src": "WhiteDNS/WhiteDNS-Android",
-    "ri": 4,
+    "ri": 5,
     "plat": "android",
     "arch": "x64",
     "fmt": "apk",
@@ -16413,7 +16483,7 @@
    {
     "kind": "asset",
     "src": "WhiteDNS/WhiteDNS-Android",
-    "ri": 5,
+    "ri": 6,
     "plat": "android",
     "arch": "arm64",
     "fmt": "apk",
@@ -16427,7 +16497,7 @@
    {
     "kind": "asset",
     "src": "WhiteDNS/WhiteDNS-Android",
-    "ri": 5,
+    "ri": 6,
     "plat": "android",
     "arch": "armv7",
     "fmt": "apk",
@@ -16441,7 +16511,7 @@
    {
     "kind": "asset",
     "src": "WhiteDNS/WhiteDNS-Android",
-    "ri": 5,
+    "ri": 6,
     "plat": "android",
     "arch": "universal",
     "fmt": "apk",
@@ -16455,7 +16525,7 @@
    {
     "kind": "asset",
     "src": "WhiteDNS/WhiteDNS-Android",
-    "ri": 5,
+    "ri": 6,
     "plat": "android",
     "arch": "x86",
     "fmt": "apk",
@@ -16469,7 +16539,7 @@
    {
     "kind": "asset",
     "src": "WhiteDNS/WhiteDNS-Android",
-    "ri": 5,
+    "ri": 6,
     "plat": "android",
     "arch": "x64",
     "fmt": "apk",
@@ -16483,7 +16553,7 @@
    {
     "kind": "asset",
     "src": "WhiteDNS/WhiteDNS-Android",
-    "ri": 6,
+    "ri": 7,
     "plat": "android",
     "arch": "arm64",
     "fmt": "apk",
@@ -16497,7 +16567,7 @@
    {
     "kind": "asset",
     "src": "WhiteDNS/WhiteDNS-Android",
-    "ri": 6,
+    "ri": 7,
     "plat": "android",
     "arch": "armv7",
     "fmt": "apk",
@@ -16511,7 +16581,7 @@
    {
     "kind": "asset",
     "src": "WhiteDNS/WhiteDNS-Android",
-    "ri": 6,
+    "ri": 7,
     "plat": "android",
     "arch": "universal",
     "fmt": "apk",
@@ -16525,7 +16595,7 @@
    {
     "kind": "asset",
     "src": "WhiteDNS/WhiteDNS-Android",
-    "ri": 6,
+    "ri": 7,
     "plat": "android",
     "arch": "x86",
     "fmt": "apk",
@@ -16539,7 +16609,7 @@
    {
     "kind": "asset",
     "src": "WhiteDNS/WhiteDNS-Android",
-    "ri": 6,
+    "ri": 7,
     "plat": "android",
     "arch": "x64",
     "fmt": "apk",
@@ -16553,7 +16623,7 @@
    {
     "kind": "asset",
     "src": "WhiteDNS/WhiteDNS-Android",
-    "ri": 7,
+    "ri": 8,
     "plat": "android",
     "arch": "arm64",
     "fmt": "apk",
@@ -16567,7 +16637,7 @@
    {
     "kind": "asset",
     "src": "WhiteDNS/WhiteDNS-Android",
-    "ri": 7,
+    "ri": 8,
     "plat": "android",
     "arch": "armv7",
     "fmt": "apk",
@@ -16581,7 +16651,7 @@
    {
     "kind": "asset",
     "src": "WhiteDNS/WhiteDNS-Android",
-    "ri": 7,
+    "ri": 8,
     "plat": "android",
     "arch": "universal",
     "fmt": "apk",
@@ -16595,7 +16665,7 @@
    {
     "kind": "asset",
     "src": "WhiteDNS/WhiteDNS-Android",
-    "ri": 7,
+    "ri": 8,
     "plat": "android",
     "arch": "x86",
     "fmt": "apk",
@@ -16609,7 +16679,7 @@
    {
     "kind": "asset",
     "src": "WhiteDNS/WhiteDNS-Android",
-    "ri": 7,
+    "ri": 8,
     "plat": "android",
     "arch": "x64",
     "fmt": "apk",
@@ -16623,7 +16693,7 @@
    {
     "kind": "asset",
     "src": "WhiteDNS/WhiteDNS-Android",
-    "ri": 8,
+    "ri": 9,
     "plat": "android",
     "arch": "arm64",
     "fmt": "apk",
@@ -16637,7 +16707,7 @@
    {
     "kind": "asset",
     "src": "WhiteDNS/WhiteDNS-Android",
-    "ri": 8,
+    "ri": 9,
     "plat": "android",
     "arch": "armv7",
     "fmt": "apk",
@@ -16651,7 +16721,7 @@
    {
     "kind": "asset",
     "src": "WhiteDNS/WhiteDNS-Android",
-    "ri": 8,
+    "ri": 9,
     "plat": "android",
     "arch": "universal",
     "fmt": "apk",
@@ -16665,7 +16735,7 @@
    {
     "kind": "asset",
     "src": "WhiteDNS/WhiteDNS-Android",
-    "ri": 8,
+    "ri": 9,
     "plat": "android",
     "arch": "x86",
     "fmt": "apk",
@@ -16679,7 +16749,7 @@
    {
     "kind": "asset",
     "src": "WhiteDNS/WhiteDNS-Android",
-    "ri": 8,
+    "ri": 9,
     "plat": "android",
     "arch": "x64",
     "fmt": "apk",
@@ -16693,7 +16763,7 @@
    {
     "kind": "asset",
     "src": "WhiteDNS/WhiteDNS-Android",
-    "ri": 9,
+    "ri": 10,
     "plat": "android",
     "arch": "arm64",
     "fmt": "apk",
@@ -16707,7 +16777,7 @@
    {
     "kind": "asset",
     "src": "WhiteDNS/WhiteDNS-Android",
-    "ri": 9,
+    "ri": 10,
     "plat": "android",
     "arch": "armv7",
     "fmt": "apk",
@@ -16721,7 +16791,7 @@
    {
     "kind": "asset",
     "src": "WhiteDNS/WhiteDNS-Android",
-    "ri": 9,
+    "ri": 10,
     "plat": "android",
     "arch": "universal",
     "fmt": "apk",
@@ -16735,7 +16805,7 @@
    {
     "kind": "asset",
     "src": "WhiteDNS/WhiteDNS-Android",
-    "ri": 9,
+    "ri": 10,
     "plat": "android",
     "arch": "x86",
     "fmt": "apk",
@@ -16749,7 +16819,7 @@
    {
     "kind": "asset",
     "src": "WhiteDNS/WhiteDNS-Android",
-    "ri": 9,
+    "ri": 10,
     "plat": "android",
     "arch": "x64",
     "fmt": "apk",
@@ -16763,7 +16833,7 @@
    {
     "kind": "asset",
     "src": "WhiteDNS/WhiteDNS-Android",
-    "ri": 10,
+    "ri": 11,
     "plat": "android",
     "arch": "arm64",
     "fmt": "apk",
@@ -16777,7 +16847,7 @@
    {
     "kind": "asset",
     "src": "WhiteDNS/WhiteDNS-Android",
-    "ri": 10,
+    "ri": 11,
     "plat": "android",
     "arch": "armv7",
     "fmt": "apk",
@@ -16791,7 +16861,7 @@
    {
     "kind": "asset",
     "src": "WhiteDNS/WhiteDNS-Android",
-    "ri": 10,
+    "ri": 11,
     "plat": "android",
     "arch": "universal",
     "fmt": "apk",
@@ -16805,7 +16875,7 @@
    {
     "kind": "asset",
     "src": "WhiteDNS/WhiteDNS-Android",
-    "ri": 10,
+    "ri": 11,
     "plat": "android",
     "arch": "x86",
     "fmt": "apk",
@@ -16819,7 +16889,7 @@
    {
     "kind": "asset",
     "src": "WhiteDNS/WhiteDNS-Android",
-    "ri": 10,
+    "ri": 11,
     "plat": "android",
     "arch": "x64",
     "fmt": "apk",
@@ -16829,76 +16899,6 @@
     "tag": "1.6.9",
     "pre": false,
     "date": "2026-10-22T04:04:58Z"
-   },
-   {
-    "kind": "asset",
-    "src": "WhiteDNS/WhiteDNS-Android",
-    "ri": 11,
-    "plat": "android",
-    "arch": "arm64",
-    "fmt": "apk",
-    "href": "https://github.com/WhiteDNS/WhiteDNS-Android/releases/download/1.6.8/WhiteDNS-1.6.8-arm64-v8a.apk",
-    "name": "WhiteDNS-1.6.8-arm64-v8a.apk",
-    "size": 12028289,
-    "tag": "1.6.8",
-    "pre": false,
-    "date": "2026-10-18T12:25:55Z"
-   },
-   {
-    "kind": "asset",
-    "src": "WhiteDNS/WhiteDNS-Android",
-    "ri": 11,
-    "plat": "android",
-    "arch": "armv7",
-    "fmt": "apk",
-    "href": "https://github.com/WhiteDNS/WhiteDNS-Android/releases/download/1.6.8/WhiteDNS-1.6.8-armeabi-v7a.apk",
-    "name": "WhiteDNS-1.6.8-armeabi-v7a.apk",
-    "size": 12245387,
-    "tag": "1.6.8",
-    "pre": false,
-    "date": "2026-10-18T12:25:55Z"
-   },
-   {
-    "kind": "asset",
-    "src": "WhiteDNS/WhiteDNS-Android",
-    "ri": 11,
-    "plat": "android",
-    "arch": "universal",
-    "fmt": "apk",
-    "href": "https://github.com/WhiteDNS/WhiteDNS-Android/releases/download/1.6.8/WhiteDNS-1.6.8-universal.apk",
-    "name": "WhiteDNS-1.6.8-universal.apk",
-    "size": 43802135,
-    "tag": "1.6.8",
-    "pre": false,
-    "date": "2026-10-18T12:25:55Z"
-   },
-   {
-    "kind": "asset",
-    "src": "WhiteDNS/WhiteDNS-Android",
-    "ri": 11,
-    "plat": "android",
-    "arch": "x86",
-    "fmt": "apk",
-    "href": "https://github.com/WhiteDNS/WhiteDNS-Android/releases/download/1.6.8/WhiteDNS-1.6.8-x86.apk",
-    "name": "WhiteDNS-1.6.8-x86.apk",
-    "size": 13363555,
-    "tag": "1.6.8",
-    "pre": false,
-    "date": "2026-10-18T12:25:55Z"
-   },
-   {
-    "kind": "asset",
-    "src": "WhiteDNS/WhiteDNS-Android",
-    "ri": 11,
-    "plat": "android",
-    "arch": "x64",
-    "fmt": "apk",
-    "href": "https://github.com/WhiteDNS/WhiteDNS-Android/releases/download/1.6.8/WhiteDNS-1.6.8-x86_64.apk",
-    "name": "WhiteDNS-1.6.8-x86_64.apk",
-    "size": 12982642,
-    "tag": "1.6.8",
-    "pre": false,
-    "date": "2026-10-18T12:25:55Z"
    }
   ],
   "https://play.google.com/store/apps/details?id=dev.hexasoftware.v2box": [

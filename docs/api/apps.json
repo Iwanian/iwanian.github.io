@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T13:15:41.647Z",
+ "generated": "2026-12-09T07:37:07.276Z",
  "site": "https://iwanian.github.io/",
  "count": 25,
  "apps": [
@@ -665,8 +665,8 @@
    "homepage": "https://github.com/WhiteDNS/WhiteDNS-Desktop/",
    "guide_url": "",
    "guide_steps": [],
-   "version": "1.6.17",
-   "published": "2026-11-24T02:17:32Z",
+   "version": "1.6.18",
+   "published": "2026-12-09T05:18:12Z",
    "downloads": [
     {
      "platform": "android",
@@ -674,12 +674,12 @@
      "format": "apk",
      "kind": "file",
      "store": "",
-     "url": "https://github.com/WhiteDNS/WhiteDNS-Android/releases/download/1.6.17/WhiteDNS-1.6.17-arm64-v8a.apk",
-     "name": "WhiteDNS-1.6.17-arm64-v8a.apk",
-     "version": "1.6.17",
+     "url": "https://github.com/WhiteDNS/WhiteDNS-Android/releases/download/1.6.18/WhiteDNS-1.6.18-arm64-v8a.apk",
+     "name": "WhiteDNS-1.6.18-arm64-v8a.apk",
+     "version": "1.6.18",
      "prerelease": false,
      "size": 12954775,
-     "published": "2026-11-24T02:17:32Z"
+     "published": "2026-12-09T05:18:12Z"
     },
     {
      "platform": "android",
@@ -687,12 +687,12 @@
      "format": "apk",
      "kind": "file",
      "store": "",
-     "url": "https://github.com/WhiteDNS/WhiteDNS-Android/releases/download/1.6.17/WhiteDNS-1.6.17-armeabi-v7a.apk",
-     "name": "WhiteDNS-1.6.17-armeabi-v7a.apk",
-     "version": "1.6.17",
+     "url": "https://github.com/WhiteDNS/WhiteDNS-Android/releases/download/1.6.18/WhiteDNS-1.6.18-armeabi-v7a.apk",
+     "name": "WhiteDNS-1.6.18-armeabi-v7a.apk",
+     "version": "1.6.18",
      "prerelease": false,
      "size": 13233313,
-     "published": "2026-11-24T02:17:32Z"
+     "published": "2026-12-09T05:18:12Z"
     },
     {
      "platform": "android",
@@ -700,12 +700,12 @@
      "format": "apk",
      "kind": "file",
      "store": "",
-     "url": "https://github.com/WhiteDNS/WhiteDNS-Android/releases/download/1.6.17/WhiteDNS-1.6.17-universal.apk",
-     "name": "WhiteDNS-1.6.17-universal.apk",
-     "version": "1.6.17",
+     "url": "https://github.com/WhiteDNS/WhiteDNS-Android/releases/download/1.6.18/WhiteDNS-1.6.18-universal.apk",
+     "name": "WhiteDNS-1.6.18-universal.apk",
+     "version": "1.6.18",
      "prerelease": false,
-     "size": 47640877,
-     "published": "2026-11-24T02:17:32Z"
+     "size": 47644973,
+     "published": "2026-12-09T05:18:12Z"
     },
     {
      "platform": "android",
@@ -713,12 +713,12 @@
      "format": "apk",
      "kind": "file",
      "store": "",
-     "url": "https://github.com/WhiteDNS/WhiteDNS-Android/releases/download/1.6.17/WhiteDNS-1.6.17-x86_64.apk",
-     "name": "WhiteDNS-1.6.17-x86_64.apk",
-     "version": "1.6.17",
+     "url": "https://github.com/WhiteDNS/WhiteDNS-Android/releases/download/1.6.18/WhiteDNS-1.6.18-x86_64.apk",
+     "name": "WhiteDNS-1.6.18-x86_64.apk",
+     "version": "1.6.18",
      "prerelease": false,
      "size": 14003336,
-     "published": "2026-11-24T02:17:32Z"
+     "published": "2026-12-09T05:18:12Z"
     },
     {
      "platform": "android",
@@ -726,12 +726,12 @@
      "format": "apk",
      "kind": "file",
      "store": "",
-     "url": "https://github.com/WhiteDNS/WhiteDNS-Android/releases/download/1.6.17/WhiteDNS-1.6.17-x86.apk",
-     "name": "WhiteDNS-1.6.17-x86.apk",
-     "version": "1.6.17",
+     "url": "https://github.com/WhiteDNS/WhiteDNS-Android/releases/download/1.6.18/WhiteDNS-1.6.18-x86.apk",
+     "name": "WhiteDNS-1.6.18-x86.apk",
+     "version": "1.6.18",
      "prerelease": false,
      "size": 14408825,
-     "published": "2026-11-24T02:17:32Z"
+     "published": "2026-12-09T05:18:12Z"
     },
     {
      "platform": "windows",
@@ -739,12 +739,12 @@
      "format": "portable",
      "kind": "file",
      "store": "",
-     "url": "https://github.com/WhiteDNS/WhiteDNS-Desktop/releases/download/desktop-v1.4.10/WhiteDNS-Desktop-1.4.10-windows-arm64-windows-on-arm.zip",
-     "name": "WhiteDNS-Desktop-1.4.10-windows-arm64-windows-on-arm.zip",
-     "version": "desktop-v1.4.10",
+     "url": "https://github.com/WhiteDNS/WhiteDNS-Desktop/releases/download/desktop-v1.4.11/WhiteDNS-Desktop-1.4.11-windows-arm64-windows-on-arm.zip",
+     "name": "WhiteDNS-Desktop-1.4.11-windows-arm64-windows-on-arm.zip",
+     "version": "desktop-v1.4.11",
      "prerelease": false,
-     "size": 34045483,
-     "published": "2026-11-04T22:35:55Z"
+     "size": 34047089,
+     "published": "2026-12-09T04:55:35Z"
     },
     {
      "platform": "windows",
@@ -752,12 +752,12 @@
      "format": "portable",
      "kind": "file",
      "store": "",
-     "url": "https://github.com/WhiteDNS/WhiteDNS-Desktop/releases/download/desktop-v1.4.10/WhiteDNS-Desktop-1.4.10-windows-x64.zip",
-     "name": "WhiteDNS-Desktop-1.4.10-windows-x64.zip",
-     "version": "desktop-v1.4.10",
+     "url": "https://github.com/WhiteDNS/WhiteDNS-Desktop/releases/download/desktop-v1.4.11/WhiteDNS-Desktop-1.4.11-windows-x64.zip",
+     "name": "WhiteDNS-Desktop-1.4.11-windows-x64.zip",
+     "version": "desktop-v1.4.11",
      "prerelease": false,
-     "size": 37461123,
-     "published": "2026-11-04T22:35:55Z"
+     "size": 37467758,
+     "published": "2026-12-09T04:55:35Z"
     },
     {
      "platform": "macos",
@@ -765,12 +765,12 @@
      "format": "zip",
      "kind": "file",
      "store": "",
-     "url": "https://github.com/WhiteDNS/WhiteDNS-Desktop/releases/download/desktop-v1.4.10/WhiteDNS-Desktop-1.4.10-macos-arm64.zip",
-     "name": "WhiteDNS-Desktop-1.4.10-macos-arm64.zip",
-     "version": "desktop-v1.4.10",
+     "url": "https://github.com/WhiteDNS/WhiteDNS-Desktop/releases/download/desktop-v1.4.11/WhiteDNS-Desktop-1.4.11-macos-arm64.zip",
+     "name": "WhiteDNS-Desktop-1.4.11-macos-arm64.zip",
+     "version": "desktop-v1.4.11",
      "prerelease": false,
-     "size": 34997905,
-     "published": "2026-11-04T22:35:55Z"
+     "size": 34999645,
+     "published": "2026-12-09T04:55:35Z"
     },
     {
      "platform": "macos",
@@ -778,12 +778,12 @@
      "format": "zip",
      "kind": "file",
      "store": "",
-     "url": "https://github.com/WhiteDNS/WhiteDNS-Desktop/releases/download/desktop-v1.4.10/WhiteDNS-Desktop-1.4.10-macos-amd64.zip",
-     "name": "WhiteDNS-Desktop-1.4.10-macos-amd64.zip",
-     "version": "desktop-v1.4.10",
+     "url": "https://github.com/WhiteDNS/WhiteDNS-Desktop/releases/download/desktop-v1.4.11/WhiteDNS-Desktop-1.4.11-macos-amd64.zip",
+     "name": "WhiteDNS-Desktop-1.4.11-macos-amd64.zip",
+     "version": "desktop-v1.4.11",
      "prerelease": false,
-     "size": 36707039,
-     "published": "2026-11-04T22:35:55Z"
+     "size": 36707139,
+     "published": "2026-12-09T04:55:35Z"
     },
     {
      "platform": "linux",
@@ -791,12 +791,12 @@
      "format": "deb",
      "kind": "file",
      "store": "",
-     "url": "https://github.com/WhiteDNS/WhiteDNS-Desktop/releases/download/desktop-v1.4.10/WhiteDNS-Desktop-1.4.10-linux-arm64.deb",
-     "name": "WhiteDNS-Desktop-1.4.10-linux-arm64.deb",
-     "version": "desktop-v1.4.10",
+     "url": "https://github.com/WhiteDNS/WhiteDNS-Desktop/releases/download/desktop-v1.4.11/WhiteDNS-Desktop-1.4.11-linux-arm64.deb",
+     "name": "WhiteDNS-Desktop-1.4.11-linux-arm64.deb",
+     "version": "desktop-v1.4.11",
      "prerelease": false,
-     "size": 25400140,
-     "published": "2026-11-04T22:35:55Z"
+     "size": 25401740,
+     "published": "2026-12-09T04:55:35Z"
     },
     {
      "platform": "linux",
@@ -804,12 +804,12 @@
      "format": "rpm",
      "kind": "file",
      "store": "",
-     "url": "https://github.com/WhiteDNS/WhiteDNS-Desktop/releases/download/desktop-v1.4.10/WhiteDNS-Desktop-1.4.10-linux-arm64.rpm",
-     "name": "WhiteDNS-Desktop-1.4.10-linux-arm64.rpm",
-     "version": "desktop-v1.4.10",
+     "url": "https://github.com/WhiteDNS/WhiteDNS-Desktop/releases/download/desktop-v1.4.11/WhiteDNS-Desktop-1.4.11-linux-arm64.rpm",
+     "name": "WhiteDNS-Desktop-1.4.11-linux-arm64.rpm",
+     "version": "desktop-v1.4.11",
      "prerelease": false,
-     "size": 33899403,
-     "published": "2026-11-04T22:35:55Z"
+     "size": 33900722,
+     "published": "2026-12-09T04:55:35Z"
     },
     {
      "platform": "linux",
@@ -817,12 +817,12 @@
      "format": "archive",
      "kind": "file",
      "store": "",
-     "url": "https://github.com/WhiteDNS/WhiteDNS-Desktop/releases/download/desktop-v1.4.10/WhiteDNS-Desktop-1.4.10-linux-arm64.tar.gz",
-     "name": "WhiteDNS-Desktop-1.4.10-linux-arm64.tar.gz",
-     "version": "desktop-v1.4.10",
+     "url": "https://github.com/WhiteDNS/WhiteDNS-Desktop/releases/download/desktop-v1.4.11/WhiteDNS-Desktop-1.4.11-linux-arm64.tar.gz",
+     "name": "WhiteDNS-Desktop-1.4.11-linux-arm64.tar.gz",
+     "version": "desktop-v1.4.11",
      "prerelease": false,
-     "size": 34160793,
-     "published": "2026-11-04T22:35:55Z"
+     "size": 34160339,
+     "published": "2026-12-09T04:55:35Z"
     },
     {
      "platform": "linux",
@@ -830,12 +830,12 @@
      "format": "appimage",
      "kind": "file",
      "store": "",
-     "url": "https://github.com/WhiteDNS/WhiteDNS-Desktop/releases/download/desktop-v1.4.10/WhiteDNS-Desktop-1.4.10-linux-amd64.AppImage",
-     "name": "WhiteDNS-Desktop-1.4.10-linux-amd64.AppImage",
-     "version": "desktop-v1.4.10",
+     "url": "https://github.com/WhiteDNS/WhiteDNS-Desktop/releases/download/desktop-v1.4.11/WhiteDNS-Desktop-1.4.11-linux-amd64.AppImage",
+     "name": "WhiteDNS-Desktop-1.4.11-linux-amd64.AppImage",
+     "version": "desktop-v1.4.11",
      "prerelease": false,
-     "size": 103721464,
-     "published": "2026-11-04T22:35:55Z"
+     "size": 103705080,
+     "published": "2026-12-09T04:55:35Z"
     },
     {
      "platform": "linux",
@@ -843,12 +843,12 @@
      "format": "deb",
      "kind": "file",
      "store": "",
-     "url": "https://github.com/WhiteDNS/WhiteDNS-Desktop/releases/download/desktop-v1.4.10/WhiteDNS-Desktop-1.4.10-linux-amd64.deb",
-     "name": "WhiteDNS-Desktop-1.4.10-linux-amd64.deb",
-     "version": "desktop-v1.4.10",
+     "url": "https://github.com/WhiteDNS/WhiteDNS-Desktop/releases/download/desktop-v1.4.11/WhiteDNS-Desktop-1.4.11-linux-amd64.deb",
+     "name": "WhiteDNS-Desktop-1.4.11-linux-amd64.deb",
+     "version": "desktop-v1.4.11",
      "prerelease": false,
-     "size": 28196058,
-     "published": "2026-11-04T22:35:55Z"
+     "size": 28199264,
+     "published": "2026-12-09T04:55:35Z"
     },
     {
      "platform": "linux",
@@ -856,12 +856,12 @@
      "format": "rpm",
      "kind": "file",
      "store": "",
-     "url": "https://github.com/WhiteDNS/WhiteDNS-Desktop/releases/download/desktop-v1.4.10/WhiteDNS-Desktop-1.4.10-linux-amd64.rpm",
-     "name": "WhiteDNS-Desktop-1.4.10-linux-amd64.rpm",
-     "version": "desktop-v1.4.10",
+     "url": "https://github.com/WhiteDNS/WhiteDNS-Desktop/releases/download/desktop-v1.4.11/WhiteDNS-Desktop-1.4.11-linux-amd64.rpm",
+     "name": "WhiteDNS-Desktop-1.4.11-linux-amd64.rpm",
+     "version": "desktop-v1.4.11",
      "prerelease": false,
-     "size": 36883590,
-     "published": "2026-11-04T22:35:55Z"
+     "size": 36885436,
+     "published": "2026-12-09T04:55:35Z"
     },
     {
      "platform": "linux",
@@ -869,12 +869,12 @@
      "format": "archive",
      "kind": "file",
      "store": "",
-     "url": "https://github.com/WhiteDNS/WhiteDNS-Desktop/releases/download/desktop-v1.4.10/WhiteDNS-Desktop-1.4.10-linux-amd64.tar.gz",
-     "name": "WhiteDNS-Desktop-1.4.10-linux-amd64.tar.gz",
-     "version": "desktop-v1.4.10",
+     "url": "https://github.com/WhiteDNS/WhiteDNS-Desktop/releases/download/desktop-v1.4.11/WhiteDNS-Desktop-1.4.11-linux-amd64.tar.gz",
+     "name": "WhiteDNS-Desktop-1.4.11-linux-amd64.tar.gz",
+     "version": "desktop-v1.4.11",
      "prerelease": false,
-     "size": 37218914,
-     "published": "2026-11-04T22:35:55Z"
+     "size": 37220068,
+     "published": "2026-12-09T04:55:35Z"
     }
    ]
   },

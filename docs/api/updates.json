@@ -1,7 +1,16 @@
 {
- "generated": "2026-12-06T13:15:41.647Z",
- "seq": 200,
+ "generated": "2026-12-09T07:37:07.276Z",
+ "seq": 201,
  "updates": [
+  {
+   "app": "a7lmtvl",
+   "name": "WHITE DNS",
+   "type": "update",
+   "version": "1.6.18",
+   "previous": "1.6.17",
+   "t": "2026-12-09T07:37:07.276Z",
+   "id": 201
+  },
   {
    "app": "hiddify",
    "name": "Hiddify",
@@ -892,15 +901,6 @@
    "previous": "",
    "t": "2026-10-15T22:00:00.116Z",
    "id": 102
-  },
-  {
-   "app": "ahv3fio",
-   "name": "NPV TUNNEL",
-   "type": "new",
-   "version": "",
-   "previous": "",
-   "t": "2026-10-15T22:00:00.116Z",
-   "id": 101
   }
  ]
 }
