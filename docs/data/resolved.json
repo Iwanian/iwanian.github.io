@@ -1,5 +1,5 @@
 {
- "t": "2026-12-11T03:58:10.450Z",
+ "t": "2026-12-11T20:24:29.634Z",
  "links": {
   "https://github.com/hiddify/hiddify-app/releases": [
    {
@@ -4665,6 +4665,510 @@
     "plat": "linux",
     "arch": "x64",
     "fmt": "archive",
+    "href": "https://github.com/2dust/v2rayN/releases/download/8.0.4/v2rayN-linux-64-aot.zip",
+    "name": "v2rayN-linux-64-aot.zip",
+    "size": 119327018,
+    "tag": "8.0.4",
+    "pre": true,
+    "date": "2026-12-11T07:41:37Z"
+   },
+   {
+    "kind": "asset",
+    "src": "2dust/v2rayN",
+    "ri": 0,
+    "plat": "linux",
+    "arch": "x64",
+    "fmt": "archive",
+    "href": "https://github.com/2dust/v2rayN/releases/download/8.0.4/v2rayN-linux-64-WebAPI-update.zip",
+    "name": "v2rayN-linux-64-WebAPI-update.zip",
+    "size": 50041496,
+    "tag": "8.0.4",
+    "pre": true,
+    "date": "2026-12-11T07:41:37Z"
+   },
+   {
+    "kind": "asset",
+    "src": "2dust/v2rayN",
+    "ri": 0,
+    "plat": "linux",
+    "arch": "x64",
+    "fmt": "archive",
+    "href": "https://github.com/2dust/v2rayN/releases/download/8.0.4/v2rayN-linux-64-WebAPI.zip",
+    "name": "v2rayN-linux-64-WebAPI.zip",
+    "size": 131524137,
+    "tag": "8.0.4",
+    "pre": true,
+    "date": "2026-12-11T07:41:37Z"
+   },
+   {
+    "kind": "asset",
+    "src": "2dust/v2rayN",
+    "ri": 0,
+    "plat": "linux",
+    "arch": "x64",
+    "fmt": "archive",
+    "href": "https://github.com/2dust/v2rayN/releases/download/8.0.4/v2rayN-linux-64.zip",
+    "name": "v2rayN-linux-64.zip",
+    "size": 144661612,
+    "tag": "8.0.4",
+    "pre": true,
+    "date": "2026-12-11T07:41:37Z"
+   },
+   {
+    "kind": "asset",
+    "src": "2dust/v2rayN",
+    "ri": 0,
+    "plat": "linux",
+    "arch": "arm64",
+    "fmt": "archive",
+    "href": "https://github.com/2dust/v2rayN/releases/download/8.0.4/v2rayN-linux-arm64-aot.zip",
+    "name": "v2rayN-linux-arm64-aot.zip",
+    "size": 111448000,
+    "tag": "8.0.4",
+    "pre": true,
+    "date": "2026-12-11T07:41:37Z"
+   },
+   {
+    "kind": "asset",
+    "src": "2dust/v2rayN",
+    "ri": 0,
+    "plat": "linux",
+    "arch": "arm64",
+    "fmt": "archive",
+    "href": "https://github.com/2dust/v2rayN/releases/download/8.0.4/v2rayN-linux-arm64-WebAPI-update.zip",
+    "name": "v2rayN-linux-arm64-WebAPI-update.zip",
+    "size": 47870233,
+    "tag": "8.0.4",
+    "pre": true,
+    "date": "2026-12-11T07:41:37Z"
+   },
+   {
+    "kind": "asset",
+    "src": "2dust/v2rayN",
+    "ri": 0,
+    "plat": "linux",
+    "arch": "arm64",
+    "fmt": "archive",
+    "href": "https://github.com/2dust/v2rayN/releases/download/8.0.4/v2rayN-linux-arm64-WebAPI.zip",
+    "name": "v2rayN-linux-arm64-WebAPI.zip",
+    "size": 123479473,
+    "tag": "8.0.4",
+    "pre": true,
+    "date": "2026-12-11T07:41:37Z"
+   },
+   {
+    "kind": "asset",
+    "src": "2dust/v2rayN",
+    "ri": 0,
+    "plat": "linux",
+    "arch": "arm64",
+    "fmt": "archive",
+    "href": "https://github.com/2dust/v2rayN/releases/download/8.0.4/v2rayN-linux-arm64.zip",
+    "name": "v2rayN-linux-arm64.zip",
+    "size": 136145746,
+    "tag": "8.0.4",
+    "pre": true,
+    "date": "2026-12-11T07:41:37Z"
+   },
+   {
+    "kind": "asset",
+    "src": "2dust/v2rayN",
+    "ri": 0,
+    "plat": "linux",
+    "arch": "",
+    "fmt": "archive",
+    "href": "https://github.com/2dust/v2rayN/releases/download/8.0.4/v2rayN-linux-loong64-WebAPI-update.zip",
+    "name": "v2rayN-linux-loong64-WebAPI-update.zip",
+    "size": 44154064,
+    "tag": "8.0.4",
+    "pre": true,
+    "date": "2026-12-11T07:41:37Z"
+   },
+   {
+    "kind": "asset",
+    "src": "2dust/v2rayN",
+    "ri": 0,
+    "plat": "linux",
+    "arch": "",
+    "fmt": "archive",
+    "href": "https://github.com/2dust/v2rayN/releases/download/8.0.4/v2rayN-linux-loong64-WebAPI.zip",
+    "name": "v2rayN-linux-loong64-WebAPI.zip",
+    "size": 119033121,
+    "tag": "8.0.4",
+    "pre": true,
+    "date": "2026-12-11T07:41:37Z"
+   },
+   {
+    "kind": "asset",
+    "src": "2dust/v2rayN",
+    "ri": 0,
+    "plat": "linux",
+    "arch": "",
+    "fmt": "archive",
+    "href": "https://github.com/2dust/v2rayN/releases/download/8.0.4/v2rayN-linux-riscv64-WebAPI-update.zip",
+    "name": "v2rayN-linux-riscv64-WebAPI-update.zip",
+    "size": 135136599,
+    "tag": "8.0.4",
+    "pre": true,
+    "date": "2026-12-11T07:41:37Z"
+   },
+   {
+    "kind": "asset",
+    "src": "2dust/v2rayN",
+    "ri": 0,
+    "plat": "linux",
+    "arch": "",
+    "fmt": "archive",
+    "href": "https://github.com/2dust/v2rayN/releases/download/8.0.4/v2rayN-linux-riscv64-WebAPI.zip",
+    "name": "v2rayN-linux-riscv64-WebAPI.zip",
+    "size": 208555796,
+    "tag": "8.0.4",
+    "pre": true,
+    "date": "2026-12-11T07:41:37Z"
+   },
+   {
+    "kind": "asset",
+    "src": "2dust/v2rayN",
+    "ri": 0,
+    "plat": "macos",
+    "arch": "x64",
+    "fmt": "zip",
+    "href": "https://github.com/2dust/v2rayN/releases/download/8.0.4/v2rayN-macos-64-aot.zip",
+    "name": "v2rayN-macos-64-aot.zip",
+    "size": 119620544,
+    "tag": "8.0.4",
+    "pre": true,
+    "date": "2026-12-11T07:41:37Z"
+   },
+   {
+    "kind": "asset",
+    "src": "2dust/v2rayN",
+    "ri": 0,
+    "plat": "macos",
+    "arch": "x64",
+    "fmt": "dmg",
+    "href": "https://github.com/2dust/v2rayN/releases/download/8.0.4/v2rayN-macos-64.dmg",
+    "name": "v2rayN-macos-64.dmg",
+    "size": 144905632,
+    "tag": "8.0.4",
+    "pre": true,
+    "date": "2026-12-11T07:41:37Z"
+   },
+   {
+    "kind": "asset",
+    "src": "2dust/v2rayN",
+    "ri": 0,
+    "plat": "macos",
+    "arch": "x64",
+    "fmt": "zip",
+    "href": "https://github.com/2dust/v2rayN/releases/download/8.0.4/v2rayN-macos-64.zip",
+    "name": "v2rayN-macos-64.zip",
+    "size": 147208339,
+    "tag": "8.0.4",
+    "pre": true,
+    "date": "2026-12-11T07:41:37Z"
+   },
+   {
+    "kind": "asset",
+    "src": "2dust/v2rayN",
+    "ri": 0,
+    "plat": "macos",
+    "arch": "arm64",
+    "fmt": "zip",
+    "href": "https://github.com/2dust/v2rayN/releases/download/8.0.4/v2rayN-macos-arm64-aot.zip",
+    "name": "v2rayN-macos-arm64-aot.zip",
+    "size": 112729195,
+    "tag": "8.0.4",
+    "pre": true,
+    "date": "2026-12-11T07:41:37Z"
+   },
+   {
+    "kind": "asset",
+    "src": "2dust/v2rayN",
+    "ri": 0,
+    "plat": "macos",
+    "arch": "arm64",
+    "fmt": "dmg",
+    "href": "https://github.com/2dust/v2rayN/releases/download/8.0.4/v2rayN-macos-arm64.dmg",
+    "name": "v2rayN-macos-arm64.dmg",
+    "size": 137719231,
+    "tag": "8.0.4",
+    "pre": true,
+    "date": "2026-12-11T07:41:37Z"
+   },
+   {
+    "kind": "asset",
+    "src": "2dust/v2rayN",
+    "ri": 0,
+    "plat": "macos",
+    "arch": "arm64",
+    "fmt": "zip",
+    "href": "https://github.com/2dust/v2rayN/releases/download/8.0.4/v2rayN-macos-arm64.zip",
+    "name": "v2rayN-macos-arm64.zip",
+    "size": 139728674,
+    "tag": "8.0.4",
+    "pre": true,
+    "date": "2026-12-11T07:41:37Z"
+   },
+   {
+    "kind": "asset",
+    "src": "2dust/v2rayN",
+    "ri": 0,
+    "plat": "windows",
+    "arch": "x64",
+    "fmt": "portable",
+    "href": "https://github.com/2dust/v2rayN/releases/download/8.0.4/v2rayN-windows-64-desktop-aot.zip",
+    "name": "v2rayN-windows-64-desktop-aot.zip",
+    "size": 119325147,
+    "tag": "8.0.4",
+    "pre": true,
+    "date": "2026-12-11T07:41:37Z"
+   },
+   {
+    "kind": "asset",
+    "src": "2dust/v2rayN",
+    "ri": 0,
+    "plat": "windows",
+    "arch": "x64",
+    "fmt": "installer",
+    "href": "https://github.com/2dust/v2rayN/releases/download/8.0.4/v2rayN-windows-64-desktop.exe",
+    "name": "v2rayN-windows-64-desktop.exe",
+    "size": 129055033,
+    "tag": "8.0.4",
+    "pre": true,
+    "date": "2026-12-11T07:41:37Z"
+   },
+   {
+    "kind": "asset",
+    "src": "2dust/v2rayN",
+    "ri": 0,
+    "plat": "windows",
+    "arch": "x64",
+    "fmt": "portable",
+    "href": "https://github.com/2dust/v2rayN/releases/download/8.0.4/v2rayN-windows-64-desktop.zip",
+    "name": "v2rayN-windows-64-desktop.zip",
+    "size": 146871587,
+    "tag": "8.0.4",
+    "pre": true,
+    "date": "2026-12-11T07:41:37Z"
+   },
+   {
+    "kind": "asset",
+    "src": "2dust/v2rayN",
+    "ri": 0,
+    "plat": "windows",
+    "arch": "x64",
+    "fmt": "portable",
+    "href": "https://github.com/2dust/v2rayN/releases/download/8.0.4/v2rayN-windows-64-WebAPI-update.zip",
+    "name": "v2rayN-windows-64-WebAPI-update.zip",
+    "size": 57419135,
+    "tag": "8.0.4",
+    "pre": true,
+    "date": "2026-12-11T07:41:37Z"
+   },
+   {
+    "kind": "asset",
+    "src": "2dust/v2rayN",
+    "ri": 0,
+    "plat": "windows",
+    "arch": "x64",
+    "fmt": "portable",
+    "href": "https://github.com/2dust/v2rayN/releases/download/8.0.4/v2rayN-windows-64-WebAPI.zip",
+    "name": "v2rayN-windows-64-WebAPI.zip",
+    "size": 140872375,
+    "tag": "8.0.4",
+    "pre": true,
+    "date": "2026-12-11T07:41:37Z"
+   },
+   {
+    "kind": "asset",
+    "src": "2dust/v2rayN",
+    "ri": 0,
+    "plat": "windows",
+    "arch": "x64",
+    "fmt": "installer",
+    "href": "https://github.com/2dust/v2rayN/releases/download/8.0.4/v2rayN-windows-64.exe",
+    "name": "v2rayN-windows-64.exe",
+    "size": 128000489,
+    "tag": "8.0.4",
+    "pre": true,
+    "date": "2026-12-11T07:41:37Z"
+   },
+   {
+    "kind": "asset",
+    "src": "2dust/v2rayN",
+    "ri": 0,
+    "plat": "windows",
+    "arch": "x64",
+    "fmt": "portable",
+    "href": "https://github.com/2dust/v2rayN/releases/download/8.0.4/v2rayN-windows-64.zip",
+    "name": "v2rayN-windows-64.zip",
+    "size": 170038994,
+    "tag": "8.0.4",
+    "pre": true,
+    "date": "2026-12-11T07:41:37Z"
+   },
+   {
+    "kind": "asset",
+    "src": "2dust/v2rayN",
+    "ri": 0,
+    "plat": "windows",
+    "arch": "",
+    "fmt": "installer",
+    "href": "https://github.com/2dust/v2rayN/releases/download/8.0.4/v2rayN-windows-86-desktop.exe",
+    "name": "v2rayN-windows-86-desktop.exe",
+    "size": 119394301,
+    "tag": "8.0.4",
+    "pre": true,
+    "date": "2026-12-11T07:41:37Z"
+   },
+   {
+    "kind": "asset",
+    "src": "2dust/v2rayN",
+    "ri": 0,
+    "plat": "windows",
+    "arch": "",
+    "fmt": "portable",
+    "href": "https://github.com/2dust/v2rayN/releases/download/8.0.4/v2rayN-windows-86-desktop.zip",
+    "name": "v2rayN-windows-86-desktop.zip",
+    "size": 147351741,
+    "tag": "8.0.4",
+    "pre": true,
+    "date": "2026-12-11T07:41:37Z"
+   },
+   {
+    "kind": "asset",
+    "src": "2dust/v2rayN",
+    "ri": 0,
+    "plat": "windows",
+    "arch": "",
+    "fmt": "installer",
+    "href": "https://github.com/2dust/v2rayN/releases/download/8.0.4/v2rayN-windows-86.exe",
+    "name": "v2rayN-windows-86.exe",
+    "size": 117620357,
+    "tag": "8.0.4",
+    "pre": true,
+    "date": "2026-12-11T07:41:37Z"
+   },
+   {
+    "kind": "asset",
+    "src": "2dust/v2rayN",
+    "ri": 0,
+    "plat": "windows",
+    "arch": "",
+    "fmt": "portable",
+    "href": "https://github.com/2dust/v2rayN/releases/download/8.0.4/v2rayN-windows-86.zip",
+    "name": "v2rayN-windows-86.zip",
+    "size": 142266351,
+    "tag": "8.0.4",
+    "pre": true,
+    "date": "2026-12-11T07:41:37Z"
+   },
+   {
+    "kind": "asset",
+    "src": "2dust/v2rayN",
+    "ri": 0,
+    "plat": "windows",
+    "arch": "arm64",
+    "fmt": "portable",
+    "href": "https://github.com/2dust/v2rayN/releases/download/8.0.4/v2rayN-windows-arm64-desktop-aot.zip",
+    "name": "v2rayN-windows-arm64-desktop-aot.zip",
+    "size": 110143532,
+    "tag": "8.0.4",
+    "pre": true,
+    "date": "2026-12-11T07:41:37Z"
+   },
+   {
+    "kind": "asset",
+    "src": "2dust/v2rayN",
+    "ri": 0,
+    "plat": "windows",
+    "arch": "arm64",
+    "fmt": "installer",
+    "href": "https://github.com/2dust/v2rayN/releases/download/8.0.4/v2rayN-windows-arm64-desktop.exe",
+    "name": "v2rayN-windows-arm64-desktop.exe",
+    "size": 121270853,
+    "tag": "8.0.4",
+    "pre": true,
+    "date": "2026-12-11T07:41:37Z"
+   },
+   {
+    "kind": "asset",
+    "src": "2dust/v2rayN",
+    "ri": 0,
+    "plat": "windows",
+    "arch": "arm64",
+    "fmt": "portable",
+    "href": "https://github.com/2dust/v2rayN/releases/download/8.0.4/v2rayN-windows-arm64-desktop.zip",
+    "name": "v2rayN-windows-arm64-desktop.zip",
+    "size": 137173029,
+    "tag": "8.0.4",
+    "pre": true,
+    "date": "2026-12-11T07:41:37Z"
+   },
+   {
+    "kind": "asset",
+    "src": "2dust/v2rayN",
+    "ri": 0,
+    "plat": "windows",
+    "arch": "arm64",
+    "fmt": "portable",
+    "href": "https://github.com/2dust/v2rayN/releases/download/8.0.4/v2rayN-windows-arm64-WebAPI-update.zip",
+    "name": "v2rayN-windows-arm64-WebAPI-update.zip",
+    "size": 54957947,
+    "tag": "8.0.4",
+    "pre": true,
+    "date": "2026-12-11T07:41:37Z"
+   },
+   {
+    "kind": "asset",
+    "src": "2dust/v2rayN",
+    "ri": 0,
+    "plat": "windows",
+    "arch": "arm64",
+    "fmt": "portable",
+    "href": "https://github.com/2dust/v2rayN/releases/download/8.0.4/v2rayN-windows-arm64-WebAPI.zip",
+    "name": "v2rayN-windows-arm64-WebAPI.zip",
+    "size": 131297154,
+    "tag": "8.0.4",
+    "pre": true,
+    "date": "2026-12-11T07:41:37Z"
+   },
+   {
+    "kind": "asset",
+    "src": "2dust/v2rayN",
+    "ri": 0,
+    "plat": "windows",
+    "arch": "arm64",
+    "fmt": "installer",
+    "href": "https://github.com/2dust/v2rayN/releases/download/8.0.4/v2rayN-windows-arm64.exe",
+    "name": "v2rayN-windows-arm64.exe",
+    "size": 116279951,
+    "tag": "8.0.4",
+    "pre": true,
+    "date": "2026-12-11T07:41:37Z"
+   },
+   {
+    "kind": "asset",
+    "src": "2dust/v2rayN",
+    "ri": 0,
+    "plat": "windows",
+    "arch": "arm64",
+    "fmt": "portable",
+    "href": "https://github.com/2dust/v2rayN/releases/download/8.0.4/v2rayN-windows-arm64.zip",
+    "name": "v2rayN-windows-arm64.zip",
+    "size": 157296713,
+    "tag": "8.0.4",
+    "pre": true,
+    "date": "2026-12-11T07:41:37Z"
+   },
+   {
+    "kind": "asset",
+    "src": "2dust/v2rayN",
+    "ri": 1,
+    "plat": "linux",
+    "arch": "x64",
+    "fmt": "archive",
     "href": "https://github.com/2dust/v2rayN/releases/download/8.0.3/v2rayN-linux-64-aot.zip",
     "name": "v2rayN-linux-64-aot.zip",
     "size": 119035704,
@@ -4675,7 +5179,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 0,
+    "ri": 1,
     "plat": "linux",
     "arch": "x64",
     "fmt": "archive",
@@ -4689,7 +5193,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 0,
+    "ri": 1,
     "plat": "linux",
     "arch": "x64",
     "fmt": "archive",
@@ -4703,7 +5207,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 0,
+    "ri": 1,
     "plat": "linux",
     "arch": "x64",
     "fmt": "deb",
@@ -4717,7 +5221,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 0,
+    "ri": 1,
     "plat": "linux",
     "arch": "x64",
     "fmt": "archive",
@@ -4731,7 +5235,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 0,
+    "ri": 1,
     "plat": "linux",
     "arch": "",
     "fmt": "deb",
@@ -4745,7 +5249,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 0,
+    "ri": 1,
     "plat": "linux",
     "arch": "arm64",
     "fmt": "archive",
@@ -4759,7 +5263,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 0,
+    "ri": 1,
     "plat": "linux",
     "arch": "arm64",
     "fmt": "archive",
@@ -4773,7 +5277,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 0,
+    "ri": 1,
     "plat": "linux",
     "arch": "arm64",
     "fmt": "archive",
@@ -4787,7 +5291,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 0,
+    "ri": 1,
     "plat": "linux",
     "arch": "arm64",
     "fmt": "deb",
@@ -4801,7 +5305,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 0,
+    "ri": 1,
     "plat": "linux",
     "arch": "arm64",
     "fmt": "archive",
@@ -4815,7 +5319,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 0,
+    "ri": 1,
     "plat": "linux",
     "arch": "",
     "fmt": "archive",
@@ -4829,7 +5333,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 0,
+    "ri": 1,
     "plat": "linux",
     "arch": "",
     "fmt": "archive",
@@ -4843,7 +5347,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 0,
+    "ri": 1,
     "plat": "linux",
     "arch": "",
     "fmt": "deb",
@@ -4857,7 +5361,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 0,
+    "ri": 1,
     "plat": "linux",
     "arch": "",
     "fmt": "deb",
@@ -4871,7 +5375,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 0,
+    "ri": 1,
     "plat": "linux",
     "arch": "x64",
     "fmt": "rpm",
@@ -4885,7 +5389,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 0,
+    "ri": 1,
     "plat": "linux",
     "arch": "",
     "fmt": "rpm",
@@ -4899,7 +5403,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 0,
+    "ri": 1,
     "plat": "linux",
     "arch": "arm64",
     "fmt": "rpm",
@@ -4913,7 +5417,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 0,
+    "ri": 1,
     "plat": "linux",
     "arch": "",
     "fmt": "rpm",
@@ -4927,7 +5431,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 0,
+    "ri": 1,
     "plat": "linux",
     "arch": "",
     "fmt": "rpm",
@@ -4941,7 +5445,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 0,
+    "ri": 1,
     "plat": "linux",
     "arch": "",
     "fmt": "rpm",
@@ -4955,7 +5459,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 0,
+    "ri": 1,
     "plat": "linux",
     "arch": "",
     "fmt": "archive",
@@ -4969,7 +5473,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 0,
+    "ri": 1,
     "plat": "linux",
     "arch": "",
     "fmt": "archive",
@@ -4983,7 +5487,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 0,
+    "ri": 1,
     "plat": "linux",
     "arch": "",
     "fmt": "deb",
@@ -4997,7 +5501,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 0,
+    "ri": 1,
     "plat": "macos",
     "arch": "x64",
     "fmt": "zip",
@@ -5011,7 +5515,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 0,
+    "ri": 1,
     "plat": "macos",
     "arch": "x64",
     "fmt": "dmg",
@@ -5025,7 +5529,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 0,
+    "ri": 1,
     "plat": "macos",
     "arch": "x64",
     "fmt": "zip",
@@ -5039,7 +5543,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 0,
+    "ri": 1,
     "plat": "macos",
     "arch": "arm64",
     "fmt": "zip",
@@ -5053,7 +5557,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 0,
+    "ri": 1,
     "plat": "macos",
     "arch": "arm64",
     "fmt": "dmg",
@@ -5067,7 +5571,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 0,
+    "ri": 1,
     "plat": "macos",
     "arch": "arm64",
     "fmt": "zip",
@@ -5081,7 +5585,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 0,
+    "ri": 1,
     "plat": "windows",
     "arch": "x64",
     "fmt": "portable",
@@ -5095,7 +5599,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 0,
+    "ri": 1,
     "plat": "windows",
     "arch": "x64",
     "fmt": "installer",
@@ -5109,7 +5613,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 0,
+    "ri": 1,
     "plat": "windows",
     "arch": "x64",
     "fmt": "portable",
@@ -5123,7 +5627,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 0,
+    "ri": 1,
     "plat": "windows",
     "arch": "x64",
     "fmt": "portable",
@@ -5137,7 +5641,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 0,
+    "ri": 1,
     "plat": "windows",
     "arch": "x64",
     "fmt": "portable",
@@ -5151,7 +5655,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 0,
+    "ri": 1,
     "plat": "windows",
     "arch": "x64",
     "fmt": "installer",
@@ -5165,7 +5669,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 0,
+    "ri": 1,
     "plat": "windows",
     "arch": "x64",
     "fmt": "portable",
@@ -5179,7 +5683,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 0,
+    "ri": 1,
     "plat": "windows",
     "arch": "",
     "fmt": "installer",
@@ -5193,7 +5697,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 0,
+    "ri": 1,
     "plat": "windows",
     "arch": "",
     "fmt": "portable",
@@ -5207,7 +5711,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 0,
+    "ri": 1,
     "plat": "windows",
     "arch": "",
     "fmt": "installer",
@@ -5221,7 +5725,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 0,
+    "ri": 1,
     "plat": "windows",
     "arch": "",
     "fmt": "portable",
@@ -5235,7 +5739,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 0,
+    "ri": 1,
     "plat": "windows",
     "arch": "arm64",
     "fmt": "portable",
@@ -5249,7 +5753,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 0,
+    "ri": 1,
     "plat": "windows",
     "arch": "arm64",
     "fmt": "installer",
@@ -5263,7 +5767,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 0,
+    "ri": 1,
     "plat": "windows",
     "arch": "arm64",
     "fmt": "portable",
@@ -5277,7 +5781,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 0,
+    "ri": 1,
     "plat": "windows",
     "arch": "arm64",
     "fmt": "portable",
@@ -5291,7 +5795,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 0,
+    "ri": 1,
     "plat": "windows",
     "arch": "arm64",
     "fmt": "portable",
@@ -5305,7 +5809,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 0,
+    "ri": 1,
     "plat": "windows",
     "arch": "arm64",
     "fmt": "installer",
@@ -5319,7 +5823,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 0,
+    "ri": 1,
     "plat": "windows",
     "arch": "arm64",
     "fmt": "portable",
@@ -5333,7 +5837,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 1,
+    "ri": 2,
     "plat": "linux",
     "arch": "x64",
     "fmt": "archive",
@@ -5347,7 +5851,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 1,
+    "ri": 2,
     "plat": "linux",
     "arch": "x64",
     "fmt": "archive",
@@ -5361,7 +5865,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 1,
+    "ri": 2,
     "plat": "linux",
     "arch": "x64",
     "fmt": "archive",
@@ -5375,7 +5879,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 1,
+    "ri": 2,
     "plat": "linux",
     "arch": "x64",
     "fmt": "deb",
@@ -5389,7 +5893,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 1,
+    "ri": 2,
     "plat": "linux",
     "arch": "x64",
     "fmt": "archive",
@@ -5403,7 +5907,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 1,
+    "ri": 2,
     "plat": "linux",
     "arch": "",
     "fmt": "deb",
@@ -5417,7 +5921,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 1,
+    "ri": 2,
     "plat": "linux",
     "arch": "arm64",
     "fmt": "archive",
@@ -5431,7 +5935,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 1,
+    "ri": 2,
     "plat": "linux",
     "arch": "arm64",
     "fmt": "archive",
@@ -5445,7 +5949,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 1,
+    "ri": 2,
     "plat": "linux",
     "arch": "arm64",
     "fmt": "archive",
@@ -5459,7 +5963,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 1,
+    "ri": 2,
     "plat": "linux",
     "arch": "arm64",
     "fmt": "deb",
@@ -5473,7 +5977,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 1,
+    "ri": 2,
     "plat": "linux",
     "arch": "arm64",
     "fmt": "archive",
@@ -5487,7 +5991,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 1,
+    "ri": 2,
     "plat": "linux",
     "arch": "",
     "fmt": "archive",
@@ -5501,7 +6005,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 1,
+    "ri": 2,
     "plat": "linux",
     "arch": "",
     "fmt": "archive",
@@ -5515,7 +6019,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 1,
+    "ri": 2,
     "plat": "linux",
     "arch": "",
     "fmt": "deb",
@@ -5529,7 +6033,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 1,
+    "ri": 2,
     "plat": "linux",
     "arch": "",
     "fmt": "deb",
@@ -5543,7 +6047,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 1,
+    "ri": 2,
     "plat": "linux",
     "arch": "x64",
     "fmt": "rpm",
@@ -5557,7 +6061,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 1,
+    "ri": 2,
     "plat": "linux",
     "arch": "",
     "fmt": "rpm",
@@ -5571,7 +6075,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 1,
+    "ri": 2,
     "plat": "linux",
     "arch": "arm64",
     "fmt": "rpm",
@@ -5585,7 +6089,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 1,
+    "ri": 2,
     "plat": "linux",
     "arch": "",
     "fmt": "rpm",
@@ -5599,7 +6103,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 1,
+    "ri": 2,
     "plat": "linux",
     "arch": "",
     "fmt": "rpm",
@@ -5613,7 +6117,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 1,
+    "ri": 2,
     "plat": "linux",
     "arch": "",
     "fmt": "rpm",
@@ -5627,7 +6131,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 1,
+    "ri": 2,
     "plat": "linux",
     "arch": "",
     "fmt": "archive",
@@ -5641,7 +6145,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 1,
+    "ri": 2,
     "plat": "linux",
     "arch": "",
     "fmt": "archive",
@@ -5655,7 +6159,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 1,
+    "ri": 2,
     "plat": "linux",
     "arch": "",
     "fmt": "deb",
@@ -5669,7 +6173,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 1,
+    "ri": 2,
     "plat": "macos",
     "arch": "x64",
     "fmt": "zip",
@@ -5683,7 +6187,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 1,
+    "ri": 2,
     "plat": "macos",
     "arch": "x64",
     "fmt": "dmg",
@@ -5697,7 +6201,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 1,
+    "ri": 2,
     "plat": "macos",
     "arch": "x64",
     "fmt": "zip",
@@ -5711,7 +6215,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 1,
+    "ri": 2,
     "plat": "macos",
     "arch": "arm64",
     "fmt": "zip",
@@ -5725,7 +6229,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 1,
+    "ri": 2,
     "plat": "macos",
     "arch": "arm64",
     "fmt": "dmg",
@@ -5739,7 +6243,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 1,
+    "ri": 2,
     "plat": "macos",
     "arch": "arm64",
     "fmt": "zip",
@@ -5753,7 +6257,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 1,
+    "ri": 2,
     "plat": "windows",
     "arch": "x64",
     "fmt": "portable",
@@ -5767,7 +6271,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 1,
+    "ri": 2,
     "plat": "windows",
     "arch": "x64",
     "fmt": "installer",
@@ -5781,7 +6285,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 1,
+    "ri": 2,
     "plat": "windows",
     "arch": "x64",
     "fmt": "portable",
@@ -5795,7 +6299,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 1,
+    "ri": 2,
     "plat": "windows",
     "arch": "x64",
     "fmt": "portable",
@@ -5809,7 +6313,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 1,
+    "ri": 2,
     "plat": "windows",
     "arch": "x64",
     "fmt": "portable",
@@ -5823,7 +6327,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 1,
+    "ri": 2,
     "plat": "windows",
     "arch": "x64",
     "fmt": "installer",
@@ -5837,7 +6341,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 1,
+    "ri": 2,
     "plat": "windows",
     "arch": "x64",
     "fmt": "portable",
@@ -5851,7 +6355,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 1,
+    "ri": 2,
     "plat": "windows",
     "arch": "",
     "fmt": "installer",
@@ -5865,7 +6369,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 1,
+    "ri": 2,
     "plat": "windows",
     "arch": "",
     "fmt": "portable",
@@ -5879,7 +6383,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 1,
+    "ri": 2,
     "plat": "windows",
     "arch": "",
     "fmt": "installer",
@@ -5893,7 +6397,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 1,
+    "ri": 2,
     "plat": "windows",
     "arch": "",
     "fmt": "portable",
@@ -5907,7 +6411,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 1,
+    "ri": 2,
     "plat": "windows",
     "arch": "arm64",
     "fmt": "portable",
@@ -5921,7 +6425,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 1,
+    "ri": 2,
     "plat": "windows",
     "arch": "arm64",
     "fmt": "installer",
@@ -5935,7 +6439,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 1,
+    "ri": 2,
     "plat": "windows",
     "arch": "arm64",
     "fmt": "portable",
@@ -5949,7 +6453,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 1,
+    "ri": 2,
     "plat": "windows",
     "arch": "arm64",
     "fmt": "portable",
@@ -5963,7 +6467,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 1,
+    "ri": 2,
     "plat": "windows",
     "arch": "arm64",
     "fmt": "portable",
@@ -5977,7 +6481,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 1,
+    "ri": 2,
     "plat": "windows",
     "arch": "arm64",
     "fmt": "installer",
@@ -5991,7 +6495,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 1,
+    "ri": 2,
     "plat": "windows",
     "arch": "arm64",
     "fmt": "portable",
@@ -6005,7 +6509,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 2,
+    "ri": 3,
     "plat": "linux",
     "arch": "x64",
     "fmt": "archive",
@@ -6019,7 +6523,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 2,
+    "ri": 3,
     "plat": "linux",
     "arch": "x64",
     "fmt": "archive",
@@ -6033,7 +6537,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 2,
+    "ri": 3,
     "plat": "linux",
     "arch": "x64",
     "fmt": "archive",
@@ -6047,7 +6551,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 2,
+    "ri": 3,
     "plat": "linux",
     "arch": "x64",
     "fmt": "deb",
@@ -6061,7 +6565,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 2,
+    "ri": 3,
     "plat": "linux",
     "arch": "x64",
     "fmt": "archive",
@@ -6075,7 +6579,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 2,
+    "ri": 3,
     "plat": "linux",
     "arch": "",
     "fmt": "deb",
@@ -6089,7 +6593,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 2,
+    "ri": 3,
     "plat": "linux",
     "arch": "arm64",
     "fmt": "archive",
@@ -6103,7 +6607,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 2,
+    "ri": 3,
     "plat": "linux",
     "arch": "arm64",
     "fmt": "archive",
@@ -6117,7 +6621,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 2,
+    "ri": 3,
     "plat": "linux",
     "arch": "arm64",
     "fmt": "archive",
@@ -6131,7 +6635,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 2,
+    "ri": 3,
     "plat": "linux",
     "arch": "arm64",
     "fmt": "deb",
@@ -6145,7 +6649,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 2,
+    "ri": 3,
     "plat": "linux",
     "arch": "arm64",
     "fmt": "archive",
@@ -6159,7 +6663,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 2,
+    "ri": 3,
     "plat": "linux",
     "arch": "",
     "fmt": "archive",
@@ -6173,7 +6677,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 2,
+    "ri": 3,
     "plat": "linux",
     "arch": "",
     "fmt": "archive",
@@ -6187,7 +6691,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 2,
+    "ri": 3,
     "plat": "linux",
     "arch": "",
     "fmt": "deb",
@@ -6201,7 +6705,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 2,
+    "ri": 3,
     "plat": "linux",
     "arch": "",
     "fmt": "deb",
@@ -6215,7 +6719,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 2,
+    "ri": 3,
     "plat": "linux",
     "arch": "x64",
     "fmt": "rpm",
@@ -6229,7 +6733,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 2,
+    "ri": 3,
     "plat": "linux",
     "arch": "",
     "fmt": "rpm",
@@ -6243,7 +6747,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 2,
+    "ri": 3,
     "plat": "linux",
     "arch": "arm64",
     "fmt": "rpm",
@@ -6257,7 +6761,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 2,
+    "ri": 3,
     "plat": "linux",
     "arch": "",
     "fmt": "rpm",
@@ -6271,7 +6775,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 2,
+    "ri": 3,
     "plat": "linux",
     "arch": "",
     "fmt": "rpm",
@@ -6285,7 +6789,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 2,
+    "ri": 3,
     "plat": "linux",
     "arch": "",
     "fmt": "rpm",
@@ -6299,7 +6803,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 2,
+    "ri": 3,
     "plat": "linux",
     "arch": "",
     "fmt": "archive",
@@ -6313,7 +6817,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 2,
+    "ri": 3,
     "plat": "linux",
     "arch": "",
     "fmt": "archive",
@@ -6327,7 +6831,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 2,
+    "ri": 3,
     "plat": "linux",
     "arch": "",
     "fmt": "deb",
@@ -6341,7 +6845,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 2,
+    "ri": 3,
     "plat": "macos",
     "arch": "x64",
     "fmt": "zip",
@@ -6355,7 +6859,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 2,
+    "ri": 3,
     "plat": "macos",
     "arch": "x64",
     "fmt": "dmg",
@@ -6369,7 +6873,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 2,
+    "ri": 3,
     "plat": "macos",
     "arch": "x64",
     "fmt": "zip",
@@ -6383,7 +6887,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 2,
+    "ri": 3,
     "plat": "macos",
     "arch": "arm64",
     "fmt": "zip",
@@ -6397,7 +6901,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 2,
+    "ri": 3,
     "plat": "macos",
     "arch": "arm64",
     "fmt": "dmg",
@@ -6411,7 +6915,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 2,
+    "ri": 3,
     "plat": "macos",
     "arch": "arm64",
     "fmt": "zip",
@@ -6425,7 +6929,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 2,
+    "ri": 3,
     "plat": "windows",
     "arch": "x64",
     "fmt": "portable",
@@ -6439,7 +6943,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 2,
+    "ri": 3,
     "plat": "windows",
     "arch": "x64",
     "fmt": "installer",
@@ -6453,7 +6957,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 2,
+    "ri": 3,
     "plat": "windows",
     "arch": "x64",
     "fmt": "portable",
@@ -6467,7 +6971,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 2,
+    "ri": 3,
     "plat": "windows",
     "arch": "x64",
     "fmt": "portable",
@@ -6481,7 +6985,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 2,
+    "ri": 3,
     "plat": "windows",
     "arch": "x64",
     "fmt": "portable",
@@ -6495,7 +6999,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 2,
+    "ri": 3,
     "plat": "windows",
     "arch": "x64",
     "fmt": "installer",
@@ -6509,7 +7013,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 2,
+    "ri": 3,
     "plat": "windows",
     "arch": "x64",
     "fmt": "portable",
@@ -6523,7 +7027,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 2,
+    "ri": 3,
     "plat": "windows",
     "arch": "",
     "fmt": "installer",
@@ -6537,7 +7041,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 2,
+    "ri": 3,
     "plat": "windows",
     "arch": "",
     "fmt": "portable",
@@ -6551,7 +7055,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 2,
+    "ri": 3,
     "plat": "windows",
     "arch": "",
     "fmt": "installer",
@@ -6565,7 +7069,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 2,
+    "ri": 3,
     "plat": "windows",
     "arch": "",
     "fmt": "portable",
@@ -6579,7 +7083,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 2,
+    "ri": 3,
     "plat": "windows",
     "arch": "arm64",
     "fmt": "portable",
@@ -6593,7 +7097,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 2,
+    "ri": 3,
     "plat": "windows",
     "arch": "arm64",
     "fmt": "installer",
@@ -6607,7 +7111,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 2,
+    "ri": 3,
     "plat": "windows",
     "arch": "arm64",
     "fmt": "portable",
@@ -6621,7 +7125,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 2,
+    "ri": 3,
     "plat": "windows",
     "arch": "arm64",
     "fmt": "portable",
@@ -6635,7 +7139,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 2,
+    "ri": 3,
     "plat": "windows",
     "arch": "arm64",
     "fmt": "portable",
@@ -6649,7 +7153,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 2,
+    "ri": 3,
     "plat": "windows",
     "arch": "arm64",
     "fmt": "installer",
@@ -6663,7 +7167,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 2,
+    "ri": 3,
     "plat": "windows",
     "arch": "arm64",
     "fmt": "portable",
@@ -6677,7 +7181,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 3,
+    "ri": 4,
     "plat": "linux",
     "arch": "x64",
     "fmt": "archive",
@@ -6691,7 +7195,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 3,
+    "ri": 4,
     "plat": "linux",
     "arch": "x64",
     "fmt": "archive",
@@ -6705,7 +7209,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 3,
+    "ri": 4,
     "plat": "linux",
     "arch": "x64",
     "fmt": "archive",
@@ -6719,7 +7223,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 3,
+    "ri": 4,
     "plat": "linux",
     "arch": "x64",
     "fmt": "deb",
@@ -6733,7 +7237,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 3,
+    "ri": 4,
     "plat": "linux",
     "arch": "x64",
     "fmt": "archive",
@@ -6747,7 +7251,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 3,
+    "ri": 4,
     "plat": "linux",
     "arch": "",
     "fmt": "deb",
@@ -6761,7 +7265,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 3,
+    "ri": 4,
     "plat": "linux",
     "arch": "arm64",
     "fmt": "archive",
@@ -6775,7 +7279,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 3,
+    "ri": 4,
     "plat": "linux",
     "arch": "arm64",
     "fmt": "archive",
@@ -6789,7 +7293,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 3,
+    "ri": 4,
     "plat": "linux",
     "arch": "arm64",
     "fmt": "archive",
@@ -6803,7 +7307,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 3,
+    "ri": 4,
     "plat": "linux",
     "arch": "arm64",
     "fmt": "deb",
@@ -6817,7 +7321,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 3,
+    "ri": 4,
     "plat": "linux",
     "arch": "arm64",
     "fmt": "archive",
@@ -6831,7 +7335,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 3,
+    "ri": 4,
     "plat": "linux",
     "arch": "",
     "fmt": "archive",
@@ -6845,7 +7349,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 3,
+    "ri": 4,
     "plat": "linux",
     "arch": "",
     "fmt": "archive",
@@ -6859,7 +7363,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 3,
+    "ri": 4,
     "plat": "linux",
     "arch": "",
     "fmt": "deb",
@@ -6873,7 +7377,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 3,
+    "ri": 4,
     "plat": "linux",
     "arch": "",
     "fmt": "deb",
@@ -6887,7 +7391,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 3,
+    "ri": 4,
     "plat": "linux",
     "arch": "x64",
     "fmt": "rpm",
@@ -6901,7 +7405,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 3,
+    "ri": 4,
     "plat": "linux",
     "arch": "",
     "fmt": "rpm",
@@ -6915,7 +7419,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 3,
+    "ri": 4,
     "plat": "linux",
     "arch": "arm64",
     "fmt": "rpm",
@@ -6929,7 +7433,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 3,
+    "ri": 4,
     "plat": "linux",
     "arch": "",
     "fmt": "rpm",
@@ -6943,7 +7447,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 3,
+    "ri": 4,
     "plat": "linux",
     "arch": "",
     "fmt": "rpm",
@@ -6957,7 +7461,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 3,
+    "ri": 4,
     "plat": "linux",
     "arch": "",
     "fmt": "rpm",
@@ -6971,7 +7475,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 3,
+    "ri": 4,
     "plat": "linux",
     "arch": "",
     "fmt": "archive",
@@ -6985,7 +7489,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 3,
+    "ri": 4,
     "plat": "linux",
     "arch": "",
     "fmt": "archive",
@@ -6999,7 +7503,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 3,
+    "ri": 4,
     "plat": "linux",
     "arch": "",
     "fmt": "deb",
@@ -7013,7 +7517,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 3,
+    "ri": 4,
     "plat": "macos",
     "arch": "x64",
     "fmt": "zip",
@@ -7027,7 +7531,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 3,
+    "ri": 4,
     "plat": "macos",
     "arch": "x64",
     "fmt": "dmg",
@@ -7041,7 +7545,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 3,
+    "ri": 4,
     "plat": "macos",
     "arch": "x64",
     "fmt": "zip",
@@ -7055,7 +7559,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 3,
+    "ri": 4,
     "plat": "macos",
     "arch": "arm64",
     "fmt": "zip",
@@ -7069,7 +7573,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 3,
+    "ri": 4,
     "plat": "macos",
     "arch": "arm64",
     "fmt": "dmg",
@@ -7083,7 +7587,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 3,
+    "ri": 4,
     "plat": "macos",
     "arch": "arm64",
     "fmt": "zip",
@@ -7097,7 +7601,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 3,
+    "ri": 4,
     "plat": "windows",
     "arch": "x64",
     "fmt": "portable",
@@ -7111,7 +7615,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 3,
+    "ri": 4,
     "plat": "windows",
     "arch": "x64",
     "fmt": "portable",
@@ -7125,7 +7629,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 3,
+    "ri": 4,
     "plat": "windows",
     "arch": "x64",
     "fmt": "portable",
@@ -7139,7 +7643,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 3,
+    "ri": 4,
     "plat": "windows",
     "arch": "x64",
     "fmt": "portable",
@@ -7153,7 +7657,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 3,
+    "ri": 4,
     "plat": "windows",
     "arch": "x64",
     "fmt": "portable",
@@ -7167,7 +7671,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 3,
+    "ri": 4,
     "plat": "windows",
     "arch": "",
     "fmt": "portable",
@@ -7181,7 +7685,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 3,
+    "ri": 4,
     "plat": "windows",
     "arch": "",
     "fmt": "portable",
@@ -7195,7 +7699,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 3,
+    "ri": 4,
     "plat": "windows",
     "arch": "arm64",
     "fmt": "portable",
@@ -7209,7 +7713,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 3,
+    "ri": 4,
     "plat": "windows",
     "arch": "arm64",
     "fmt": "portable",
@@ -7223,7 +7727,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 3,
+    "ri": 4,
     "plat": "windows",
     "arch": "arm64",
     "fmt": "portable",
@@ -7237,7 +7741,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 3,
+    "ri": 4,
     "plat": "windows",
     "arch": "arm64",
     "fmt": "portable",
@@ -7251,7 +7755,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 3,
+    "ri": 4,
     "plat": "windows",
     "arch": "arm64",
     "fmt": "portable",
@@ -7265,7 +7769,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 4,
+    "ri": 5,
     "plat": "linux",
     "arch": "x64",
     "fmt": "deb",
@@ -7279,7 +7783,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 4,
+    "ri": 5,
     "plat": "linux",
     "arch": "x64",
     "fmt": "archive",
@@ -7293,7 +7797,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 4,
+    "ri": 5,
     "plat": "linux",
     "arch": "arm64",
     "fmt": "deb",
@@ -7307,7 +7811,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 4,
+    "ri": 5,
     "plat": "linux",
     "arch": "arm64",
     "fmt": "archive",
@@ -7321,7 +7825,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 4,
+    "ri": 5,
     "plat": "linux",
     "arch": "",
     "fmt": "deb",
@@ -7335,7 +7839,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 4,
+    "ri": 5,
     "plat": "linux",
     "arch": "x64",
     "fmt": "rpm",
@@ -7349,7 +7853,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 4,
+    "ri": 5,
     "plat": "linux",
     "arch": "arm64",
     "fmt": "rpm",
@@ -7363,7 +7867,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 4,
+    "ri": 5,
     "plat": "linux",
     "arch": "",
     "fmt": "rpm",
@@ -7377,7 +7881,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 4,
+    "ri": 5,
     "plat": "linux",
     "arch": "",
     "fmt": "rpm",
@@ -7391,7 +7895,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 4,
+    "ri": 5,
     "plat": "linux",
     "arch": "",
     "fmt": "deb",
@@ -7405,7 +7909,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 4,
+    "ri": 5,
     "plat": "macos",
     "arch": "x64",
     "fmt": "dmg",
@@ -7419,7 +7923,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 4,
+    "ri": 5,
     "plat": "macos",
     "arch": "x64",
     "fmt": "zip",
@@ -7433,7 +7937,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 4,
+    "ri": 5,
     "plat": "macos",
     "arch": "arm64",
     "fmt": "dmg",
@@ -7447,7 +7951,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 4,
+    "ri": 5,
     "plat": "macos",
     "arch": "arm64",
     "fmt": "zip",
@@ -7461,7 +7965,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 4,
+    "ri": 5,
     "plat": "windows",
     "arch": "x64",
     "fmt": "portable",
@@ -7475,7 +7979,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 4,
+    "ri": 5,
     "plat": "windows",
     "arch": "x64",
     "fmt": "portable",
@@ -7489,7 +7993,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 4,
+    "ri": 5,
     "plat": "windows",
     "arch": "",
     "fmt": "portable",
@@ -7503,7 +8007,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 4,
+    "ri": 5,
     "plat": "windows",
     "arch": "",
     "fmt": "portable",
@@ -7517,7 +8021,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 4,
+    "ri": 5,
     "plat": "windows",
     "arch": "arm64",
     "fmt": "portable",
@@ -7531,7 +8035,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 4,
+    "ri": 5,
     "plat": "windows",
     "arch": "arm64",
     "fmt": "portable",
@@ -7545,7 +8049,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 5,
+    "ri": 6,
     "plat": "linux",
     "arch": "x64",
     "fmt": "deb",
@@ -7559,7 +8063,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 5,
+    "ri": 6,
     "plat": "linux",
     "arch": "x64",
     "fmt": "archive",
@@ -7573,7 +8077,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 5,
+    "ri": 6,
     "plat": "linux",
     "arch": "arm64",
     "fmt": "deb",
@@ -7587,7 +8091,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 5,
+    "ri": 6,
     "plat": "linux",
     "arch": "arm64",
     "fmt": "archive",
@@ -7601,7 +8105,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 5,
+    "ri": 6,
     "plat": "linux",
     "arch": "",
     "fmt": "deb",
@@ -7615,7 +8119,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 5,
+    "ri": 6,
     "plat": "linux",
     "arch": "x64",
     "fmt": "rpm",
@@ -7629,7 +8133,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 5,
+    "ri": 6,
     "plat": "linux",
     "arch": "arm64",
     "fmt": "rpm",
@@ -7643,7 +8147,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 5,
+    "ri": 6,
     "plat": "linux",
     "arch": "",
     "fmt": "rpm",
@@ -7657,7 +8161,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 5,
+    "ri": 6,
     "plat": "linux",
     "arch": "",
     "fmt": "rpm",
@@ -7671,7 +8175,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 5,
+    "ri": 6,
     "plat": "linux",
     "arch": "",
     "fmt": "deb",
@@ -7685,7 +8189,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 5,
+    "ri": 6,
     "plat": "macos",
     "arch": "x64",
     "fmt": "dmg",
@@ -7699,7 +8203,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 5,
+    "ri": 6,
     "plat": "macos",
     "arch": "x64",
     "fmt": "zip",
@@ -7713,7 +8217,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 5,
+    "ri": 6,
     "plat": "macos",
     "arch": "arm64",
     "fmt": "dmg",
@@ -7727,7 +8231,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 5,
+    "ri": 6,
     "plat": "macos",
     "arch": "arm64",
     "fmt": "zip",
@@ -7741,7 +8245,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 5,
+    "ri": 6,
     "plat": "windows",
     "arch": "x64",
     "fmt": "portable",
@@ -7755,7 +8259,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 5,
+    "ri": 6,
     "plat": "windows",
     "arch": "x64",
     "fmt": "portable",
@@ -7769,7 +8273,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 5,
+    "ri": 6,
     "plat": "windows",
     "arch": "",
     "fmt": "portable",
@@ -7783,7 +8287,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 5,
+    "ri": 6,
     "plat": "windows",
     "arch": "",
     "fmt": "portable",
@@ -7797,7 +8301,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 5,
+    "ri": 6,
     "plat": "windows",
     "arch": "arm64",
     "fmt": "portable",
@@ -7811,7 +8315,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 5,
+    "ri": 6,
     "plat": "windows",
     "arch": "arm64",
     "fmt": "portable",
@@ -7825,7 +8329,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 6,
+    "ri": 7,
     "plat": "linux",
     "arch": "x64",
     "fmt": "deb",
@@ -7839,7 +8343,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 6,
+    "ri": 7,
     "plat": "linux",
     "arch": "x64",
     "fmt": "archive",
@@ -7853,7 +8357,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 6,
+    "ri": 7,
     "plat": "linux",
     "arch": "arm64",
     "fmt": "deb",
@@ -7867,7 +8371,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 6,
+    "ri": 7,
     "plat": "linux",
     "arch": "arm64",
     "fmt": "archive",
@@ -7881,7 +8385,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 6,
+    "ri": 7,
     "plat": "linux",
     "arch": "",
     "fmt": "deb",
@@ -7895,7 +8399,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 6,
+    "ri": 7,
     "plat": "linux",
     "arch": "x64",
     "fmt": "rpm",
@@ -7909,7 +8413,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 6,
+    "ri": 7,
     "plat": "linux",
     "arch": "arm64",
     "fmt": "rpm",
@@ -7923,7 +8427,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 6,
+    "ri": 7,
     "plat": "linux",
     "arch": "",
     "fmt": "rpm",
@@ -7937,7 +8441,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 6,
+    "ri": 7,
     "plat": "linux",
     "arch": "",
     "fmt": "rpm",
@@ -7951,7 +8455,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 6,
+    "ri": 7,
     "plat": "linux",
     "arch": "",
     "fmt": "deb",
@@ -7965,7 +8469,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 6,
+    "ri": 7,
     "plat": "macos",
     "arch": "x64",
     "fmt": "dmg",
@@ -7979,7 +8483,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 6,
+    "ri": 7,
     "plat": "macos",
     "arch": "x64",
     "fmt": "zip",
@@ -7993,7 +8497,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 6,
+    "ri": 7,
     "plat": "macos",
     "arch": "arm64",
     "fmt": "dmg",
@@ -8007,7 +8511,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 6,
+    "ri": 7,
     "plat": "macos",
     "arch": "arm64",
     "fmt": "zip",
@@ -8021,7 +8525,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 6,
+    "ri": 7,
     "plat": "windows",
     "arch": "x64",
     "fmt": "portable",
@@ -8035,7 +8539,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 6,
+    "ri": 7,
     "plat": "windows",
     "arch": "x64",
     "fmt": "portable",
@@ -8049,7 +8553,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 6,
+    "ri": 7,
     "plat": "windows",
     "arch": "",
     "fmt": "portable",
@@ -8063,7 +8567,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 6,
+    "ri": 7,
     "plat": "windows",
     "arch": "",
     "fmt": "portable",
@@ -8077,7 +8581,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 6,
+    "ri": 7,
     "plat": "windows",
     "arch": "arm64",
     "fmt": "portable",
@@ -8091,7 +8595,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 6,
+    "ri": 7,
     "plat": "windows",
     "arch": "arm64",
     "fmt": "portable",
@@ -8105,7 +8609,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 7,
+    "ri": 8,
     "plat": "linux",
     "arch": "x64",
     "fmt": "deb",
@@ -8119,7 +8623,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 7,
+    "ri": 8,
     "plat": "linux",
     "arch": "x64",
     "fmt": "archive",
@@ -8133,7 +8637,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 7,
+    "ri": 8,
     "plat": "linux",
     "arch": "arm64",
     "fmt": "deb",
@@ -8147,7 +8651,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 7,
+    "ri": 8,
     "plat": "linux",
     "arch": "arm64",
     "fmt": "archive",
@@ -8161,7 +8665,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 7,
+    "ri": 8,
     "plat": "linux",
     "arch": "",
     "fmt": "deb",
@@ -8175,7 +8679,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 7,
+    "ri": 8,
     "plat": "linux",
     "arch": "x64",
     "fmt": "rpm",
@@ -8189,7 +8693,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 7,
+    "ri": 8,
     "plat": "linux",
     "arch": "arm64",
     "fmt": "rpm",
@@ -8203,7 +8707,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 7,
+    "ri": 8,
     "plat": "linux",
     "arch": "",
     "fmt": "rpm",
@@ -8217,7 +8721,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 7,
+    "ri": 8,
     "plat": "linux",
     "arch": "",
     "fmt": "rpm",
@@ -8231,7 +8735,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 7,
+    "ri": 8,
     "plat": "linux",
     "arch": "",
     "fmt": "deb",
@@ -8245,7 +8749,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 7,
+    "ri": 8,
     "plat": "windows",
     "arch": "x64",
     "fmt": "portable",
@@ -8259,7 +8763,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 7,
+    "ri": 8,
     "plat": "windows",
     "arch": "x64",
     "fmt": "portable",
@@ -8273,7 +8777,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 7,
+    "ri": 8,
     "plat": "windows",
     "arch": "",
     "fmt": "portable",
@@ -8287,7 +8791,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 7,
+    "ri": 8,
     "plat": "windows",
     "arch": "",
     "fmt": "portable",
@@ -8301,7 +8805,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 7,
+    "ri": 8,
     "plat": "windows",
     "arch": "arm64",
     "fmt": "portable",
@@ -8315,7 +8819,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 7,
+    "ri": 8,
     "plat": "windows",
     "arch": "arm64",
     "fmt": "portable",
@@ -8329,7 +8833,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 8,
+    "ri": 9,
     "plat": "linux",
     "arch": "x64",
     "fmt": "deb",
@@ -8343,7 +8847,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 8,
+    "ri": 9,
     "plat": "linux",
     "arch": "x64",
     "fmt": "archive",
@@ -8357,7 +8861,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 8,
+    "ri": 9,
     "plat": "linux",
     "arch": "arm64",
     "fmt": "deb",
@@ -8371,7 +8875,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 8,
+    "ri": 9,
     "plat": "linux",
     "arch": "arm64",
     "fmt": "archive",
@@ -8385,7 +8889,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 8,
+    "ri": 9,
     "plat": "linux",
     "arch": "",
     "fmt": "deb",
@@ -8399,7 +8903,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 8,
+    "ri": 9,
     "plat": "linux",
     "arch": "x64",
     "fmt": "rpm",
@@ -8413,7 +8917,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 8,
+    "ri": 9,
     "plat": "linux",
     "arch": "arm64",
     "fmt": "rpm",
@@ -8427,7 +8931,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 8,
+    "ri": 9,
     "plat": "linux",
     "arch": "",
     "fmt": "rpm",
@@ -8441,7 +8945,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 8,
+    "ri": 9,
     "plat": "linux",
     "arch": "",
     "fmt": "rpm",
@@ -8455,7 +8959,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 8,
+    "ri": 9,
     "plat": "linux",
     "arch": "",
     "fmt": "deb",
@@ -8469,7 +8973,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 8,
+    "ri": 9,
     "plat": "macos",
     "arch": "x64",
     "fmt": "dmg",
@@ -8483,7 +8987,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 8,
+    "ri": 9,
     "plat": "macos",
     "arch": "x64",
     "fmt": "zip",
@@ -8497,7 +9001,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 8,
+    "ri": 9,
     "plat": "macos",
     "arch": "arm64",
     "fmt": "dmg",
@@ -8511,7 +9015,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 8,
+    "ri": 9,
     "plat": "macos",
     "arch": "arm64",
     "fmt": "zip",
@@ -8525,7 +9029,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 8,
+    "ri": 9,
     "plat": "windows",
     "arch": "x64",
     "fmt": "portable",
@@ -8539,7 +9043,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 8,
+    "ri": 9,
     "plat": "windows",
     "arch": "x64",
     "fmt": "portable",
@@ -8553,7 +9057,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 8,
+    "ri": 9,
     "plat": "windows",
     "arch": "",
     "fmt": "portable",
@@ -8567,7 +9071,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 8,
+    "ri": 9,
     "plat": "windows",
     "arch": "",
     "fmt": "portable",
@@ -8581,7 +9085,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 8,
+    "ri": 9,
     "plat": "windows",
     "arch": "arm64",
     "fmt": "portable",
@@ -8595,7 +9099,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 8,
+    "ri": 9,
     "plat": "windows",
     "arch": "arm64",
     "fmt": "portable",
@@ -8609,7 +9113,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 9,
+    "ri": 10,
     "plat": "linux",
     "arch": "x64",
     "fmt": "deb",
@@ -8623,7 +9127,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 9,
+    "ri": 10,
     "plat": "linux",
     "arch": "x64",
     "fmt": "archive",
@@ -8637,7 +9141,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 9,
+    "ri": 10,
     "plat": "linux",
     "arch": "arm64",
     "fmt": "deb",
@@ -8651,7 +9155,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 9,
+    "ri": 10,
     "plat": "linux",
     "arch": "arm64",
     "fmt": "archive",
@@ -8665,7 +9169,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 9,
+    "ri": 10,
     "plat": "linux",
     "arch": "",
     "fmt": "deb",
@@ -8679,7 +9183,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 9,
+    "ri": 10,
     "plat": "linux",
     "arch": "x64",
     "fmt": "rpm",
@@ -8693,7 +9197,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 9,
+    "ri": 10,
     "plat": "linux",
     "arch": "arm64",
     "fmt": "rpm",
@@ -8707,7 +9211,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 9,
+    "ri": 10,
     "plat": "linux",
     "arch": "",
     "fmt": "rpm",
@@ -8721,7 +9225,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 9,
+    "ri": 10,
     "plat": "linux",
     "arch": "",
     "fmt": "rpm",
@@ -8735,7 +9239,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 9,
+    "ri": 10,
     "plat": "linux",
     "arch": "",
     "fmt": "deb",
@@ -8749,7 +9253,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 9,
+    "ri": 10,
     "plat": "macos",
     "arch": "x64",
     "fmt": "dmg",
@@ -8763,7 +9267,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 9,
+    "ri": 10,
     "plat": "macos",
     "arch": "x64",
     "fmt": "zip",
@@ -8777,7 +9281,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 9,
+    "ri": 10,
     "plat": "macos",
     "arch": "arm64",
     "fmt": "dmg",
@@ -8791,7 +9295,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 9,
+    "ri": 10,
     "plat": "macos",
     "arch": "arm64",
     "fmt": "zip",
@@ -8805,7 +9309,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 9,
+    "ri": 10,
     "plat": "windows",
     "arch": "x64",
     "fmt": "portable",
@@ -8819,7 +9323,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 9,
+    "ri": 10,
     "plat": "windows",
     "arch": "x64",
     "fmt": "portable",
@@ -8833,7 +9337,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 9,
+    "ri": 10,
     "plat": "windows",
     "arch": "",
     "fmt": "portable",
@@ -8847,7 +9351,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 9,
+    "ri": 10,
     "plat": "windows",
     "arch": "",
     "fmt": "portable",
@@ -8861,7 +9365,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 9,
+    "ri": 10,
     "plat": "windows",
     "arch": "arm64",
     "fmt": "portable",
@@ -8875,7 +9379,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 9,
+    "ri": 10,
     "plat": "windows",
     "arch": "arm64",
     "fmt": "portable",
@@ -8889,7 +9393,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 10,
+    "ri": 11,
     "plat": "linux",
     "arch": "x64",
     "fmt": "deb",
@@ -8903,7 +9407,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 10,
+    "ri": 11,
     "plat": "linux",
     "arch": "x64",
     "fmt": "archive",
@@ -8917,7 +9421,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 10,
+    "ri": 11,
     "plat": "linux",
     "arch": "arm64",
     "fmt": "deb",
@@ -8931,7 +9435,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 10,
+    "ri": 11,
     "plat": "linux",
     "arch": "arm64",
     "fmt": "archive",
@@ -8945,7 +9449,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 10,
+    "ri": 11,
     "plat": "linux",
     "arch": "",
     "fmt": "deb",
@@ -8959,7 +9463,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 10,
+    "ri": 11,
     "plat": "linux",
     "arch": "x64",
     "fmt": "rpm",
@@ -8973,7 +9477,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 10,
+    "ri": 11,
     "plat": "linux",
     "arch": "arm64",
     "fmt": "rpm",
@@ -8987,7 +9491,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 10,
+    "ri": 11,
     "plat": "linux",
     "arch": "",
     "fmt": "rpm",
@@ -9001,7 +9505,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 10,
+    "ri": 11,
     "plat": "linux",
     "arch": "",
     "fmt": "rpm",
@@ -9015,7 +9519,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 10,
+    "ri": 11,
     "plat": "linux",
     "arch": "",
     "fmt": "deb",
@@ -9029,7 +9533,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 10,
+    "ri": 11,
     "plat": "macos",
     "arch": "x64",
     "fmt": "dmg",
@@ -9043,7 +9547,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 10,
+    "ri": 11,
     "plat": "macos",
     "arch": "x64",
     "fmt": "zip",
@@ -9057,7 +9561,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 10,
+    "ri": 11,
     "plat": "macos",
     "arch": "arm64",
     "fmt": "dmg",
@@ -9071,7 +9575,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 10,
+    "ri": 11,
     "plat": "macos",
     "arch": "arm64",
     "fmt": "zip",
@@ -9085,7 +9589,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 10,
+    "ri": 11,
     "plat": "windows",
     "arch": "x64",
     "fmt": "portable",
@@ -9099,7 +9603,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 10,
+    "ri": 11,
     "plat": "windows",
     "arch": "x64",
     "fmt": "portable",
@@ -9113,7 +9617,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 10,
+    "ri": 11,
     "plat": "windows",
     "arch": "",
     "fmt": "portable",
@@ -9127,7 +9631,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 10,
+    "ri": 11,
     "plat": "windows",
     "arch": "",
     "fmt": "portable",
@@ -9141,7 +9645,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 10,
+    "ri": 11,
     "plat": "windows",
     "arch": "arm64",
     "fmt": "portable",
@@ -9155,7 +9659,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 10,
+    "ri": 11,
     "plat": "windows",
     "arch": "arm64",
     "fmt": "portable",
@@ -9165,272 +9669,6 @@
     "tag": "7.25.0",
     "pre": true,
     "date": "2026-09-05T01:56:08Z"
-   },
-   {
-    "kind": "asset",
-    "src": "2dust/v2rayN",
-    "ri": 11,
-    "plat": "linux",
-    "arch": "x64",
-    "fmt": "deb",
-    "href": "https://github.com/2dust/v2rayN/releases/download/7.24.9/v2rayN-linux-64.deb",
-    "name": "v2rayN-linux-64.deb",
-    "size": 80162744,
-    "tag": "7.24.9",
-    "pre": false,
-    "date": "2026-08-29T02:47:27Z"
-   },
-   {
-    "kind": "asset",
-    "src": "2dust/v2rayN",
-    "ri": 11,
-    "plat": "linux",
-    "arch": "x64",
-    "fmt": "archive",
-    "href": "https://github.com/2dust/v2rayN/releases/download/7.24.9/v2rayN-linux-64.zip",
-    "name": "v2rayN-linux-64.zip",
-    "size": 134198597,
-    "tag": "7.24.9",
-    "pre": false,
-    "date": "2026-08-29T02:47:27Z"
-   },
-   {
-    "kind": "asset",
-    "src": "2dust/v2rayN",
-    "ri": 11,
-    "plat": "linux",
-    "arch": "arm64",
-    "fmt": "deb",
-    "href": "https://github.com/2dust/v2rayN/releases/download/7.24.9/v2rayN-linux-arm64.deb",
-    "name": "v2rayN-linux-arm64.deb",
-    "size": 72992452,
-    "tag": "7.24.9",
-    "pre": false,
-    "date": "2026-08-29T02:47:27Z"
-   },
-   {
-    "kind": "asset",
-    "src": "2dust/v2rayN",
-    "ri": 11,
-    "plat": "linux",
-    "arch": "arm64",
-    "fmt": "archive",
-    "href": "https://github.com/2dust/v2rayN/releases/download/7.24.9/v2rayN-linux-arm64.zip",
-    "name": "v2rayN-linux-arm64.zip",
-    "size": 126439090,
-    "tag": "7.24.9",
-    "pre": false,
-    "date": "2026-08-29T02:47:27Z"
-   },
-   {
-    "kind": "asset",
-    "src": "2dust/v2rayN",
-    "ri": 11,
-    "plat": "linux",
-    "arch": "",
-    "fmt": "deb",
-    "href": "https://github.com/2dust/v2rayN/releases/download/7.24.9/v2rayN-linux-loong64.deb",
-    "name": "v2rayN-linux-loong64.deb",
-    "size": 68644128,
-    "tag": "7.24.9",
-    "pre": false,
-    "date": "2026-08-29T02:47:27Z"
-   },
-   {
-    "kind": "asset",
-    "src": "2dust/v2rayN",
-    "ri": 11,
-    "plat": "linux",
-    "arch": "x64",
-    "fmt": "rpm",
-    "href": "https://github.com/2dust/v2rayN/releases/download/7.24.9/v2rayN-linux-rhel-64.rpm",
-    "name": "v2rayN-linux-rhel-64.rpm",
-    "size": 89248321,
-    "tag": "7.24.9",
-    "pre": false,
-    "date": "2026-08-29T02:47:27Z"
-   },
-   {
-    "kind": "asset",
-    "src": "2dust/v2rayN",
-    "ri": 11,
-    "plat": "linux",
-    "arch": "arm64",
-    "fmt": "rpm",
-    "href": "https://github.com/2dust/v2rayN/releases/download/7.24.9/v2rayN-linux-rhel-arm64.rpm",
-    "name": "v2rayN-linux-rhel-arm64.rpm",
-    "size": 83734509,
-    "tag": "7.24.9",
-    "pre": false,
-    "date": "2026-08-29T02:47:27Z"
-   },
-   {
-    "kind": "asset",
-    "src": "2dust/v2rayN",
-    "ri": 11,
-    "plat": "linux",
-    "arch": "",
-    "fmt": "rpm",
-    "href": "https://github.com/2dust/v2rayN/releases/download/7.24.9/v2rayN-linux-rhel-loong64.rpm",
-    "name": "v2rayN-linux-rhel-loong64.rpm",
-    "size": 79002339,
-    "tag": "7.24.9",
-    "pre": false,
-    "date": "2026-08-29T02:47:27Z"
-   },
-   {
-    "kind": "asset",
-    "src": "2dust/v2rayN",
-    "ri": 11,
-    "plat": "linux",
-    "arch": "",
-    "fmt": "deb",
-    "href": "https://github.com/2dust/v2rayN/releases/download/7.24.9/v2rayN-linux-riscv64.deb",
-    "name": "v2rayN-linux-riscv64.deb",
-    "size": 140715764,
-    "tag": "7.24.9",
-    "pre": false,
-    "date": "2026-08-29T02:47:27Z"
-   },
-   {
-    "kind": "asset",
-    "src": "2dust/v2rayN",
-    "ri": 11,
-    "plat": "macos",
-    "arch": "x64",
-    "fmt": "dmg",
-    "href": "https://github.com/2dust/v2rayN/releases/download/7.24.9/v2rayN-macos-64.dmg",
-    "name": "v2rayN-macos-64.dmg",
-    "size": 130939177,
-    "tag": "7.24.9",
-    "pre": false,
-    "date": "2026-08-29T02:47:27Z"
-   },
-   {
-    "kind": "asset",
-    "src": "2dust/v2rayN",
-    "ri": 11,
-    "plat": "macos",
-    "arch": "x64",
-    "fmt": "zip",
-    "href": "https://github.com/2dust/v2rayN/releases/download/7.24.9/v2rayN-macos-64.zip",
-    "name": "v2rayN-macos-64.zip",
-    "size": 133072752,
-    "tag": "7.24.9",
-    "pre": false,
-    "date": "2026-08-29T02:47:27Z"
-   },
-   {
-    "kind": "asset",
-    "src": "2dust/v2rayN",
-    "ri": 11,
-    "plat": "macos",
-    "arch": "arm64",
-    "fmt": "dmg",
-    "href": "https://github.com/2dust/v2rayN/releases/download/7.24.9/v2rayN-macos-arm64.dmg",
-    "name": "v2rayN-macos-arm64.dmg",
-    "size": 124363016,
-    "tag": "7.24.9",
-    "pre": false,
-    "date": "2026-08-29T02:47:27Z"
-   },
-   {
-    "kind": "asset",
-    "src": "2dust/v2rayN",
-    "ri": 11,
-    "plat": "macos",
-    "arch": "arm64",
-    "fmt": "zip",
-    "href": "https://github.com/2dust/v2rayN/releases/download/7.24.9/v2rayN-macos-arm64.zip",
-    "name": "v2rayN-macos-arm64.zip",
-    "size": 126269035,
-    "tag": "7.24.9",
-    "pre": false,
-    "date": "2026-08-29T02:47:27Z"
-   },
-   {
-    "kind": "asset",
-    "src": "2dust/v2rayN",
-    "ri": 11,
-    "plat": "windows",
-    "arch": "x64",
-    "fmt": "portable",
-    "href": "https://github.com/2dust/v2rayN/releases/download/7.24.9/v2rayN-windows-64-desktop.zip",
-    "name": "v2rayN-windows-64-desktop.zip",
-    "size": 132305821,
-    "tag": "7.24.9",
-    "pre": false,
-    "date": "2026-08-29T02:47:27Z"
-   },
-   {
-    "kind": "asset",
-    "src": "2dust/v2rayN",
-    "ri": 11,
-    "plat": "windows",
-    "arch": "x64",
-    "fmt": "portable",
-    "href": "https://github.com/2dust/v2rayN/releases/download/7.24.9/v2rayN-windows-64.zip",
-    "name": "v2rayN-windows-64.zip",
-    "size": 156320091,
-    "tag": "7.24.9",
-    "pre": false,
-    "date": "2026-08-29T02:47:27Z"
-   },
-   {
-    "kind": "asset",
-    "src": "2dust/v2rayN",
-    "ri": 11,
-    "plat": "windows",
-    "arch": "",
-    "fmt": "portable",
-    "href": "https://github.com/2dust/v2rayN/releases/download/7.24.9/v2rayN-windows-86-desktop.zip",
-    "name": "v2rayN-windows-86-desktop.zip",
-    "size": 133484811,
-    "tag": "7.24.9",
-    "pre": false,
-    "date": "2026-08-29T02:47:27Z"
-   },
-   {
-    "kind": "asset",
-    "src": "2dust/v2rayN",
-    "ri": 11,
-    "plat": "windows",
-    "arch": "",
-    "fmt": "portable",
-    "href": "https://github.com/2dust/v2rayN/releases/download/7.24.9/v2rayN-windows-86.zip",
-    "name": "v2rayN-windows-86.zip",
-    "size": 129212119,
-    "tag": "7.24.9",
-    "pre": false,
-    "date": "2026-08-29T02:47:27Z"
-   },
-   {
-    "kind": "asset",
-    "src": "2dust/v2rayN",
-    "ri": 11,
-    "plat": "windows",
-    "arch": "arm64",
-    "fmt": "portable",
-    "href": "https://github.com/2dust/v2rayN/releases/download/7.24.9/v2rayN-windows-arm64-desktop.zip",
-    "name": "v2rayN-windows-arm64-desktop.zip",
-    "size": 124001147,
-    "tag": "7.24.9",
-    "pre": false,
-    "date": "2026-08-29T02:47:27Z"
-   },
-   {
-    "kind": "asset",
-    "src": "2dust/v2rayN",
-    "ri": 11,
-    "plat": "windows",
-    "arch": "arm64",
-    "fmt": "portable",
-    "href": "https://github.com/2dust/v2rayN/releases/download/7.24.9/v2rayN-windows-arm64.zip",
-    "name": "v2rayN-windows-arm64.zip",
-    "size": 144939470,
-    "tag": "7.24.9",
-    "pre": false,
-    "date": "2026-08-29T02:47:27Z"
    }
   ],
   "https://github.com/2dust/v2rayN/releases/tag/7.25.4": [
@@ -9441,6 +9679,510 @@
     "plat": "linux",
     "arch": "x64",
     "fmt": "archive",
+    "href": "https://github.com/2dust/v2rayN/releases/download/8.0.4/v2rayN-linux-64-aot.zip",
+    "name": "v2rayN-linux-64-aot.zip",
+    "size": 119327018,
+    "tag": "8.0.4",
+    "pre": true,
+    "date": "2026-12-11T07:41:37Z"
+   },
+   {
+    "kind": "asset",
+    "src": "2dust/v2rayN",
+    "ri": 0,
+    "plat": "linux",
+    "arch": "x64",
+    "fmt": "archive",
+    "href": "https://github.com/2dust/v2rayN/releases/download/8.0.4/v2rayN-linux-64-WebAPI-update.zip",
+    "name": "v2rayN-linux-64-WebAPI-update.zip",
+    "size": 50041496,
+    "tag": "8.0.4",
+    "pre": true,
+    "date": "2026-12-11T07:41:37Z"
+   },
+   {
+    "kind": "asset",
+    "src": "2dust/v2rayN",
+    "ri": 0,
+    "plat": "linux",
+    "arch": "x64",
+    "fmt": "archive",
+    "href": "https://github.com/2dust/v2rayN/releases/download/8.0.4/v2rayN-linux-64-WebAPI.zip",
+    "name": "v2rayN-linux-64-WebAPI.zip",
+    "size": 131524137,
+    "tag": "8.0.4",
+    "pre": true,
+    "date": "2026-12-11T07:41:37Z"
+   },
+   {
+    "kind": "asset",
+    "src": "2dust/v2rayN",
+    "ri": 0,
+    "plat": "linux",
+    "arch": "x64",
+    "fmt": "archive",
+    "href": "https://github.com/2dust/v2rayN/releases/download/8.0.4/v2rayN-linux-64.zip",
+    "name": "v2rayN-linux-64.zip",
+    "size": 144661612,
+    "tag": "8.0.4",
+    "pre": true,
+    "date": "2026-12-11T07:41:37Z"
+   },
+   {
+    "kind": "asset",
+    "src": "2dust/v2rayN",
+    "ri": 0,
+    "plat": "linux",
+    "arch": "arm64",
+    "fmt": "archive",
+    "href": "https://github.com/2dust/v2rayN/releases/download/8.0.4/v2rayN-linux-arm64-aot.zip",
+    "name": "v2rayN-linux-arm64-aot.zip",
+    "size": 111448000,
+    "tag": "8.0.4",
+    "pre": true,
+    "date": "2026-12-11T07:41:37Z"
+   },
+   {
+    "kind": "asset",
+    "src": "2dust/v2rayN",
+    "ri": 0,
+    "plat": "linux",
+    "arch": "arm64",
+    "fmt": "archive",
+    "href": "https://github.com/2dust/v2rayN/releases/download/8.0.4/v2rayN-linux-arm64-WebAPI-update.zip",
+    "name": "v2rayN-linux-arm64-WebAPI-update.zip",
+    "size": 47870233,
+    "tag": "8.0.4",
+    "pre": true,
+    "date": "2026-12-11T07:41:37Z"
+   },
+   {
+    "kind": "asset",
+    "src": "2dust/v2rayN",
+    "ri": 0,
+    "plat": "linux",
+    "arch": "arm64",
+    "fmt": "archive",
+    "href": "https://github.com/2dust/v2rayN/releases/download/8.0.4/v2rayN-linux-arm64-WebAPI.zip",
+    "name": "v2rayN-linux-arm64-WebAPI.zip",
+    "size": 123479473,
+    "tag": "8.0.4",
+    "pre": true,
+    "date": "2026-12-11T07:41:37Z"
+   },
+   {
+    "kind": "asset",
+    "src": "2dust/v2rayN",
+    "ri": 0,
+    "plat": "linux",
+    "arch": "arm64",
+    "fmt": "archive",
+    "href": "https://github.com/2dust/v2rayN/releases/download/8.0.4/v2rayN-linux-arm64.zip",
+    "name": "v2rayN-linux-arm64.zip",
+    "size": 136145746,
+    "tag": "8.0.4",
+    "pre": true,
+    "date": "2026-12-11T07:41:37Z"
+   },
+   {
+    "kind": "asset",
+    "src": "2dust/v2rayN",
+    "ri": 0,
+    "plat": "linux",
+    "arch": "",
+    "fmt": "archive",
+    "href": "https://github.com/2dust/v2rayN/releases/download/8.0.4/v2rayN-linux-loong64-WebAPI-update.zip",
+    "name": "v2rayN-linux-loong64-WebAPI-update.zip",
+    "size": 44154064,
+    "tag": "8.0.4",
+    "pre": true,
+    "date": "2026-12-11T07:41:37Z"
+   },
+   {
+    "kind": "asset",
+    "src": "2dust/v2rayN",
+    "ri": 0,
+    "plat": "linux",
+    "arch": "",
+    "fmt": "archive",
+    "href": "https://github.com/2dust/v2rayN/releases/download/8.0.4/v2rayN-linux-loong64-WebAPI.zip",
+    "name": "v2rayN-linux-loong64-WebAPI.zip",
+    "size": 119033121,
+    "tag": "8.0.4",
+    "pre": true,
+    "date": "2026-12-11T07:41:37Z"
+   },
+   {
+    "kind": "asset",
+    "src": "2dust/v2rayN",
+    "ri": 0,
+    "plat": "linux",
+    "arch": "",
+    "fmt": "archive",
+    "href": "https://github.com/2dust/v2rayN/releases/download/8.0.4/v2rayN-linux-riscv64-WebAPI-update.zip",
+    "name": "v2rayN-linux-riscv64-WebAPI-update.zip",
+    "size": 135136599,
+    "tag": "8.0.4",
+    "pre": true,
+    "date": "2026-12-11T07:41:37Z"
+   },
+   {
+    "kind": "asset",
+    "src": "2dust/v2rayN",
+    "ri": 0,
+    "plat": "linux",
+    "arch": "",
+    "fmt": "archive",
+    "href": "https://github.com/2dust/v2rayN/releases/download/8.0.4/v2rayN-linux-riscv64-WebAPI.zip",
+    "name": "v2rayN-linux-riscv64-WebAPI.zip",
+    "size": 208555796,
+    "tag": "8.0.4",
+    "pre": true,
+    "date": "2026-12-11T07:41:37Z"
+   },
+   {
+    "kind": "asset",
+    "src": "2dust/v2rayN",
+    "ri": 0,
+    "plat": "macos",
+    "arch": "x64",
+    "fmt": "zip",
+    "href": "https://github.com/2dust/v2rayN/releases/download/8.0.4/v2rayN-macos-64-aot.zip",
+    "name": "v2rayN-macos-64-aot.zip",
+    "size": 119620544,
+    "tag": "8.0.4",
+    "pre": true,
+    "date": "2026-12-11T07:41:37Z"
+   },
+   {
+    "kind": "asset",
+    "src": "2dust/v2rayN",
+    "ri": 0,
+    "plat": "macos",
+    "arch": "x64",
+    "fmt": "dmg",
+    "href": "https://github.com/2dust/v2rayN/releases/download/8.0.4/v2rayN-macos-64.dmg",
+    "name": "v2rayN-macos-64.dmg",
+    "size": 144905632,
+    "tag": "8.0.4",
+    "pre": true,
+    "date": "2026-12-11T07:41:37Z"
+   },
+   {
+    "kind": "asset",
+    "src": "2dust/v2rayN",
+    "ri": 0,
+    "plat": "macos",
+    "arch": "x64",
+    "fmt": "zip",
+    "href": "https://github.com/2dust/v2rayN/releases/download/8.0.4/v2rayN-macos-64.zip",
+    "name": "v2rayN-macos-64.zip",
+    "size": 147208339,
+    "tag": "8.0.4",
+    "pre": true,
+    "date": "2026-12-11T07:41:37Z"
+   },
+   {
+    "kind": "asset",
+    "src": "2dust/v2rayN",
+    "ri": 0,
+    "plat": "macos",
+    "arch": "arm64",
+    "fmt": "zip",
+    "href": "https://github.com/2dust/v2rayN/releases/download/8.0.4/v2rayN-macos-arm64-aot.zip",
+    "name": "v2rayN-macos-arm64-aot.zip",
+    "size": 112729195,
+    "tag": "8.0.4",
+    "pre": true,
+    "date": "2026-12-11T07:41:37Z"
+   },
+   {
+    "kind": "asset",
+    "src": "2dust/v2rayN",
+    "ri": 0,
+    "plat": "macos",
+    "arch": "arm64",
+    "fmt": "dmg",
+    "href": "https://github.com/2dust/v2rayN/releases/download/8.0.4/v2rayN-macos-arm64.dmg",
+    "name": "v2rayN-macos-arm64.dmg",
+    "size": 137719231,
+    "tag": "8.0.4",
+    "pre": true,
+    "date": "2026-12-11T07:41:37Z"
+   },
+   {
+    "kind": "asset",
+    "src": "2dust/v2rayN",
+    "ri": 0,
+    "plat": "macos",
+    "arch": "arm64",
+    "fmt": "zip",
+    "href": "https://github.com/2dust/v2rayN/releases/download/8.0.4/v2rayN-macos-arm64.zip",
+    "name": "v2rayN-macos-arm64.zip",
+    "size": 139728674,
+    "tag": "8.0.4",
+    "pre": true,
+    "date": "2026-12-11T07:41:37Z"
+   },
+   {
+    "kind": "asset",
+    "src": "2dust/v2rayN",
+    "ri": 0,
+    "plat": "windows",
+    "arch": "x64",
+    "fmt": "portable",
+    "href": "https://github.com/2dust/v2rayN/releases/download/8.0.4/v2rayN-windows-64-desktop-aot.zip",
+    "name": "v2rayN-windows-64-desktop-aot.zip",
+    "size": 119325147,
+    "tag": "8.0.4",
+    "pre": true,
+    "date": "2026-12-11T07:41:37Z"
+   },
+   {
+    "kind": "asset",
+    "src": "2dust/v2rayN",
+    "ri": 0,
+    "plat": "windows",
+    "arch": "x64",
+    "fmt": "installer",
+    "href": "https://github.com/2dust/v2rayN/releases/download/8.0.4/v2rayN-windows-64-desktop.exe",
+    "name": "v2rayN-windows-64-desktop.exe",
+    "size": 129055033,
+    "tag": "8.0.4",
+    "pre": true,
+    "date": "2026-12-11T07:41:37Z"
+   },
+   {
+    "kind": "asset",
+    "src": "2dust/v2rayN",
+    "ri": 0,
+    "plat": "windows",
+    "arch": "x64",
+    "fmt": "portable",
+    "href": "https://github.com/2dust/v2rayN/releases/download/8.0.4/v2rayN-windows-64-desktop.zip",
+    "name": "v2rayN-windows-64-desktop.zip",
+    "size": 146871587,
+    "tag": "8.0.4",
+    "pre": true,
+    "date": "2026-12-11T07:41:37Z"
+   },
+   {
+    "kind": "asset",
+    "src": "2dust/v2rayN",
+    "ri": 0,
+    "plat": "windows",
+    "arch": "x64",
+    "fmt": "portable",
+    "href": "https://github.com/2dust/v2rayN/releases/download/8.0.4/v2rayN-windows-64-WebAPI-update.zip",
+    "name": "v2rayN-windows-64-WebAPI-update.zip",
+    "size": 57419135,
+    "tag": "8.0.4",
+    "pre": true,
+    "date": "2026-12-11T07:41:37Z"
+   },
+   {
+    "kind": "asset",
+    "src": "2dust/v2rayN",
+    "ri": 0,
+    "plat": "windows",
+    "arch": "x64",
+    "fmt": "portable",
+    "href": "https://github.com/2dust/v2rayN/releases/download/8.0.4/v2rayN-windows-64-WebAPI.zip",
+    "name": "v2rayN-windows-64-WebAPI.zip",
+    "size": 140872375,
+    "tag": "8.0.4",
+    "pre": true,
+    "date": "2026-12-11T07:41:37Z"
+   },
+   {
+    "kind": "asset",
+    "src": "2dust/v2rayN",
+    "ri": 0,
+    "plat": "windows",
+    "arch": "x64",
+    "fmt": "installer",
+    "href": "https://github.com/2dust/v2rayN/releases/download/8.0.4/v2rayN-windows-64.exe",
+    "name": "v2rayN-windows-64.exe",
+    "size": 128000489,
+    "tag": "8.0.4",
+    "pre": true,
+    "date": "2026-12-11T07:41:37Z"
+   },
+   {
+    "kind": "asset",
+    "src": "2dust/v2rayN",
+    "ri": 0,
+    "plat": "windows",
+    "arch": "x64",
+    "fmt": "portable",
+    "href": "https://github.com/2dust/v2rayN/releases/download/8.0.4/v2rayN-windows-64.zip",
+    "name": "v2rayN-windows-64.zip",
+    "size": 170038994,
+    "tag": "8.0.4",
+    "pre": true,
+    "date": "2026-12-11T07:41:37Z"
+   },
+   {
+    "kind": "asset",
+    "src": "2dust/v2rayN",
+    "ri": 0,
+    "plat": "windows",
+    "arch": "",
+    "fmt": "installer",
+    "href": "https://github.com/2dust/v2rayN/releases/download/8.0.4/v2rayN-windows-86-desktop.exe",
+    "name": "v2rayN-windows-86-desktop.exe",
+    "size": 119394301,
+    "tag": "8.0.4",
+    "pre": true,
+    "date": "2026-12-11T07:41:37Z"
+   },
+   {
+    "kind": "asset",
+    "src": "2dust/v2rayN",
+    "ri": 0,
+    "plat": "windows",
+    "arch": "",
+    "fmt": "portable",
+    "href": "https://github.com/2dust/v2rayN/releases/download/8.0.4/v2rayN-windows-86-desktop.zip",
+    "name": "v2rayN-windows-86-desktop.zip",
+    "size": 147351741,
+    "tag": "8.0.4",
+    "pre": true,
+    "date": "2026-12-11T07:41:37Z"
+   },
+   {
+    "kind": "asset",
+    "src": "2dust/v2rayN",
+    "ri": 0,
+    "plat": "windows",
+    "arch": "",
+    "fmt": "installer",
+    "href": "https://github.com/2dust/v2rayN/releases/download/8.0.4/v2rayN-windows-86.exe",
+    "name": "v2rayN-windows-86.exe",
+    "size": 117620357,
+    "tag": "8.0.4",
+    "pre": true,
+    "date": "2026-12-11T07:41:37Z"
+   },
+   {
+    "kind": "asset",
+    "src": "2dust/v2rayN",
+    "ri": 0,
+    "plat": "windows",
+    "arch": "",
+    "fmt": "portable",
+    "href": "https://github.com/2dust/v2rayN/releases/download/8.0.4/v2rayN-windows-86.zip",
+    "name": "v2rayN-windows-86.zip",
+    "size": 142266351,
+    "tag": "8.0.4",
+    "pre": true,
+    "date": "2026-12-11T07:41:37Z"
+   },
+   {
+    "kind": "asset",
+    "src": "2dust/v2rayN",
+    "ri": 0,
+    "plat": "windows",
+    "arch": "arm64",
+    "fmt": "portable",
+    "href": "https://github.com/2dust/v2rayN/releases/download/8.0.4/v2rayN-windows-arm64-desktop-aot.zip",
+    "name": "v2rayN-windows-arm64-desktop-aot.zip",
+    "size": 110143532,
+    "tag": "8.0.4",
+    "pre": true,
+    "date": "2026-12-11T07:41:37Z"
+   },
+   {
+    "kind": "asset",
+    "src": "2dust/v2rayN",
+    "ri": 0,
+    "plat": "windows",
+    "arch": "arm64",
+    "fmt": "installer",
+    "href": "https://github.com/2dust/v2rayN/releases/download/8.0.4/v2rayN-windows-arm64-desktop.exe",
+    "name": "v2rayN-windows-arm64-desktop.exe",
+    "size": 121270853,
+    "tag": "8.0.4",
+    "pre": true,
+    "date": "2026-12-11T07:41:37Z"
+   },
+   {
+    "kind": "asset",
+    "src": "2dust/v2rayN",
+    "ri": 0,
+    "plat": "windows",
+    "arch": "arm64",
+    "fmt": "portable",
+    "href": "https://github.com/2dust/v2rayN/releases/download/8.0.4/v2rayN-windows-arm64-desktop.zip",
+    "name": "v2rayN-windows-arm64-desktop.zip",
+    "size": 137173029,
+    "tag": "8.0.4",
+    "pre": true,
+    "date": "2026-12-11T07:41:37Z"
+   },
+   {
+    "kind": "asset",
+    "src": "2dust/v2rayN",
+    "ri": 0,
+    "plat": "windows",
+    "arch": "arm64",
+    "fmt": "portable",
+    "href": "https://github.com/2dust/v2rayN/releases/download/8.0.4/v2rayN-windows-arm64-WebAPI-update.zip",
+    "name": "v2rayN-windows-arm64-WebAPI-update.zip",
+    "size": 54957947,
+    "tag": "8.0.4",
+    "pre": true,
+    "date": "2026-12-11T07:41:37Z"
+   },
+   {
+    "kind": "asset",
+    "src": "2dust/v2rayN",
+    "ri": 0,
+    "plat": "windows",
+    "arch": "arm64",
+    "fmt": "portable",
+    "href": "https://github.com/2dust/v2rayN/releases/download/8.0.4/v2rayN-windows-arm64-WebAPI.zip",
+    "name": "v2rayN-windows-arm64-WebAPI.zip",
+    "size": 131297154,
+    "tag": "8.0.4",
+    "pre": true,
+    "date": "2026-12-11T07:41:37Z"
+   },
+   {
+    "kind": "asset",
+    "src": "2dust/v2rayN",
+    "ri": 0,
+    "plat": "windows",
+    "arch": "arm64",
+    "fmt": "installer",
+    "href": "https://github.com/2dust/v2rayN/releases/download/8.0.4/v2rayN-windows-arm64.exe",
+    "name": "v2rayN-windows-arm64.exe",
+    "size": 116279951,
+    "tag": "8.0.4",
+    "pre": true,
+    "date": "2026-12-11T07:41:37Z"
+   },
+   {
+    "kind": "asset",
+    "src": "2dust/v2rayN",
+    "ri": 0,
+    "plat": "windows",
+    "arch": "arm64",
+    "fmt": "portable",
+    "href": "https://github.com/2dust/v2rayN/releases/download/8.0.4/v2rayN-windows-arm64.zip",
+    "name": "v2rayN-windows-arm64.zip",
+    "size": 157296713,
+    "tag": "8.0.4",
+    "pre": true,
+    "date": "2026-12-11T07:41:37Z"
+   },
+   {
+    "kind": "asset",
+    "src": "2dust/v2rayN",
+    "ri": 1,
+    "plat": "linux",
+    "arch": "x64",
+    "fmt": "archive",
     "href": "https://github.com/2dust/v2rayN/releases/download/8.0.3/v2rayN-linux-64-aot.zip",
     "name": "v2rayN-linux-64-aot.zip",
     "size": 119035704,
@@ -9451,7 +10193,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 0,
+    "ri": 1,
     "plat": "linux",
     "arch": "x64",
     "fmt": "archive",
@@ -9465,7 +10207,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 0,
+    "ri": 1,
     "plat": "linux",
     "arch": "x64",
     "fmt": "archive",
@@ -9479,7 +10221,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 0,
+    "ri": 1,
     "plat": "linux",
     "arch": "x64",
     "fmt": "deb",
@@ -9493,7 +10235,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 0,
+    "ri": 1,
     "plat": "linux",
     "arch": "x64",
     "fmt": "archive",
@@ -9507,7 +10249,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 0,
+    "ri": 1,
     "plat": "linux",
     "arch": "",
     "fmt": "deb",
@@ -9521,7 +10263,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 0,
+    "ri": 1,
     "plat": "linux",
     "arch": "arm64",
     "fmt": "archive",
@@ -9535,7 +10277,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 0,
+    "ri": 1,
     "plat": "linux",
     "arch": "arm64",
     "fmt": "archive",
@@ -9549,7 +10291,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 0,
+    "ri": 1,
     "plat": "linux",
     "arch": "arm64",
     "fmt": "archive",
@@ -9563,7 +10305,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 0,
+    "ri": 1,
     "plat": "linux",
     "arch": "arm64",
     "fmt": "deb",
@@ -9577,7 +10319,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 0,
+    "ri": 1,
     "plat": "linux",
     "arch": "arm64",
     "fmt": "archive",
@@ -9591,7 +10333,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 0,
+    "ri": 1,
     "plat": "linux",
     "arch": "",
     "fmt": "archive",
@@ -9605,7 +10347,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 0,
+    "ri": 1,
     "plat": "linux",
     "arch": "",
     "fmt": "archive",
@@ -9619,7 +10361,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 0,
+    "ri": 1,
     "plat": "linux",
     "arch": "",
     "fmt": "deb",
@@ -9633,7 +10375,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 0,
+    "ri": 1,
     "plat": "linux",
     "arch": "",
     "fmt": "deb",
@@ -9647,7 +10389,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 0,
+    "ri": 1,
     "plat": "linux",
     "arch": "x64",
     "fmt": "rpm",
@@ -9661,7 +10403,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 0,
+    "ri": 1,
     "plat": "linux",
     "arch": "",
     "fmt": "rpm",
@@ -9675,7 +10417,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 0,
+    "ri": 1,
     "plat": "linux",
     "arch": "arm64",
     "fmt": "rpm",
@@ -9689,7 +10431,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 0,
+    "ri": 1,
     "plat": "linux",
     "arch": "",
     "fmt": "rpm",
@@ -9703,7 +10445,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 0,
+    "ri": 1,
     "plat": "linux",
     "arch": "",
     "fmt": "rpm",
@@ -9717,7 +10459,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 0,
+    "ri": 1,
     "plat": "linux",
     "arch": "",
     "fmt": "rpm",
@@ -9731,7 +10473,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 0,
+    "ri": 1,
     "plat": "linux",
     "arch": "",
     "fmt": "archive",
@@ -9745,7 +10487,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 0,
+    "ri": 1,
     "plat": "linux",
     "arch": "",
     "fmt": "archive",
@@ -9759,7 +10501,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 0,
+    "ri": 1,
     "plat": "linux",
     "arch": "",
     "fmt": "deb",
@@ -9773,7 +10515,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 0,
+    "ri": 1,
     "plat": "macos",
     "arch": "x64",
     "fmt": "zip",
@@ -9787,7 +10529,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 0,
+    "ri": 1,
     "plat": "macos",
     "arch": "x64",
     "fmt": "dmg",
@@ -9801,7 +10543,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 0,
+    "ri": 1,
     "plat": "macos",
     "arch": "x64",
     "fmt": "zip",
@@ -9815,7 +10557,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 0,
+    "ri": 1,
     "plat": "macos",
     "arch": "arm64",
     "fmt": "zip",
@@ -9829,7 +10571,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 0,
+    "ri": 1,
     "plat": "macos",
     "arch": "arm64",
     "fmt": "dmg",
@@ -9843,7 +10585,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 0,
+    "ri": 1,
     "plat": "macos",
     "arch": "arm64",
     "fmt": "zip",
@@ -9857,7 +10599,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 0,
+    "ri": 1,
     "plat": "windows",
     "arch": "x64",
     "fmt": "portable",
@@ -9871,7 +10613,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 0,
+    "ri": 1,
     "plat": "windows",
     "arch": "x64",
     "fmt": "installer",
@@ -9885,7 +10627,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 0,
+    "ri": 1,
     "plat": "windows",
     "arch": "x64",
     "fmt": "portable",
@@ -9899,7 +10641,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 0,
+    "ri": 1,
     "plat": "windows",
     "arch": "x64",
     "fmt": "portable",
@@ -9913,7 +10655,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 0,
+    "ri": 1,
     "plat": "windows",
     "arch": "x64",
     "fmt": "portable",
@@ -9927,7 +10669,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 0,
+    "ri": 1,
     "plat": "windows",
     "arch": "x64",
     "fmt": "installer",
@@ -9941,7 +10683,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 0,
+    "ri": 1,
     "plat": "windows",
     "arch": "x64",
     "fmt": "portable",
@@ -9955,7 +10697,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 0,
+    "ri": 1,
     "plat": "windows",
     "arch": "",
     "fmt": "installer",
@@ -9969,7 +10711,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 0,
+    "ri": 1,
     "plat": "windows",
     "arch": "",
     "fmt": "portable",
@@ -9983,7 +10725,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 0,
+    "ri": 1,
     "plat": "windows",
     "arch": "",
     "fmt": "installer",
@@ -9997,7 +10739,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 0,
+    "ri": 1,
     "plat": "windows",
     "arch": "",
     "fmt": "portable",
@@ -10011,7 +10753,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 0,
+    "ri": 1,
     "plat": "windows",
     "arch": "arm64",
     "fmt": "portable",
@@ -10025,7 +10767,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 0,
+    "ri": 1,
     "plat": "windows",
     "arch": "arm64",
     "fmt": "installer",
@@ -10039,7 +10781,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 0,
+    "ri": 1,
     "plat": "windows",
     "arch": "arm64",
     "fmt": "portable",
@@ -10053,7 +10795,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 0,
+    "ri": 1,
     "plat": "windows",
     "arch": "arm64",
     "fmt": "portable",
@@ -10067,7 +10809,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 0,
+    "ri": 1,
     "plat": "windows",
     "arch": "arm64",
     "fmt": "portable",
@@ -10081,7 +10823,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 0,
+    "ri": 1,
     "plat": "windows",
     "arch": "arm64",
     "fmt": "installer",
@@ -10095,7 +10837,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 0,
+    "ri": 1,
     "plat": "windows",
     "arch": "arm64",
     "fmt": "portable",
@@ -10109,7 +10851,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 1,
+    "ri": 2,
     "plat": "linux",
     "arch": "x64",
     "fmt": "archive",
@@ -10123,7 +10865,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 1,
+    "ri": 2,
     "plat": "linux",
     "arch": "x64",
     "fmt": "archive",
@@ -10137,7 +10879,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 1,
+    "ri": 2,
     "plat": "linux",
     "arch": "x64",
     "fmt": "archive",
@@ -10151,7 +10893,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 1,
+    "ri": 2,
     "plat": "linux",
     "arch": "x64",
     "fmt": "deb",
@@ -10165,7 +10907,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 1,
+    "ri": 2,
     "plat": "linux",
     "arch": "x64",
     "fmt": "archive",
@@ -10179,7 +10921,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 1,
+    "ri": 2,
     "plat": "linux",
     "arch": "",
     "fmt": "deb",
@@ -10193,7 +10935,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 1,
+    "ri": 2,
     "plat": "linux",
     "arch": "arm64",
     "fmt": "archive",
@@ -10207,7 +10949,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 1,
+    "ri": 2,
     "plat": "linux",
     "arch": "arm64",
     "fmt": "archive",
@@ -10221,7 +10963,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 1,
+    "ri": 2,
     "plat": "linux",
     "arch": "arm64",
     "fmt": "archive",
@@ -10235,7 +10977,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 1,
+    "ri": 2,
     "plat": "linux",
     "arch": "arm64",
     "fmt": "deb",
@@ -10249,7 +10991,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 1,
+    "ri": 2,
     "plat": "linux",
     "arch": "arm64",
     "fmt": "archive",
@@ -10263,7 +11005,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 1,
+    "ri": 2,
     "plat": "linux",
     "arch": "",
     "fmt": "archive",
@@ -10277,7 +11019,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 1,
+    "ri": 2,
     "plat": "linux",
     "arch": "",
     "fmt": "archive",
@@ -10291,7 +11033,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 1,
+    "ri": 2,
     "plat": "linux",
     "arch": "",
     "fmt": "deb",
@@ -10305,7 +11047,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 1,
+    "ri": 2,
     "plat": "linux",
     "arch": "",
     "fmt": "deb",
@@ -10319,7 +11061,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 1,
+    "ri": 2,
     "plat": "linux",
     "arch": "x64",
     "fmt": "rpm",
@@ -10333,7 +11075,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 1,
+    "ri": 2,
     "plat": "linux",
     "arch": "",
     "fmt": "rpm",
@@ -10347,7 +11089,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 1,
+    "ri": 2,
     "plat": "linux",
     "arch": "arm64",
     "fmt": "rpm",
@@ -10361,7 +11103,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 1,
+    "ri": 2,
     "plat": "linux",
     "arch": "",
     "fmt": "rpm",
@@ -10375,7 +11117,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 1,
+    "ri": 2,
     "plat": "linux",
     "arch": "",
     "fmt": "rpm",
@@ -10389,7 +11131,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 1,
+    "ri": 2,
     "plat": "linux",
     "arch": "",
     "fmt": "rpm",
@@ -10403,7 +11145,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 1,
+    "ri": 2,
     "plat": "linux",
     "arch": "",
     "fmt": "archive",
@@ -10417,7 +11159,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 1,
+    "ri": 2,
     "plat": "linux",
     "arch": "",
     "fmt": "archive",
@@ -10431,7 +11173,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 1,
+    "ri": 2,
     "plat": "linux",
     "arch": "",
     "fmt": "deb",
@@ -10445,7 +11187,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 1,
+    "ri": 2,
     "plat": "macos",
     "arch": "x64",
     "fmt": "zip",
@@ -10459,7 +11201,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 1,
+    "ri": 2,
     "plat": "macos",
     "arch": "x64",
     "fmt": "dmg",
@@ -10473,7 +11215,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 1,
+    "ri": 2,
     "plat": "macos",
     "arch": "x64",
     "fmt": "zip",
@@ -10487,7 +11229,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 1,
+    "ri": 2,
     "plat": "macos",
     "arch": "arm64",
     "fmt": "zip",
@@ -10501,7 +11243,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 1,
+    "ri": 2,
     "plat": "macos",
     "arch": "arm64",
     "fmt": "dmg",
@@ -10515,7 +11257,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 1,
+    "ri": 2,
     "plat": "macos",
     "arch": "arm64",
     "fmt": "zip",
@@ -10529,7 +11271,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 1,
+    "ri": 2,
     "plat": "windows",
     "arch": "x64",
     "fmt": "portable",
@@ -10543,7 +11285,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 1,
+    "ri": 2,
     "plat": "windows",
     "arch": "x64",
     "fmt": "installer",
@@ -10557,7 +11299,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 1,
+    "ri": 2,
     "plat": "windows",
     "arch": "x64",
     "fmt": "portable",
@@ -10571,7 +11313,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 1,
+    "ri": 2,
     "plat": "windows",
     "arch": "x64",
     "fmt": "portable",
@@ -10585,7 +11327,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 1,
+    "ri": 2,
     "plat": "windows",
     "arch": "x64",
     "fmt": "portable",
@@ -10599,7 +11341,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 1,
+    "ri": 2,
     "plat": "windows",
     "arch": "x64",
     "fmt": "installer",
@@ -10613,7 +11355,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 1,
+    "ri": 2,
     "plat": "windows",
     "arch": "x64",
     "fmt": "portable",
@@ -10627,7 +11369,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 1,
+    "ri": 2,
     "plat": "windows",
     "arch": "",
     "fmt": "installer",
@@ -10641,7 +11383,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 1,
+    "ri": 2,
     "plat": "windows",
     "arch": "",
     "fmt": "portable",
@@ -10655,7 +11397,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 1,
+    "ri": 2,
     "plat": "windows",
     "arch": "",
     "fmt": "installer",
@@ -10669,7 +11411,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 1,
+    "ri": 2,
     "plat": "windows",
     "arch": "",
     "fmt": "portable",
@@ -10683,7 +11425,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 1,
+    "ri": 2,
     "plat": "windows",
     "arch": "arm64",
     "fmt": "portable",
@@ -10697,7 +11439,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 1,
+    "ri": 2,
     "plat": "windows",
     "arch": "arm64",
     "fmt": "installer",
@@ -10711,7 +11453,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 1,
+    "ri": 2,
     "plat": "windows",
     "arch": "arm64",
     "fmt": "portable",
@@ -10725,7 +11467,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 1,
+    "ri": 2,
     "plat": "windows",
     "arch": "arm64",
     "fmt": "portable",
@@ -10739,7 +11481,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 1,
+    "ri": 2,
     "plat": "windows",
     "arch": "arm64",
     "fmt": "portable",
@@ -10753,7 +11495,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 1,
+    "ri": 2,
     "plat": "windows",
     "arch": "arm64",
     "fmt": "installer",
@@ -10767,7 +11509,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 1,
+    "ri": 2,
     "plat": "windows",
     "arch": "arm64",
     "fmt": "portable",
@@ -10781,7 +11523,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 2,
+    "ri": 3,
     "plat": "linux",
     "arch": "x64",
     "fmt": "archive",
@@ -10795,7 +11537,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 2,
+    "ri": 3,
     "plat": "linux",
     "arch": "x64",
     "fmt": "archive",
@@ -10809,7 +11551,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 2,
+    "ri": 3,
     "plat": "linux",
     "arch": "x64",
     "fmt": "archive",
@@ -10823,7 +11565,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 2,
+    "ri": 3,
     "plat": "linux",
     "arch": "x64",
     "fmt": "deb",
@@ -10837,7 +11579,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 2,
+    "ri": 3,
     "plat": "linux",
     "arch": "x64",
     "fmt": "archive",
@@ -10851,7 +11593,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 2,
+    "ri": 3,
     "plat": "linux",
     "arch": "",
     "fmt": "deb",
@@ -10865,7 +11607,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 2,
+    "ri": 3,
     "plat": "linux",
     "arch": "arm64",
     "fmt": "archive",
@@ -10879,7 +11621,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 2,
+    "ri": 3,
     "plat": "linux",
     "arch": "arm64",
     "fmt": "archive",
@@ -10893,7 +11635,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 2,
+    "ri": 3,
     "plat": "linux",
     "arch": "arm64",
     "fmt": "archive",
@@ -10907,7 +11649,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 2,
+    "ri": 3,
     "plat": "linux",
     "arch": "arm64",
     "fmt": "deb",
@@ -10921,7 +11663,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 2,
+    "ri": 3,
     "plat": "linux",
     "arch": "arm64",
     "fmt": "archive",
@@ -10935,7 +11677,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 2,
+    "ri": 3,
     "plat": "linux",
     "arch": "",
     "fmt": "archive",
@@ -10949,7 +11691,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 2,
+    "ri": 3,
     "plat": "linux",
     "arch": "",
     "fmt": "archive",
@@ -10963,7 +11705,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 2,
+    "ri": 3,
     "plat": "linux",
     "arch": "",
     "fmt": "deb",
@@ -10977,7 +11719,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 2,
+    "ri": 3,
     "plat": "linux",
     "arch": "",
     "fmt": "deb",
@@ -10991,7 +11733,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 2,
+    "ri": 3,
     "plat": "linux",
     "arch": "x64",
     "fmt": "rpm",
@@ -11005,7 +11747,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 2,
+    "ri": 3,
     "plat": "linux",
     "arch": "",
     "fmt": "rpm",
@@ -11019,7 +11761,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 2,
+    "ri": 3,
     "plat": "linux",
     "arch": "arm64",
     "fmt": "rpm",
@@ -11033,7 +11775,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 2,
+    "ri": 3,
     "plat": "linux",
     "arch": "",
     "fmt": "rpm",
@@ -11047,7 +11789,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 2,
+    "ri": 3,
     "plat": "linux",
     "arch": "",
     "fmt": "rpm",
@@ -11061,7 +11803,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 2,
+    "ri": 3,
     "plat": "linux",
     "arch": "",
     "fmt": "rpm",
@@ -11075,7 +11817,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 2,
+    "ri": 3,
     "plat": "linux",
     "arch": "",
     "fmt": "archive",
@@ -11089,7 +11831,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 2,
+    "ri": 3,
     "plat": "linux",
     "arch": "",
     "fmt": "archive",
@@ -11103,7 +11845,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 2,
+    "ri": 3,
     "plat": "linux",
     "arch": "",
     "fmt": "deb",
@@ -11117,7 +11859,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 2,
+    "ri": 3,
     "plat": "macos",
     "arch": "x64",
     "fmt": "zip",
@@ -11131,7 +11873,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 2,
+    "ri": 3,
     "plat": "macos",
     "arch": "x64",
     "fmt": "dmg",
@@ -11145,7 +11887,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 2,
+    "ri": 3,
     "plat": "macos",
     "arch": "x64",
     "fmt": "zip",
@@ -11159,7 +11901,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 2,
+    "ri": 3,
     "plat": "macos",
     "arch": "arm64",
     "fmt": "zip",
@@ -11173,7 +11915,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 2,
+    "ri": 3,
     "plat": "macos",
     "arch": "arm64",
     "fmt": "dmg",
@@ -11187,7 +11929,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 2,
+    "ri": 3,
     "plat": "macos",
     "arch": "arm64",
     "fmt": "zip",
@@ -11201,7 +11943,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 2,
+    "ri": 3,
     "plat": "windows",
     "arch": "x64",
     "fmt": "portable",
@@ -11215,7 +11957,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 2,
+    "ri": 3,
     "plat": "windows",
     "arch": "x64",
     "fmt": "installer",
@@ -11229,7 +11971,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 2,
+    "ri": 3,
     "plat": "windows",
     "arch": "x64",
     "fmt": "portable",
@@ -11243,7 +11985,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 2,
+    "ri": 3,
     "plat": "windows",
     "arch": "x64",
     "fmt": "portable",
@@ -11257,7 +11999,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 2,
+    "ri": 3,
     "plat": "windows",
     "arch": "x64",
     "fmt": "portable",
@@ -11271,7 +12013,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 2,
+    "ri": 3,
     "plat": "windows",
     "arch": "x64",
     "fmt": "installer",
@@ -11285,7 +12027,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 2,
+    "ri": 3,
     "plat": "windows",
     "arch": "x64",
     "fmt": "portable",
@@ -11299,7 +12041,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 2,
+    "ri": 3,
     "plat": "windows",
     "arch": "",
     "fmt": "installer",
@@ -11313,7 +12055,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 2,
+    "ri": 3,
     "plat": "windows",
     "arch": "",
     "fmt": "portable",
@@ -11327,7 +12069,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 2,
+    "ri": 3,
     "plat": "windows",
     "arch": "",
     "fmt": "installer",
@@ -11341,7 +12083,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 2,
+    "ri": 3,
     "plat": "windows",
     "arch": "",
     "fmt": "portable",
@@ -11355,7 +12097,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 2,
+    "ri": 3,
     "plat": "windows",
     "arch": "arm64",
     "fmt": "portable",
@@ -11369,7 +12111,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 2,
+    "ri": 3,
     "plat": "windows",
     "arch": "arm64",
     "fmt": "installer",
@@ -11383,7 +12125,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 2,
+    "ri": 3,
     "plat": "windows",
     "arch": "arm64",
     "fmt": "portable",
@@ -11397,7 +12139,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 2,
+    "ri": 3,
     "plat": "windows",
     "arch": "arm64",
     "fmt": "portable",
@@ -11411,7 +12153,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 2,
+    "ri": 3,
     "plat": "windows",
     "arch": "arm64",
     "fmt": "portable",
@@ -11425,7 +12167,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 2,
+    "ri": 3,
     "plat": "windows",
     "arch": "arm64",
     "fmt": "installer",
@@ -11439,7 +12181,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 2,
+    "ri": 3,
     "plat": "windows",
     "arch": "arm64",
     "fmt": "portable",
@@ -11453,7 +12195,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 3,
+    "ri": 4,
     "plat": "linux",
     "arch": "x64",
     "fmt": "archive",
@@ -11467,7 +12209,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 3,
+    "ri": 4,
     "plat": "linux",
     "arch": "x64",
     "fmt": "archive",
@@ -11481,7 +12223,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 3,
+    "ri": 4,
     "plat": "linux",
     "arch": "x64",
     "fmt": "archive",
@@ -11495,7 +12237,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 3,
+    "ri": 4,
     "plat": "linux",
     "arch": "x64",
     "fmt": "deb",
@@ -11509,7 +12251,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 3,
+    "ri": 4,
     "plat": "linux",
     "arch": "x64",
     "fmt": "archive",
@@ -11523,7 +12265,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 3,
+    "ri": 4,
     "plat": "linux",
     "arch": "",
     "fmt": "deb",
@@ -11537,7 +12279,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 3,
+    "ri": 4,
     "plat": "linux",
     "arch": "arm64",
     "fmt": "archive",
@@ -11551,7 +12293,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 3,
+    "ri": 4,
     "plat": "linux",
     "arch": "arm64",
     "fmt": "archive",
@@ -11565,7 +12307,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 3,
+    "ri": 4,
     "plat": "linux",
     "arch": "arm64",
     "fmt": "archive",
@@ -11579,7 +12321,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 3,
+    "ri": 4,
     "plat": "linux",
     "arch": "arm64",
     "fmt": "deb",
@@ -11593,7 +12335,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 3,
+    "ri": 4,
     "plat": "linux",
     "arch": "arm64",
     "fmt": "archive",
@@ -11607,7 +12349,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 3,
+    "ri": 4,
     "plat": "linux",
     "arch": "",
     "fmt": "archive",
@@ -11621,7 +12363,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 3,
+    "ri": 4,
     "plat": "linux",
     "arch": "",
     "fmt": "archive",
@@ -11635,7 +12377,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 3,
+    "ri": 4,
     "plat": "linux",
     "arch": "",
     "fmt": "deb",
@@ -11649,7 +12391,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 3,
+    "ri": 4,
     "plat": "linux",
     "arch": "",
     "fmt": "deb",
@@ -11663,7 +12405,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 3,
+    "ri": 4,
     "plat": "linux",
     "arch": "x64",
     "fmt": "rpm",
@@ -11677,7 +12419,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 3,
+    "ri": 4,
     "plat": "linux",
     "arch": "",
     "fmt": "rpm",
@@ -11691,7 +12433,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 3,
+    "ri": 4,
     "plat": "linux",
     "arch": "arm64",
     "fmt": "rpm",
@@ -11705,7 +12447,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 3,
+    "ri": 4,
     "plat": "linux",
     "arch": "",
     "fmt": "rpm",
@@ -11719,7 +12461,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 3,
+    "ri": 4,
     "plat": "linux",
     "arch": "",
     "fmt": "rpm",
@@ -11733,7 +12475,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 3,
+    "ri": 4,
     "plat": "linux",
     "arch": "",
     "fmt": "rpm",
@@ -11747,7 +12489,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 3,
+    "ri": 4,
     "plat": "linux",
     "arch": "",
     "fmt": "archive",
@@ -11761,7 +12503,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 3,
+    "ri": 4,
     "plat": "linux",
     "arch": "",
     "fmt": "archive",
@@ -11775,7 +12517,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 3,
+    "ri": 4,
     "plat": "linux",
     "arch": "",
     "fmt": "deb",
@@ -11789,7 +12531,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 3,
+    "ri": 4,
     "plat": "macos",
     "arch": "x64",
     "fmt": "zip",
@@ -11803,7 +12545,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 3,
+    "ri": 4,
     "plat": "macos",
     "arch": "x64",
     "fmt": "dmg",
@@ -11817,7 +12559,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 3,
+    "ri": 4,
     "plat": "macos",
     "arch": "x64",
     "fmt": "zip",
@@ -11831,7 +12573,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 3,
+    "ri": 4,
     "plat": "macos",
     "arch": "arm64",
     "fmt": "zip",
@@ -11845,7 +12587,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 3,
+    "ri": 4,
     "plat": "macos",
     "arch": "arm64",
     "fmt": "dmg",
@@ -11859,7 +12601,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 3,
+    "ri": 4,
     "plat": "macos",
     "arch": "arm64",
     "fmt": "zip",
@@ -11873,7 +12615,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 3,
+    "ri": 4,
     "plat": "windows",
     "arch": "x64",
     "fmt": "portable",
@@ -11887,7 +12629,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 3,
+    "ri": 4,
     "plat": "windows",
     "arch": "x64",
     "fmt": "portable",
@@ -11901,7 +12643,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 3,
+    "ri": 4,
     "plat": "windows",
     "arch": "x64",
     "fmt": "portable",
@@ -11915,7 +12657,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 3,
+    "ri": 4,
     "plat": "windows",
     "arch": "x64",
     "fmt": "portable",
@@ -11929,7 +12671,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 3,
+    "ri": 4,
     "plat": "windows",
     "arch": "x64",
     "fmt": "portable",
@@ -11943,7 +12685,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 3,
+    "ri": 4,
     "plat": "windows",
     "arch": "",
     "fmt": "portable",
@@ -11957,7 +12699,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 3,
+    "ri": 4,
     "plat": "windows",
     "arch": "",
     "fmt": "portable",
@@ -11971,7 +12713,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 3,
+    "ri": 4,
     "plat": "windows",
     "arch": "arm64",
     "fmt": "portable",
@@ -11985,7 +12727,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 3,
+    "ri": 4,
     "plat": "windows",
     "arch": "arm64",
     "fmt": "portable",
@@ -11999,7 +12741,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 3,
+    "ri": 4,
     "plat": "windows",
     "arch": "arm64",
     "fmt": "portable",
@@ -12013,7 +12755,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 3,
+    "ri": 4,
     "plat": "windows",
     "arch": "arm64",
     "fmt": "portable",
@@ -12027,7 +12769,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 3,
+    "ri": 4,
     "plat": "windows",
     "arch": "arm64",
     "fmt": "portable",
@@ -12041,7 +12783,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 4,
+    "ri": 5,
     "plat": "linux",
     "arch": "x64",
     "fmt": "deb",
@@ -12055,7 +12797,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 4,
+    "ri": 5,
     "plat": "linux",
     "arch": "x64",
     "fmt": "archive",
@@ -12069,7 +12811,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 4,
+    "ri": 5,
     "plat": "linux",
     "arch": "arm64",
     "fmt": "deb",
@@ -12083,7 +12825,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 4,
+    "ri": 5,
     "plat": "linux",
     "arch": "arm64",
     "fmt": "archive",
@@ -12097,7 +12839,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 4,
+    "ri": 5,
     "plat": "linux",
     "arch": "",
     "fmt": "deb",
@@ -12111,7 +12853,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 4,
+    "ri": 5,
     "plat": "linux",
     "arch": "x64",
     "fmt": "rpm",
@@ -12125,7 +12867,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 4,
+    "ri": 5,
     "plat": "linux",
     "arch": "arm64",
     "fmt": "rpm",
@@ -12139,7 +12881,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 4,
+    "ri": 5,
     "plat": "linux",
     "arch": "",
     "fmt": "rpm",
@@ -12153,7 +12895,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 4,
+    "ri": 5,
     "plat": "linux",
     "arch": "",
     "fmt": "rpm",
@@ -12167,7 +12909,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 4,
+    "ri": 5,
     "plat": "linux",
     "arch": "",
     "fmt": "deb",
@@ -12181,7 +12923,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 4,
+    "ri": 5,
     "plat": "macos",
     "arch": "x64",
     "fmt": "dmg",
@@ -12195,7 +12937,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 4,
+    "ri": 5,
     "plat": "macos",
     "arch": "x64",
     "fmt": "zip",
@@ -12209,7 +12951,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 4,
+    "ri": 5,
     "plat": "macos",
     "arch": "arm64",
     "fmt": "dmg",
@@ -12223,7 +12965,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 4,
+    "ri": 5,
     "plat": "macos",
     "arch": "arm64",
     "fmt": "zip",
@@ -12237,7 +12979,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 4,
+    "ri": 5,
     "plat": "windows",
     "arch": "x64",
     "fmt": "portable",
@@ -12251,7 +12993,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 4,
+    "ri": 5,
     "plat": "windows",
     "arch": "x64",
     "fmt": "portable",
@@ -12265,7 +13007,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 4,
+    "ri": 5,
     "plat": "windows",
     "arch": "",
     "fmt": "portable",
@@ -12279,7 +13021,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 4,
+    "ri": 5,
     "plat": "windows",
     "arch": "",
     "fmt": "portable",
@@ -12293,7 +13035,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 4,
+    "ri": 5,
     "plat": "windows",
     "arch": "arm64",
     "fmt": "portable",
@@ -12307,7 +13049,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 4,
+    "ri": 5,
     "plat": "windows",
     "arch": "arm64",
     "fmt": "portable",
@@ -12321,7 +13063,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 5,
+    "ri": 6,
     "plat": "linux",
     "arch": "x64",
     "fmt": "deb",
@@ -12335,7 +13077,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 5,
+    "ri": 6,
     "plat": "linux",
     "arch": "x64",
     "fmt": "archive",
@@ -12349,7 +13091,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 5,
+    "ri": 6,
     "plat": "linux",
     "arch": "arm64",
     "fmt": "deb",
@@ -12363,7 +13105,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 5,
+    "ri": 6,
     "plat": "linux",
     "arch": "arm64",
     "fmt": "archive",
@@ -12377,7 +13119,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 5,
+    "ri": 6,
     "plat": "linux",
     "arch": "",
     "fmt": "deb",
@@ -12391,7 +13133,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 5,
+    "ri": 6,
     "plat": "linux",
     "arch": "x64",
     "fmt": "rpm",
@@ -12405,7 +13147,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 5,
+    "ri": 6,
     "plat": "linux",
     "arch": "arm64",
     "fmt": "rpm",
@@ -12419,7 +13161,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 5,
+    "ri": 6,
     "plat": "linux",
     "arch": "",
     "fmt": "rpm",
@@ -12433,7 +13175,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 5,
+    "ri": 6,
     "plat": "linux",
     "arch": "",
     "fmt": "rpm",
@@ -12447,7 +13189,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 5,
+    "ri": 6,
     "plat": "linux",
     "arch": "",
     "fmt": "deb",
@@ -12461,7 +13203,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 5,
+    "ri": 6,
     "plat": "macos",
     "arch": "x64",
     "fmt": "dmg",
@@ -12475,7 +13217,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 5,
+    "ri": 6,
     "plat": "macos",
     "arch": "x64",
     "fmt": "zip",
@@ -12489,7 +13231,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 5,
+    "ri": 6,
     "plat": "macos",
     "arch": "arm64",
     "fmt": "dmg",
@@ -12503,7 +13245,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 5,
+    "ri": 6,
     "plat": "macos",
     "arch": "arm64",
     "fmt": "zip",
@@ -12517,7 +13259,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 5,
+    "ri": 6,
     "plat": "windows",
     "arch": "x64",
     "fmt": "portable",
@@ -12531,7 +13273,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 5,
+    "ri": 6,
     "plat": "windows",
     "arch": "x64",
     "fmt": "portable",
@@ -12545,7 +13287,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 5,
+    "ri": 6,
     "plat": "windows",
     "arch": "",
     "fmt": "portable",
@@ -12559,7 +13301,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 5,
+    "ri": 6,
     "plat": "windows",
     "arch": "",
     "fmt": "portable",
@@ -12573,7 +13315,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 5,
+    "ri": 6,
     "plat": "windows",
     "arch": "arm64",
     "fmt": "portable",
@@ -12587,7 +13329,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 5,
+    "ri": 6,
     "plat": "windows",
     "arch": "arm64",
     "fmt": "portable",
@@ -12601,7 +13343,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 6,
+    "ri": 7,
     "plat": "linux",
     "arch": "x64",
     "fmt": "deb",
@@ -12615,7 +13357,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 6,
+    "ri": 7,
     "plat": "linux",
     "arch": "x64",
     "fmt": "archive",
@@ -12629,7 +13371,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 6,
+    "ri": 7,
     "plat": "linux",
     "arch": "arm64",
     "fmt": "deb",
@@ -12643,7 +13385,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 6,
+    "ri": 7,
     "plat": "linux",
     "arch": "arm64",
     "fmt": "archive",
@@ -12657,7 +13399,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 6,
+    "ri": 7,
     "plat": "linux",
     "arch": "",
     "fmt": "deb",
@@ -12671,7 +13413,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 6,
+    "ri": 7,
     "plat": "linux",
     "arch": "x64",
     "fmt": "rpm",
@@ -12685,7 +13427,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 6,
+    "ri": 7,
     "plat": "linux",
     "arch": "arm64",
     "fmt": "rpm",
@@ -12699,7 +13441,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 6,
+    "ri": 7,
     "plat": "linux",
     "arch": "",
     "fmt": "rpm",
@@ -12713,7 +13455,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 6,
+    "ri": 7,
     "plat": "linux",
     "arch": "",
     "fmt": "rpm",
@@ -12727,7 +13469,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 6,
+    "ri": 7,
     "plat": "linux",
     "arch": "",
     "fmt": "deb",
@@ -12741,7 +13483,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 6,
+    "ri": 7,
     "plat": "macos",
     "arch": "x64",
     "fmt": "dmg",
@@ -12755,7 +13497,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 6,
+    "ri": 7,
     "plat": "macos",
     "arch": "x64",
     "fmt": "zip",
@@ -12769,7 +13511,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 6,
+    "ri": 7,
     "plat": "macos",
     "arch": "arm64",
     "fmt": "dmg",
@@ -12783,7 +13525,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 6,
+    "ri": 7,
     "plat": "macos",
     "arch": "arm64",
     "fmt": "zip",
@@ -12797,7 +13539,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 6,
+    "ri": 7,
     "plat": "windows",
     "arch": "x64",
     "fmt": "portable",
@@ -12811,7 +13553,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 6,
+    "ri": 7,
     "plat": "windows",
     "arch": "x64",
     "fmt": "portable",
@@ -12825,7 +13567,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 6,
+    "ri": 7,
     "plat": "windows",
     "arch": "",
     "fmt": "portable",
@@ -12839,7 +13581,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 6,
+    "ri": 7,
     "plat": "windows",
     "arch": "",
     "fmt": "portable",
@@ -12853,7 +13595,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 6,
+    "ri": 7,
     "plat": "windows",
     "arch": "arm64",
     "fmt": "portable",
@@ -12867,7 +13609,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 6,
+    "ri": 7,
     "plat": "windows",
     "arch": "arm64",
     "fmt": "portable",
@@ -12881,7 +13623,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 7,
+    "ri": 8,
     "plat": "linux",
     "arch": "x64",
     "fmt": "deb",
@@ -12895,7 +13637,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 7,
+    "ri": 8,
     "plat": "linux",
     "arch": "x64",
     "fmt": "archive",
@@ -12909,7 +13651,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 7,
+    "ri": 8,
     "plat": "linux",
     "arch": "arm64",
     "fmt": "deb",
@@ -12923,7 +13665,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 7,
+    "ri": 8,
     "plat": "linux",
     "arch": "arm64",
     "fmt": "archive",
@@ -12937,7 +13679,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 7,
+    "ri": 8,
     "plat": "linux",
     "arch": "",
     "fmt": "deb",
@@ -12951,7 +13693,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 7,
+    "ri": 8,
     "plat": "linux",
     "arch": "x64",
     "fmt": "rpm",
@@ -12965,7 +13707,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 7,
+    "ri": 8,
     "plat": "linux",
     "arch": "arm64",
     "fmt": "rpm",
@@ -12979,7 +13721,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 7,
+    "ri": 8,
     "plat": "linux",
     "arch": "",
     "fmt": "rpm",
@@ -12993,7 +13735,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 7,
+    "ri": 8,
     "plat": "linux",
     "arch": "",
     "fmt": "rpm",
@@ -13007,7 +13749,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 7,
+    "ri": 8,
     "plat": "linux",
     "arch": "",
     "fmt": "deb",
@@ -13021,7 +13763,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 7,
+    "ri": 8,
     "plat": "windows",
     "arch": "x64",
     "fmt": "portable",
@@ -13035,7 +13777,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 7,
+    "ri": 8,
     "plat": "windows",
     "arch": "x64",
     "fmt": "portable",
@@ -13049,7 +13791,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 7,
+    "ri": 8,
     "plat": "windows",
     "arch": "",
     "fmt": "portable",
@@ -13063,7 +13805,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 7,
+    "ri": 8,
     "plat": "windows",
     "arch": "",
     "fmt": "portable",
@@ -13077,7 +13819,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 7,
+    "ri": 8,
     "plat": "windows",
     "arch": "arm64",
     "fmt": "portable",
@@ -13091,7 +13833,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 7,
+    "ri": 8,
     "plat": "windows",
     "arch": "arm64",
     "fmt": "portable",
@@ -13105,7 +13847,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 8,
+    "ri": 9,
     "plat": "linux",
     "arch": "x64",
     "fmt": "deb",
@@ -13119,7 +13861,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 8,
+    "ri": 9,
     "plat": "linux",
     "arch": "x64",
     "fmt": "archive",
@@ -13133,7 +13875,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 8,
+    "ri": 9,
     "plat": "linux",
     "arch": "arm64",
     "fmt": "deb",
@@ -13147,7 +13889,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 8,
+    "ri": 9,
     "plat": "linux",
     "arch": "arm64",
     "fmt": "archive",
@@ -13161,7 +13903,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 8,
+    "ri": 9,
     "plat": "linux",
     "arch": "",
     "fmt": "deb",
@@ -13175,7 +13917,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 8,
+    "ri": 9,
     "plat": "linux",
     "arch": "x64",
     "fmt": "rpm",
@@ -13189,7 +13931,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 8,
+    "ri": 9,
     "plat": "linux",
     "arch": "arm64",
     "fmt": "rpm",
@@ -13203,7 +13945,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 8,
+    "ri": 9,
     "plat": "linux",
     "arch": "",
     "fmt": "rpm",
@@ -13217,7 +13959,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 8,
+    "ri": 9,
     "plat": "linux",
     "arch": "",
     "fmt": "rpm",
@@ -13231,7 +13973,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 8,
+    "ri": 9,
     "plat": "linux",
     "arch": "",
     "fmt": "deb",
@@ -13245,7 +13987,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 8,
+    "ri": 9,
     "plat": "macos",
     "arch": "x64",
     "fmt": "dmg",
@@ -13259,7 +14001,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 8,
+    "ri": 9,
     "plat": "macos",
     "arch": "x64",
     "fmt": "zip",
@@ -13273,7 +14015,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 8,
+    "ri": 9,
     "plat": "macos",
     "arch": "arm64",
     "fmt": "dmg",
@@ -13287,7 +14029,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 8,
+    "ri": 9,
     "plat": "macos",
     "arch": "arm64",
     "fmt": "zip",
@@ -13301,7 +14043,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 8,
+    "ri": 9,
     "plat": "windows",
     "arch": "x64",
     "fmt": "portable",
@@ -13315,7 +14057,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 8,
+    "ri": 9,
     "plat": "windows",
     "arch": "x64",
     "fmt": "portable",
@@ -13329,7 +14071,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 8,
+    "ri": 9,
     "plat": "windows",
     "arch": "",
     "fmt": "portable",
@@ -13343,7 +14085,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 8,
+    "ri": 9,
     "plat": "windows",
     "arch": "",
     "fmt": "portable",
@@ -13357,7 +14099,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 8,
+    "ri": 9,
     "plat": "windows",
     "arch": "arm64",
     "fmt": "portable",
@@ -13371,7 +14113,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 8,
+    "ri": 9,
     "plat": "windows",
     "arch": "arm64",
     "fmt": "portable",
@@ -13385,7 +14127,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 9,
+    "ri": 10,
     "plat": "linux",
     "arch": "x64",
     "fmt": "deb",
@@ -13399,7 +14141,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 9,
+    "ri": 10,
     "plat": "linux",
     "arch": "x64",
     "fmt": "archive",
@@ -13413,7 +14155,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 9,
+    "ri": 10,
     "plat": "linux",
     "arch": "arm64",
     "fmt": "deb",
@@ -13427,7 +14169,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 9,
+    "ri": 10,
     "plat": "linux",
     "arch": "arm64",
     "fmt": "archive",
@@ -13441,7 +14183,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 9,
+    "ri": 10,
     "plat": "linux",
     "arch": "",
     "fmt": "deb",
@@ -13455,7 +14197,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 9,
+    "ri": 10,
     "plat": "linux",
     "arch": "x64",
     "fmt": "rpm",
@@ -13469,7 +14211,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 9,
+    "ri": 10,
     "plat": "linux",
     "arch": "arm64",
     "fmt": "rpm",
@@ -13483,7 +14225,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 9,
+    "ri": 10,
     "plat": "linux",
     "arch": "",
     "fmt": "rpm",
@@ -13497,7 +14239,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 9,
+    "ri": 10,
     "plat": "linux",
     "arch": "",
     "fmt": "rpm",
@@ -13511,7 +14253,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 9,
+    "ri": 10,
     "plat": "linux",
     "arch": "",
     "fmt": "deb",
@@ -13525,7 +14267,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 9,
+    "ri": 10,
     "plat": "macos",
     "arch": "x64",
     "fmt": "dmg",
@@ -13539,7 +14281,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 9,
+    "ri": 10,
     "plat": "macos",
     "arch": "x64",
     "fmt": "zip",
@@ -13553,7 +14295,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 9,
+    "ri": 10,
     "plat": "macos",
     "arch": "arm64",
     "fmt": "dmg",
@@ -13567,7 +14309,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 9,
+    "ri": 10,
     "plat": "macos",
     "arch": "arm64",
     "fmt": "zip",
@@ -13581,7 +14323,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 9,
+    "ri": 10,
     "plat": "windows",
     "arch": "x64",
     "fmt": "portable",
@@ -13595,7 +14337,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 9,
+    "ri": 10,
     "plat": "windows",
     "arch": "x64",
     "fmt": "portable",
@@ -13609,7 +14351,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 9,
+    "ri": 10,
     "plat": "windows",
     "arch": "",
     "fmt": "portable",
@@ -13623,7 +14365,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 9,
+    "ri": 10,
     "plat": "windows",
     "arch": "",
     "fmt": "portable",
@@ -13637,7 +14379,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 9,
+    "ri": 10,
     "plat": "windows",
     "arch": "arm64",
     "fmt": "portable",
@@ -13651,7 +14393,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 9,
+    "ri": 10,
     "plat": "windows",
     "arch": "arm64",
     "fmt": "portable",
@@ -13665,7 +14407,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 10,
+    "ri": 11,
     "plat": "linux",
     "arch": "x64",
     "fmt": "deb",
@@ -13679,7 +14421,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 10,
+    "ri": 11,
     "plat": "linux",
     "arch": "x64",
     "fmt": "archive",
@@ -13693,7 +14435,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 10,
+    "ri": 11,
     "plat": "linux",
     "arch": "arm64",
     "fmt": "deb",
@@ -13707,7 +14449,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 10,
+    "ri": 11,
     "plat": "linux",
     "arch": "arm64",
     "fmt": "archive",
@@ -13721,7 +14463,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 10,
+    "ri": 11,
     "plat": "linux",
     "arch": "",
     "fmt": "deb",
@@ -13735,7 +14477,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 10,
+    "ri": 11,
     "plat": "linux",
     "arch": "x64",
     "fmt": "rpm",
@@ -13749,7 +14491,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 10,
+    "ri": 11,
     "plat": "linux",
     "arch": "arm64",
     "fmt": "rpm",
@@ -13763,7 +14505,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 10,
+    "ri": 11,
     "plat": "linux",
     "arch": "",
     "fmt": "rpm",
@@ -13777,7 +14519,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 10,
+    "ri": 11,
     "plat": "linux",
     "arch": "",
     "fmt": "rpm",
@@ -13791,7 +14533,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 10,
+    "ri": 11,
     "plat": "linux",
     "arch": "",
     "fmt": "deb",
@@ -13805,7 +14547,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 10,
+    "ri": 11,
     "plat": "macos",
     "arch": "x64",
     "fmt": "dmg",
@@ -13819,7 +14561,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 10,
+    "ri": 11,
     "plat": "macos",
     "arch": "x64",
     "fmt": "zip",
@@ -13833,7 +14575,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 10,
+    "ri": 11,
     "plat": "macos",
     "arch": "arm64",
     "fmt": "dmg",
@@ -13847,7 +14589,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 10,
+    "ri": 11,
     "plat": "macos",
     "arch": "arm64",
     "fmt": "zip",
@@ -13861,7 +14603,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 10,
+    "ri": 11,
     "plat": "windows",
     "arch": "x64",
     "fmt": "portable",
@@ -13875,7 +14617,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 10,
+    "ri": 11,
     "plat": "windows",
     "arch": "x64",
     "fmt": "portable",
@@ -13889,7 +14631,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 10,
+    "ri": 11,
     "plat": "windows",
     "arch": "",
     "fmt": "portable",
@@ -13903,7 +14645,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 10,
+    "ri": 11,
     "plat": "windows",
     "arch": "",
     "fmt": "portable",
@@ -13917,7 +14659,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 10,
+    "ri": 11,
     "plat": "windows",
     "arch": "arm64",
     "fmt": "portable",
@@ -13931,7 +14673,7 @@
    {
     "kind": "asset",
     "src": "2dust/v2rayN",
-    "ri": 10,
+    "ri": 11,
     "plat": "windows",
     "arch": "arm64",
     "fmt": "portable",
@@ -13941,272 +14683,6 @@
     "tag": "7.25.0",
     "pre": true,
     "date": "2026-09-05T01:56:08Z"
-   },
-   {
-    "kind": "asset",
-    "src": "2dust/v2rayN",
-    "ri": 11,
-    "plat": "linux",
-    "arch": "x64",
-    "fmt": "deb",
-    "href": "https://github.com/2dust/v2rayN/releases/download/7.24.9/v2rayN-linux-64.deb",
-    "name": "v2rayN-linux-64.deb",
-    "size": 80162744,
-    "tag": "7.24.9",
-    "pre": false,
-    "date": "2026-08-29T02:47:27Z"
-   },
-   {
-    "kind": "asset",
-    "src": "2dust/v2rayN",
-    "ri": 11,
-    "plat": "linux",
-    "arch": "x64",
-    "fmt": "archive",
-    "href": "https://github.com/2dust/v2rayN/releases/download/7.24.9/v2rayN-linux-64.zip",
-    "name": "v2rayN-linux-64.zip",
-    "size": 134198597,
-    "tag": "7.24.9",
-    "pre": false,
-    "date": "2026-08-29T02:47:27Z"
-   },
-   {
-    "kind": "asset",
-    "src": "2dust/v2rayN",
-    "ri": 11,
-    "plat": "linux",
-    "arch": "arm64",
-    "fmt": "deb",
-    "href": "https://github.com/2dust/v2rayN/releases/download/7.24.9/v2rayN-linux-arm64.deb",
-    "name": "v2rayN-linux-arm64.deb",
-    "size": 72992452,
-    "tag": "7.24.9",
-    "pre": false,
-    "date": "2026-08-29T02:47:27Z"
-   },
-   {
-    "kind": "asset",
-    "src": "2dust/v2rayN",
-    "ri": 11,
-    "plat": "linux",
-    "arch": "arm64",
-    "fmt": "archive",
-    "href": "https://github.com/2dust/v2rayN/releases/download/7.24.9/v2rayN-linux-arm64.zip",
-    "name": "v2rayN-linux-arm64.zip",
-    "size": 126439090,
-    "tag": "7.24.9",
-    "pre": false,
-    "date": "2026-08-29T02:47:27Z"
-   },
-   {
-    "kind": "asset",
-    "src": "2dust/v2rayN",
-    "ri": 11,
-    "plat": "linux",
-    "arch": "",
-    "fmt": "deb",
-    "href": "https://github.com/2dust/v2rayN/releases/download/7.24.9/v2rayN-linux-loong64.deb",
-    "name": "v2rayN-linux-loong64.deb",
-    "size": 68644128,
-    "tag": "7.24.9",
-    "pre": false,
-    "date": "2026-08-29T02:47:27Z"
-   },
-   {
-    "kind": "asset",
-    "src": "2dust/v2rayN",
-    "ri": 11,
-    "plat": "linux",
-    "arch": "x64",
-    "fmt": "rpm",
-    "href": "https://github.com/2dust/v2rayN/releases/download/7.24.9/v2rayN-linux-rhel-64.rpm",
-    "name": "v2rayN-linux-rhel-64.rpm",
-    "size": 89248321,
-    "tag": "7.24.9",
-    "pre": false,
-    "date": "2026-08-29T02:47:27Z"
-   },
-   {
-    "kind": "asset",
-    "src": "2dust/v2rayN",
-    "ri": 11,
-    "plat": "linux",
-    "arch": "arm64",
-    "fmt": "rpm",
-    "href": "https://github.com/2dust/v2rayN/releases/download/7.24.9/v2rayN-linux-rhel-arm64.rpm",
-    "name": "v2rayN-linux-rhel-arm64.rpm",
-    "size": 83734509,
-    "tag": "7.24.9",
-    "pre": false,
-    "date": "2026-08-29T02:47:27Z"
-   },
-   {
-    "kind": "asset",
-    "src": "2dust/v2rayN",
-    "ri": 11,
-    "plat": "linux",
-    "arch": "",
-    "fmt": "rpm",
-    "href": "https://github.com/2dust/v2rayN/releases/download/7.24.9/v2rayN-linux-rhel-loong64.rpm",
-    "name": "v2rayN-linux-rhel-loong64.rpm",
-    "size": 79002339,
-    "tag": "7.24.9",
-    "pre": false,
-    "date": "2026-08-29T02:47:27Z"
-   },
-   {
-    "kind": "asset",
-    "src": "2dust/v2rayN",
-    "ri": 11,
-    "plat": "linux",
-    "arch": "",
-    "fmt": "deb",
-    "href": "https://github.com/2dust/v2rayN/releases/download/7.24.9/v2rayN-linux-riscv64.deb",
-    "name": "v2rayN-linux-riscv64.deb",
-    "size": 140715764,
-    "tag": "7.24.9",
-    "pre": false,
-    "date": "2026-08-29T02:47:27Z"
-   },
-   {
-    "kind": "asset",
-    "src": "2dust/v2rayN",
-    "ri": 11,
-    "plat": "macos",
-    "arch": "x64",
-    "fmt": "dmg",
-    "href": "https://github.com/2dust/v2rayN/releases/download/7.24.9/v2rayN-macos-64.dmg",
-    "name": "v2rayN-macos-64.dmg",
-    "size": 130939177,
-    "tag": "7.24.9",
-    "pre": false,
-    "date": "2026-08-29T02:47:27Z"
-   },
-   {
-    "kind": "asset",
-    "src": "2dust/v2rayN",
-    "ri": 11,
-    "plat": "macos",
-    "arch": "x64",
-    "fmt": "zip",
-    "href": "https://github.com/2dust/v2rayN/releases/download/7.24.9/v2rayN-macos-64.zip",
-    "name": "v2rayN-macos-64.zip",
-    "size": 133072752,
-    "tag": "7.24.9",
-    "pre": false,
-    "date": "2026-08-29T02:47:27Z"
-   },
-   {
-    "kind": "asset",
-    "src": "2dust/v2rayN",
-    "ri": 11,
-    "plat": "macos",
-    "arch": "arm64",
-    "fmt": "dmg",
-    "href": "https://github.com/2dust/v2rayN/releases/download/7.24.9/v2rayN-macos-arm64.dmg",
-    "name": "v2rayN-macos-arm64.dmg",
-    "size": 124363016,
-    "tag": "7.24.9",
-    "pre": false,
-    "date": "2026-08-29T02:47:27Z"
-   },
-   {
-    "kind": "asset",
-    "src": "2dust/v2rayN",
-    "ri": 11,
-    "plat": "macos",
-    "arch": "arm64",
-    "fmt": "zip",
-    "href": "https://github.com/2dust/v2rayN/releases/download/7.24.9/v2rayN-macos-arm64.zip",
-    "name": "v2rayN-macos-arm64.zip",
-    "size": 126269035,
-    "tag": "7.24.9",
-    "pre": false,
-    "date": "2026-08-29T02:47:27Z"
-   },
-   {
-    "kind": "asset",
-    "src": "2dust/v2rayN",
-    "ri": 11,
-    "plat": "windows",
-    "arch": "x64",
-    "fmt": "portable",
-    "href": "https://github.com/2dust/v2rayN/releases/download/7.24.9/v2rayN-windows-64-desktop.zip",
-    "name": "v2rayN-windows-64-desktop.zip",
-    "size": 132305821,
-    "tag": "7.24.9",
-    "pre": false,
-    "date": "2026-08-29T02:47:27Z"
-   },
-   {
-    "kind": "asset",
-    "src": "2dust/v2rayN",
-    "ri": 11,
-    "plat": "windows",
-    "arch": "x64",
-    "fmt": "portable",
-    "href": "https://github.com/2dust/v2rayN/releases/download/7.24.9/v2rayN-windows-64.zip",
-    "name": "v2rayN-windows-64.zip",
-    "size": 156320091,
-    "tag": "7.24.9",
-    "pre": false,
-    "date": "2026-08-29T02:47:27Z"
-   },
-   {
-    "kind": "asset",
-    "src": "2dust/v2rayN",
-    "ri": 11,
-    "plat": "windows",
-    "arch": "",
-    "fmt": "portable",
-    "href": "https://github.com/2dust/v2rayN/releases/download/7.24.9/v2rayN-windows-86-desktop.zip",
-    "name": "v2rayN-windows-86-desktop.zip",
-    "size": 133484811,
-    "tag": "7.24.9",
-    "pre": false,
-    "date": "2026-08-29T02:47:27Z"
-   },
-   {
-    "kind": "asset",
-    "src": "2dust/v2rayN",
-    "ri": 11,
-    "plat": "windows",
-    "arch": "",
-    "fmt": "portable",
-    "href": "https://github.com/2dust/v2rayN/releases/download/7.24.9/v2rayN-windows-86.zip",
-    "name": "v2rayN-windows-86.zip",
-    "size": 129212119,
-    "tag": "7.24.9",
-    "pre": false,
-    "date": "2026-08-29T02:47:27Z"
-   },
-   {
-    "kind": "asset",
-    "src": "2dust/v2rayN",
-    "ri": 11,
-    "plat": "windows",
-    "arch": "arm64",
-    "fmt": "portable",
-    "href": "https://github.com/2dust/v2rayN/releases/download/7.24.9/v2rayN-windows-arm64-desktop.zip",
-    "name": "v2rayN-windows-arm64-desktop.zip",
-    "size": 124001147,
-    "tag": "7.24.9",
-    "pre": false,
-    "date": "2026-08-29T02:47:27Z"
-   },
-   {
-    "kind": "asset",
-    "src": "2dust/v2rayN",
-    "ri": 11,
-    "plat": "windows",
-    "arch": "arm64",
-    "fmt": "portable",
-    "href": "https://github.com/2dust/v2rayN/releases/download/7.24.9/v2rayN-windows-arm64.zip",
-    "name": "v2rayN-windows-arm64.zip",
-    "size": 144939470,
-    "tag": "7.24.9",
-    "pre": false,
-    "date": "2026-08-29T02:47:27Z"
    }
   ],
   "https://github.com/WhiteDNS/WhiteDNS-Desktop/releases": [

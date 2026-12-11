@@ -1,7 +1,16 @@
 {
- "generated": "2026-12-11T03:58:10.450Z",
- "seq": 203,
+ "generated": "2026-12-11T20:24:29.634Z",
+ "seq": 204,
  "updates": [
+  {
+   "app": "v2rayn",
+   "name": "v2rayN",
+   "type": "update",
+   "version": "8.0.4",
+   "previous": "8.0.3",
+   "t": "2026-12-11T20:24:29.634Z",
+   "id": 204
+  },
   {
    "app": "singbox",
    "name": "sing-box",
@@ -892,15 +901,6 @@
    "previous": "",
    "t": "2026-10-15T22:00:00.116Z",
    "id": 105
-  },
-  {
-   "app": "v2rayn",
-   "name": "v2rayN",
-   "type": "update",
-   "version": "7.25.6",
-   "previous": "7.25.6",
-   "t": "2026-10-15T22:00:00.116Z",
-   "id": 104
   }
  ]
 }
