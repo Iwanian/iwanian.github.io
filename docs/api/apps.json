@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-11T20:24:29.634Z",
+ "generated": "2026-12-13T02:16:43.050Z",
  "site": "https://iwanian.github.io/",
  "count": 25,
  "apps": [
@@ -2485,8 +2485,8 @@
    "guide_steps": [
     "https://github.com/CluvexStudio/Aether/blob/main/README.fa.md"
    ],
-   "version": "v2.4.0",
-   "published": "2026-10-24T16:05:43Z",
+   "version": "v2.5.0",
+   "published": "2026-12-12T14:32:11Z",
    "downloads": [
     {
      "platform": "android",
@@ -2494,12 +2494,12 @@
      "format": "archive",
      "kind": "file",
      "store": "",
-     "url": "https://github.com/CluvexStudio/Aether/releases/download/v2.4.0/aether-android-arm64.tar.gz",
+     "url": "https://github.com/CluvexStudio/Aether/releases/download/v2.5.0/aether-android-arm64.tar.gz",
      "name": "aether-android-arm64.tar.gz",
-     "version": "v2.4.0",
+     "version": "v2.5.0",
      "prerelease": false,
-     "size": 22323330,
-     "published": "2026-10-24T16:05:43Z"
+     "size": 23523479,
+     "published": "2026-12-12T14:32:11Z"
     },
     {
      "platform": "android",
@@ -2507,12 +2507,12 @@
      "format": "archive",
      "kind": "file",
      "store": "",
-     "url": "https://github.com/CluvexStudio/Aether/releases/download/v2.4.0/aether-android-armv7.tar.gz",
+     "url": "https://github.com/CluvexStudio/Aether/releases/download/v2.5.0/aether-android-armv7.tar.gz",
      "name": "aether-android-armv7.tar.gz",
-     "version": "v2.4.0",
+     "version": "v2.5.0",
      "prerelease": false,
-     "size": 21714620,
-     "published": "2026-10-24T16:05:43Z"
+     "size": 23148589,
+     "published": "2026-12-12T14:32:11Z"
     },
     {
      "platform": "android",
@@ -2520,12 +2520,12 @@
      "format": "archive",
      "kind": "file",
      "store": "",
-     "url": "https://github.com/CluvexStudio/Aether/releases/download/v2.4.0/aether-android-x86_64.tar.gz",
+     "url": "https://github.com/CluvexStudio/Aether/releases/download/v2.5.0/aether-android-x86_64.tar.gz",
      "name": "aether-android-x86_64.tar.gz",
-     "version": "v2.4.0",
+     "version": "v2.5.0",
      "prerelease": false,
-     "size": 24479052,
-     "published": "2026-10-24T16:05:43Z"
+     "size": 25522178,
+     "published": "2026-12-12T14:32:11Z"
     },
     {
      "platform": "windows",
@@ -2533,12 +2533,12 @@
      "format": "portable",
      "kind": "file",
      "store": "",
-     "url": "https://github.com/CluvexStudio/Aether/releases/download/v2.4.0/aether-windows-x86_64.zip",
+     "url": "https://github.com/CluvexStudio/Aether/releases/download/v2.5.0/aether-windows-x86_64.zip",
      "name": "aether-windows-x86_64.zip",
-     "version": "v2.4.0",
+     "version": "v2.5.0",
      "prerelease": false,
-     "size": 25573679,
-     "published": "2026-10-24T16:05:43Z"
+     "size": 26359528,
+     "published": "2026-12-12T14:32:11Z"
     },
     {
      "platform": "macos",
@@ -2546,12 +2546,12 @@
      "format": "zip",
      "kind": "file",
      "store": "",
-     "url": "https://github.com/CluvexStudio/Aether/releases/download/v2.4.0/aether-macos-arm64.tar.gz",
+     "url": "https://github.com/CluvexStudio/Aether/releases/download/v2.5.0/aether-macos-arm64.tar.gz",
      "name": "aether-macos-arm64.tar.gz",
-     "version": "v2.4.0",
+     "version": "v2.5.0",
      "prerelease": false,
-     "size": 22158151,
-     "published": "2026-10-24T16:05:43Z"
+     "size": 22686352,
+     "published": "2026-12-12T14:32:11Z"
     },
     {
      "platform": "macos",
@@ -2559,12 +2559,12 @@
      "format": "zip",
      "kind": "file",
      "store": "",
-     "url": "https://github.com/CluvexStudio/Aether/releases/download/v2.4.0/aether-macos-x86_64.tar.gz",
+     "url": "https://github.com/CluvexStudio/Aether/releases/download/v2.5.0/aether-macos-x86_64.tar.gz",
      "name": "aether-macos-x86_64.tar.gz",
-     "version": "v2.4.0",
+     "version": "v2.5.0",
      "prerelease": false,
-     "size": 24000379,
-     "published": "2026-10-24T16:05:43Z"
+     "size": 24685139,
+     "published": "2026-12-12T14:32:11Z"
     },
     {
      "platform": "linux",
@@ -2572,12 +2572,12 @@
      "format": "archive",
      "kind": "file",
      "store": "",
-     "url": "https://github.com/CluvexStudio/Aether/releases/download/v2.4.0/aether-linux-aarch64-musl.tar.gz",
+     "url": "https://github.com/CluvexStudio/Aether/releases/download/v2.5.0/aether-linux-aarch64-musl.tar.gz",
      "name": "aether-linux-aarch64-musl.tar.gz",
-     "version": "v2.4.0",
+     "version": "v2.5.0",
      "prerelease": false,
-     "size": 22413092,
-     "published": "2026-10-24T16:05:43Z"
+     "size": 22980594,
+     "published": "2026-12-12T14:32:11Z"
     },
     {
      "platform": "linux",
@@ -2585,12 +2585,12 @@
      "format": "archive",
      "kind": "file",
      "store": "",
-     "url": "https://github.com/CluvexStudio/Aether/releases/download/v2.4.0/aether-linux-armv7-musl.tar.gz",
+     "url": "https://github.com/CluvexStudio/Aether/releases/download/v2.5.0/aether-linux-armv7-musl.tar.gz",
      "name": "aether-linux-armv7-musl.tar.gz",
-     "version": "v2.4.0",
+     "version": "v2.5.0",
      "prerelease": false,
-     "size": 22508217,
-     "published": "2026-10-24T16:05:43Z"
+     "size": 23284480,
+     "published": "2026-12-12T14:32:11Z"
     },
     {
      "platform": "linux",
@@ -2598,12 +2598,12 @@
      "format": "archive",
      "kind": "file",
      "store": "",
-     "url": "https://github.com/CluvexStudio/Aether/releases/download/v2.4.0/aether-linux-x86_64-musl.tar.gz",
+     "url": "https://github.com/CluvexStudio/Aether/releases/download/v2.5.0/aether-linux-x86_64-musl.tar.gz",
      "name": "aether-linux-x86_64-musl.tar.gz",
-     "version": "v2.4.0",
+     "version": "v2.5.0",
      "prerelease": false,
-     "size": 24578278,
-     "published": "2026-10-24T16:05:43Z"
+     "size": 25283680,
+     "published": "2026-12-12T14:32:11Z"
     }
    ]
   }
