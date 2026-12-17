@@ -1,7 +1,16 @@
 {
- "generated": "2026-12-17T19:00:34.427Z",
- "seq": 206,
+ "generated": "2026-12-17T22:43:57.694Z",
+ "seq": 207,
  "updates": [
+  {
+   "app": "ab128fb",
+   "name": "LANTERN",
+   "type": "update",
+   "version": "v11.0.1",
+   "previous": "v11.0.0",
+   "t": "2026-12-17T22:43:57.694Z",
+   "id": 207
+  },
   {
    "app": "a5vuzzw",
    "name": "DEFYX VPN",
@@ -892,15 +901,6 @@
    "previous": "1.6.5",
    "t": "2026-10-17T09:42:16.002Z",
    "id": 108
-  },
-  {
-   "app": "ab128fb",
-   "name": "LANTERN",
-   "type": "update",
-   "version": "v10.0.3-beta-5",
-   "previous": "v10.0.3-beta-4",
-   "t": "2026-10-16T18:06:21.309Z",
-   "id": 107
   }
  ]
 }

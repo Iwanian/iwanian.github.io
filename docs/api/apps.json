@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-17T19:00:34.427Z",
+ "generated": "2026-12-17T22:43:57.694Z",
  "site": "https://iwanian.github.io/",
  "count": 25,
  "apps": [
@@ -1808,8 +1808,8 @@
    "homepage": "https://github.com/getlantern/lantern/",
    "guide_url": "",
    "guide_steps": [],
-   "version": "v11.0.0",
-   "published": "2026-11-23T15:10:55Z",
+   "version": "v11.0.1",
+   "published": "2026-12-17T21:10:11Z",
    "downloads": [
     {
      "platform": "android",
@@ -1817,12 +1817,12 @@
      "format": "apk",
      "kind": "file",
      "store": "",
-     "url": "https://github.com/getlantern/lantern/releases/download/v11.0.0/lantern-installer.apk",
+     "url": "https://github.com/getlantern/lantern/releases/download/v11.0.1/lantern-installer.apk",
      "name": "lantern-installer.apk",
-     "version": "v11.0.0",
+     "version": "v11.0.1",
      "prerelease": false,
-     "size": 55189095,
-     "published": "2026-11-23T15:10:55Z"
+     "size": 56571724,
+     "published": "2026-12-17T21:10:11Z"
     },
     {
      "platform": "android",
@@ -1830,12 +1830,12 @@
      "format": "apk",
      "kind": "file",
      "store": "",
-     "url": "https://github.com/getlantern/lantern/releases/download/v11.0.0/lantern-installer-armv7.apk",
+     "url": "https://github.com/getlantern/lantern/releases/download/v11.0.1/lantern-installer-armv7.apk",
      "name": "lantern-installer-armv7.apk",
-     "version": "v11.0.0",
+     "version": "v11.0.1",
      "prerelease": false,
-     "size": 55196545,
-     "published": "2026-11-23T15:10:55Z"
+     "size": 56636668,
+     "published": "2026-12-17T21:10:11Z"
     },
     {
      "platform": "ios",
@@ -1843,12 +1843,12 @@
      "format": "ipa",
      "kind": "file",
      "store": "",
-     "url": "https://s3.amazonaws.com/lantern.io/releases/beta/latest/lantern-installer-beta.ipa",
-     "name": "lantern-installer-beta.ipa",
-     "version": "",
+     "url": "https://github.com/getlantern/lantern/releases/download/v11.0.1/lantern-installer.ipa",
+     "name": "lantern-installer.ipa",
+     "version": "v11.0.1",
      "prerelease": false,
-     "size": 0,
-     "published": ""
+     "size": 92688162,
+     "published": "2026-12-17T21:10:11Z"
     },
     {
      "platform": "windows",
@@ -1856,12 +1856,12 @@
      "format": "installer",
      "kind": "file",
      "store": "",
-     "url": "https://github.com/getlantern/lantern/releases/download/v11.0.0/lantern-installer.exe",
+     "url": "https://github.com/getlantern/lantern/releases/download/v11.0.1/lantern-installer.exe",
      "name": "lantern-installer.exe",
-     "version": "v11.0.0",
+     "version": "v11.0.1",
      "prerelease": false,
-     "size": 140381672,
-     "published": "2026-11-23T15:10:55Z"
+     "size": 139146472,
+     "published": "2026-12-17T21:10:11Z"
     },
     {
      "platform": "macos",
@@ -1869,12 +1869,12 @@
      "format": "dmg",
      "kind": "file",
      "store": "",
-     "url": "https://github.com/getlantern/lantern/releases/download/v11.0.0/lantern-installer.dmg",
+     "url": "https://github.com/getlantern/lantern/releases/download/v11.0.1/lantern-installer.dmg",
      "name": "lantern-installer.dmg",
-     "version": "v11.0.0",
+     "version": "v11.0.1",
      "prerelease": false,
-     "size": 155590360,
-     "published": "2026-11-23T15:10:55Z"
+     "size": 157941519,
+     "published": "2026-12-17T21:10:11Z"
     },
     {
      "platform": "linux",
@@ -1882,12 +1882,12 @@
      "format": "deb",
      "kind": "file",
      "store": "",
-     "url": "https://github.com/getlantern/lantern/releases/download/v11.0.0/lantern-installer.deb",
+     "url": "https://github.com/getlantern/lantern/releases/download/v11.0.1/lantern-installer.deb",
      "name": "lantern-installer.deb",
-     "version": "v11.0.0",
+     "version": "v11.0.1",
      "prerelease": false,
-     "size": 114372330,
-     "published": "2026-11-23T15:10:55Z"
+     "size": 105779172,
+     "published": "2026-12-17T21:10:11Z"
     },
     {
      "platform": "linux",
@@ -1895,12 +1895,12 @@
      "format": "rpm",
      "kind": "file",
      "store": "",
-     "url": "https://github.com/getlantern/lantern/releases/download/v11.0.0/lantern-installer.rpm",
+     "url": "https://github.com/getlantern/lantern/releases/download/v11.0.1/lantern-installer.rpm",
      "name": "lantern-installer.rpm",
-     "version": "v11.0.0",
+     "version": "v11.0.1",
      "prerelease": false,
-     "size": 118310047,
-     "published": "2026-11-23T15:10:55Z"
+     "size": 110157293,
+     "published": "2026-12-17T21:10:11Z"
     },
     {
      "platform": "linux",
@@ -1908,12 +1908,12 @@
      "format": "deb",
      "kind": "file",
      "store": "",
-     "url": "https://github.com/getlantern/lantern/releases/download/v11.0.0/lantern-installer-arm64.deb",
+     "url": "https://github.com/getlantern/lantern/releases/download/v11.0.1/lantern-installer-arm64.deb",
      "name": "lantern-installer-arm64.deb",
-     "version": "v11.0.0",
+     "version": "v11.0.1",
      "prerelease": false,
-     "size": 107510798,
-     "published": "2026-11-23T15:10:55Z"
+     "size": 98483116,
+     "published": "2026-12-17T21:10:11Z"
     },
     {
      "platform": "linux",
@@ -1921,12 +1921,12 @@
      "format": "rpm",
      "kind": "file",
      "store": "",
-     "url": "https://github.com/getlantern/lantern/releases/download/v11.0.0/lantern-installer-arm64.rpm",
+     "url": "https://github.com/getlantern/lantern/releases/download/v11.0.1/lantern-installer-arm64.rpm",
      "name": "lantern-installer-arm64.rpm",
-     "version": "v11.0.0",
+     "version": "v11.0.1",
      "prerelease": false,
-     "size": 110911241,
-     "published": "2026-11-23T15:10:55Z"
+     "size": 102389882,
+     "published": "2026-12-17T21:10:11Z"
     }
    ]
   },
