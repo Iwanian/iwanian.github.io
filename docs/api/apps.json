@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-17T22:43:57.694Z",
+ "generated": "2026-12-18T13:56:14.537Z",
  "site": "https://iwanian.github.io/",
  "count": 25,
  "apps": [
@@ -977,8 +977,8 @@
     "یک پروفایل جدید بسازید و کانفیگ را از لینک یا فایل وارد کنید.",
     "پروفایل را فعال و سرویس را روشن کنید."
    ],
-   "version": "v1.14.9",
-   "published": "2026-12-11T00:53:01Z",
+   "version": "v1.14.10",
+   "published": "2026-12-18T08:28:58Z",
    "downloads": [
     {
      "platform": "android",
@@ -986,12 +986,12 @@
      "format": "archive",
      "kind": "file",
      "store": "",
-     "url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.9/sing-box-1.14.9-android-386.tar.gz",
-     "name": "sing-box-1.14.9-android-386.tar.gz",
-     "version": "v1.14.9",
+     "url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.10/sing-box-1.14.10-android-386.tar.gz",
+     "name": "sing-box-1.14.10-android-386.tar.gz",
+     "version": "v1.14.10",
      "prerelease": false,
-     "size": 28653601,
-     "published": "2026-12-11T00:53:01Z"
+     "size": 26690942,
+     "published": "2026-12-18T08:28:58Z"
     },
     {
      "platform": "android",
@@ -999,12 +999,12 @@
      "format": "apk",
      "kind": "file",
      "store": "",
-     "url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.9/sing-box_1.14.9_linux_loongarch64.apk",
-     "name": "sing-box_1.14.9_linux_loongarch64.apk",
-     "version": "v1.14.9",
+     "url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.10/sing-box_1.14.10_linux_loongarch64.apk",
+     "name": "sing-box_1.14.10_linux_loongarch64.apk",
+     "version": "v1.14.10",
      "prerelease": false,
-     "size": 31505342,
-     "published": "2026-12-11T00:53:01Z"
+     "size": 29808161,
+     "published": "2026-12-18T08:28:58Z"
     },
     {
      "platform": "android",
@@ -1012,12 +1012,12 @@
      "format": "apk",
      "kind": "file",
      "store": "",
-     "url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.9/SFA-1.14.9-arm64-v8a.apk",
-     "name": "SFA-1.14.9-arm64-v8a.apk",
-     "version": "v1.14.9",
+     "url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.10/SFA-1.14.10-arm64-v8a.apk",
+     "name": "SFA-1.14.10-arm64-v8a.apk",
+     "version": "v1.14.10",
      "prerelease": false,
-     "size": 37062855,
-     "published": "2026-12-11T00:53:01Z"
+     "size": 37204362,
+     "published": "2026-12-18T08:28:58Z"
     },
     {
      "platform": "android",
@@ -1025,12 +1025,12 @@
      "format": "archive",
      "kind": "file",
      "store": "",
-     "url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.9/sing-box-1.14.9-android-arm64.tar.gz",
-     "name": "sing-box-1.14.9-android-arm64.tar.gz",
-     "version": "v1.14.9",
+     "url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.10/sing-box-1.14.10-android-arm64.tar.gz",
+     "name": "sing-box-1.14.10-android-arm64.tar.gz",
+     "version": "v1.14.10",
      "prerelease": false,
-     "size": 25803887,
-     "published": "2026-12-11T00:53:01Z"
+     "size": 24030213,
+     "published": "2026-12-18T08:28:58Z"
     },
     {
      "platform": "android",
@@ -1038,12 +1038,12 @@
      "format": "apk",
      "kind": "file",
      "store": "",
-     "url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.9/SFA-1.14.9-armeabi-v7a.apk",
-     "name": "SFA-1.14.9-armeabi-v7a.apk",
-     "version": "v1.14.9",
+     "url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.10/SFA-1.14.10-armeabi-v7a.apk",
+     "name": "SFA-1.14.10-armeabi-v7a.apk",
+     "version": "v1.14.10",
      "prerelease": false,
-     "size": 36918809,
-     "published": "2026-12-11T00:53:01Z"
+     "size": 37050480,
+     "published": "2026-12-18T08:28:58Z"
     },
     {
      "platform": "android",
@@ -1051,12 +1051,12 @@
      "format": "archive",
      "kind": "file",
      "store": "",
-     "url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.9/sing-box-1.14.9-android-arm.tar.gz",
-     "name": "sing-box-1.14.9-android-arm.tar.gz",
-     "version": "v1.14.9",
+     "url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.10/sing-box-1.14.10-android-arm.tar.gz",
+     "name": "sing-box-1.14.10-android-arm.tar.gz",
+     "version": "v1.14.10",
      "prerelease": false,
-     "size": 26330641,
-     "published": "2026-12-11T00:53:01Z"
+     "size": 24629695,
+     "published": "2026-12-18T08:28:58Z"
     },
     {
      "platform": "android",
@@ -1064,12 +1064,12 @@
      "format": "apk",
      "kind": "file",
      "store": "",
-     "url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.9/SFA-1.14.9-legacy-android-5-universal.apk",
-     "name": "SFA-1.14.9-legacy-android-5-universal.apk",
-     "version": "v1.14.9",
+     "url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.10/SFA-1.14.10-legacy-android-5-universal.apk",
+     "name": "SFA-1.14.10-legacy-android-5-universal.apk",
+     "version": "v1.14.10",
      "prerelease": false,
-     "size": 107691985,
-     "published": "2026-12-11T00:53:01Z"
+     "size": 107951152,
+     "published": "2026-12-18T08:28:58Z"
     },
     {
      "platform": "android",
@@ -1077,12 +1077,12 @@
      "format": "apk",
      "kind": "file",
      "store": "",
-     "url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.9/SFA-1.14.9-legacy-android-5-x86_64.apk",
-     "name": "SFA-1.14.9-legacy-android-5-x86_64.apk",
-     "version": "v1.14.9",
+     "url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.10/SFA-1.14.10-legacy-android-5-x86_64.apk",
+     "name": "SFA-1.14.10-legacy-android-5-x86_64.apk",
+     "version": "v1.14.10",
      "prerelease": false,
-     "size": 33229345,
-     "published": "2026-12-11T00:53:01Z"
+     "size": 33399789,
+     "published": "2026-12-18T08:28:58Z"
     },
     {
      "platform": "android",
@@ -1090,12 +1090,12 @@
      "format": "archive",
      "kind": "file",
      "store": "",
-     "url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.9/sing-box-1.14.9-android-amd64.tar.gz",
-     "name": "sing-box-1.14.9-android-amd64.tar.gz",
-     "version": "v1.14.9",
+     "url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.10/sing-box-1.14.10-android-amd64.tar.gz",
+     "name": "sing-box-1.14.10-android-amd64.tar.gz",
+     "version": "v1.14.10",
      "prerelease": false,
-     "size": 27733410,
-     "published": "2026-12-11T00:53:01Z"
+     "size": 25903844,
+     "published": "2026-12-18T08:28:58Z"
     },
     {
      "platform": "android",
@@ -1103,12 +1103,12 @@
      "format": "apk",
      "kind": "file",
      "store": "",
-     "url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.9/SFA-1.14.9-legacy-android-5-x86.apk",
-     "name": "SFA-1.14.9-legacy-android-5-x86.apk",
-     "version": "v1.14.9",
+     "url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.10/SFA-1.14.10-legacy-android-5-x86.apk",
+     "name": "SFA-1.14.10-legacy-android-5-x86.apk",
+     "version": "v1.14.10",
      "prerelease": false,
-     "size": 34007559,
-     "published": "2026-12-11T00:53:01Z"
+     "size": 34176526,
+     "published": "2026-12-18T08:28:58Z"
     },
     {
      "platform": "windows",
@@ -1116,12 +1116,12 @@
      "format": "portable",
      "kind": "file",
      "store": "",
-     "url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.9/sing-box-1.14.9-windows-386-legacy-windows-7.zip",
-     "name": "sing-box-1.14.9-windows-386-legacy-windows-7.zip",
-     "version": "v1.14.9",
+     "url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.10/sing-box-1.14.10-windows-386-legacy-windows-7.zip",
+     "name": "sing-box-1.14.10-windows-386-legacy-windows-7.zip",
+     "version": "v1.14.10",
      "prerelease": false,
-     "size": 26114435,
-     "published": "2026-12-11T00:53:01Z"
+     "size": 24449921,
+     "published": "2026-12-18T08:28:58Z"
     },
     {
      "platform": "windows",
@@ -1129,12 +1129,12 @@
      "format": "installer",
      "kind": "file",
      "store": "",
-     "url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.9/SFW-1.14.9-arm64.exe",
-     "name": "SFW-1.14.9-arm64.exe",
-     "version": "v1.14.9",
+     "url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.10/SFW-1.14.10-arm64.exe",
+     "name": "SFW-1.14.10-arm64.exe",
+     "version": "v1.14.10",
      "prerelease": false,
-     "size": 118658272,
-     "published": "2026-12-11T00:53:01Z"
+     "size": 124426664,
+     "published": "2026-12-18T08:28:58Z"
     },
     {
      "platform": "windows",
@@ -1142,12 +1142,12 @@
      "format": "portable",
      "kind": "file",
      "store": "",
-     "url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.9/sing-box-1.14.9-windows-arm64.zip",
-     "name": "sing-box-1.14.9-windows-arm64.zip",
-     "version": "v1.14.9",
+     "url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.10/sing-box-1.14.10-windows-arm64.zip",
+     "name": "sing-box-1.14.10-windows-arm64.zip",
+     "version": "v1.14.10",
      "prerelease": false,
-     "size": 29745918,
-     "published": "2026-12-11T00:53:01Z"
+     "size": 28082355,
+     "published": "2026-12-18T08:28:58Z"
     },
     {
      "platform": "windows",
@@ -1155,12 +1155,12 @@
      "format": "installer",
      "kind": "file",
      "store": "",
-     "url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.9/SFW-1.14.9-x64.exe",
-     "name": "SFW-1.14.9-x64.exe",
-     "version": "v1.14.9",
+     "url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.10/SFW-1.14.10-x64.exe",
+     "name": "SFW-1.14.10-x64.exe",
+     "version": "v1.14.10",
      "prerelease": false,
-     "size": 115598856,
-     "published": "2026-12-11T00:53:01Z"
+     "size": 132424008,
+     "published": "2026-12-18T08:28:58Z"
     },
     {
      "platform": "windows",
@@ -1168,12 +1168,12 @@
      "format": "portable",
      "kind": "file",
      "store": "",
-     "url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.9/sing-box-1.14.9-windows-amd64-legacy-windows-7.zip",
-     "name": "sing-box-1.14.9-windows-amd64-legacy-windows-7.zip",
-     "version": "v1.14.9",
+     "url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.10/sing-box-1.14.10-windows-amd64-legacy-windows-7.zip",
+     "name": "sing-box-1.14.10-windows-amd64-legacy-windows-7.zip",
+     "version": "v1.14.10",
      "prerelease": false,
-     "size": 27183811,
-     "published": "2026-12-11T00:53:01Z"
+     "size": 25422584,
+     "published": "2026-12-18T08:28:58Z"
     },
     {
      "platform": "windows",
@@ -1194,12 +1194,12 @@
      "format": "pkg",
      "kind": "file",
      "store": "",
-     "url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.9/SFM-1.14.9-Apple.pkg",
-     "name": "SFM-1.14.9-Apple.pkg",
-     "version": "v1.14.9",
+     "url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.10/SFM-1.14.10-Apple.pkg",
+     "name": "SFM-1.14.10-Apple.pkg",
+     "version": "v1.14.10",
      "prerelease": false,
-     "size": 48719854,
-     "published": "2026-12-11T00:53:01Z"
+     "size": 48769086,
+     "published": "2026-12-18T08:28:58Z"
     },
     {
      "platform": "macos",
@@ -1207,12 +1207,12 @@
      "format": "zip",
      "kind": "file",
      "store": "",
-     "url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.9/sing-box-1.14.9-darwin-arm64.tar.gz",
-     "name": "sing-box-1.14.9-darwin-arm64.tar.gz",
-     "version": "v1.14.9",
+     "url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.10/sing-box-1.14.10-darwin-arm64.tar.gz",
+     "name": "sing-box-1.14.10-darwin-arm64.tar.gz",
+     "version": "v1.14.10",
      "prerelease": false,
-     "size": 29489461,
-     "published": "2026-12-11T00:53:01Z"
+     "size": 27799682,
+     "published": "2026-12-18T08:28:58Z"
     },
     {
      "platform": "macos",
@@ -1220,12 +1220,12 @@
      "format": "pkg",
      "kind": "file",
      "store": "",
-     "url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.9/SFM-1.14.9-Universal.pkg",
-     "name": "SFM-1.14.9-Universal.pkg",
-     "version": "v1.14.9",
+     "url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.10/SFM-1.14.10-Universal.pkg",
+     "name": "SFM-1.14.10-Universal.pkg",
+     "version": "v1.14.10",
      "prerelease": false,
-     "size": 104664074,
-     "published": "2026-12-11T00:53:01Z"
+     "size": 104656365,
+     "published": "2026-12-18T08:28:58Z"
     },
     {
      "platform": "macos",
@@ -1233,12 +1233,12 @@
      "format": "pkg",
      "kind": "file",
      "store": "",
-     "url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.9/SFM-1.14.9-Intel.pkg",
-     "name": "SFM-1.14.9-Intel.pkg",
-     "version": "v1.14.9",
+     "url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.10/SFM-1.14.10-Intel.pkg",
+     "name": "SFM-1.14.10-Intel.pkg",
+     "version": "v1.14.10",
      "prerelease": false,
-     "size": 57309773,
-     "published": "2026-12-11T00:53:01Z"
+     "size": 57472154,
+     "published": "2026-12-18T08:28:58Z"
     },
     {
      "platform": "macos",
@@ -1246,12 +1246,12 @@
      "format": "zip",
      "kind": "file",
      "store": "",
-     "url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.9/sing-box-1.14.9-darwin-amd64-legacy-macos-10.13.tar.gz",
-     "name": "sing-box-1.14.9-darwin-amd64-legacy-macos-10.13.tar.gz",
-     "version": "v1.14.9",
+     "url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.10/sing-box-1.14.10-darwin-amd64-legacy-macos-10.13.tar.gz",
+     "name": "sing-box-1.14.10-darwin-amd64-legacy-macos-10.13.tar.gz",
+     "version": "v1.14.10",
      "prerelease": false,
-     "size": 26320477,
-     "published": "2026-12-11T00:53:01Z"
+     "size": 24587168,
+     "published": "2026-12-18T08:28:58Z"
     },
     {
      "platform": "linux",
@@ -1259,12 +1259,12 @@
      "format": "archive",
      "kind": "file",
      "store": "",
-     "url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.9/sing-box-1.14.9-linux-386-glibc.tar.gz",
-     "name": "sing-box-1.14.9-linux-386-glibc.tar.gz",
-     "version": "v1.14.9",
+     "url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.10/sing-box-1.14.10-linux-386-glibc.tar.gz",
+     "name": "sing-box-1.14.10-linux-386-glibc.tar.gz",
+     "version": "v1.14.10",
      "prerelease": false,
-     "size": 31571823,
-     "published": "2026-12-11T00:53:01Z"
+     "size": 29973881,
+     "published": "2026-12-18T08:28:58Z"
     },
     {
      "platform": "linux",
@@ -1272,12 +1272,12 @@
      "format": "deb",
      "kind": "file",
      "store": "",
-     "url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.9/sing-box_1.14.9_linux_armel.deb",
-     "name": "sing-box_1.14.9_linux_armel.deb",
-     "version": "v1.14.9",
+     "url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.10/sing-box_1.14.10_linux_armel.deb",
+     "name": "sing-box_1.14.10_linux_armel.deb",
+     "version": "v1.14.10",
      "prerelease": false,
-     "size": 25348622,
-     "published": "2026-12-11T00:53:01Z"
+     "size": 23820274,
+     "published": "2026-12-18T08:28:58Z"
     },
     {
      "platform": "linux",
@@ -1285,12 +1285,12 @@
      "format": "rpm",
      "kind": "file",
      "store": "",
-     "url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.9/sing-box_1.14.9_linux_loongarch64.rpm",
-     "name": "sing-box_1.14.9_linux_loongarch64.rpm",
-     "version": "v1.14.9",
+     "url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.10/sing-box_1.14.10_linux_loongarch64.rpm",
+     "name": "sing-box_1.14.10_linux_loongarch64.rpm",
+     "version": "v1.14.10",
      "prerelease": false,
-     "size": 31515739,
-     "published": "2026-12-11T00:53:01Z"
+     "size": 29815209,
+     "published": "2026-12-18T08:28:58Z"
     },
     {
      "platform": "linux",
@@ -1298,12 +1298,12 @@
      "format": "deb",
      "kind": "file",
      "store": "",
-     "url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.9/SFI-1.14.9-iphoneos-arm64.deb",
-     "name": "SFI-1.14.9-iphoneos-arm64.deb",
-     "version": "v1.14.9",
+     "url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.10/SFI-1.14.10-iphoneos-arm64.deb",
+     "name": "SFI-1.14.10-iphoneos-arm64.deb",
+     "version": "v1.14.10",
      "prerelease": false,
-     "size": 30427396,
-     "published": "2026-12-11T00:53:01Z"
+     "size": 30513056,
+     "published": "2026-12-18T08:28:58Z"
     },
     {
      "platform": "linux",
@@ -1311,12 +1311,12 @@
      "format": "rpm",
      "kind": "file",
      "store": "",
-     "url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.9/SFL-1.14.9-aarch64.rpm",
-     "name": "SFL-1.14.9-aarch64.rpm",
-     "version": "v1.14.9",
+     "url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.10/SFL-1.14.10-aarch64.rpm",
+     "name": "SFL-1.14.10-aarch64.rpm",
+     "version": "v1.14.10",
      "prerelease": false,
-     "size": 104685737,
-     "published": "2026-12-11T00:53:01Z"
+     "size": 110959121,
+     "published": "2026-12-18T08:28:58Z"
     },
     {
      "platform": "linux",
@@ -1324,38 +1324,12 @@
      "format": "archive",
      "kind": "file",
      "store": "",
-     "url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.9/sing-box-1.14.9-linux-arm64-glibc.tar.gz",
-     "name": "sing-box-1.14.9-linux-arm64-glibc.tar.gz",
-     "version": "v1.14.9",
+     "url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.10/sing-box-1.14.10-linux-arm64-glibc.tar.gz",
+     "name": "sing-box-1.14.10-linux-arm64-glibc.tar.gz",
+     "version": "v1.14.10",
      "prerelease": false,
-     "size": 30077698,
-     "published": "2026-12-11T00:53:01Z"
-    },
-    {
-     "platform": "linux",
-     "arch": "armv7",
-     "format": "deb",
-     "kind": "file",
-     "store": "",
-     "url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.9/SFL-1.14.9-armv7l.deb",
-     "name": "SFL-1.14.9-armv7l.deb",
-     "version": "v1.14.9",
-     "prerelease": false,
-     "size": 109624550,
-     "published": "2026-12-11T00:53:01Z"
-    },
-    {
-     "platform": "linux",
-     "arch": "armv7",
-     "format": "rpm",
-     "kind": "file",
-     "store": "",
-     "url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.9/SFL-1.14.9-armv7l.rpm",
-     "name": "SFL-1.14.9-armv7l.rpm",
-     "version": "v1.14.9",
-     "prerelease": false,
-     "size": 109638177,
-     "published": "2026-12-11T00:53:01Z"
+     "size": 28477979,
+     "published": "2026-12-18T08:28:58Z"
     },
     {
      "platform": "linux",
@@ -1363,12 +1337,38 @@
      "format": "archive",
      "kind": "file",
      "store": "",
-     "url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.9/sing-box-1.14.9-linux-armv6.tar.gz",
-     "name": "sing-box-1.14.9-linux-armv6.tar.gz",
-     "version": "v1.14.9",
+     "url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.10/sing-box-1.14.10-linux-armv6.tar.gz",
+     "name": "sing-box-1.14.10-linux-armv6.tar.gz",
+     "version": "v1.14.10",
      "prerelease": false,
-     "size": 25539373,
-     "published": "2026-12-11T00:53:01Z"
+     "size": 23996035,
+     "published": "2026-12-18T08:28:58Z"
+    },
+    {
+     "platform": "linux",
+     "arch": "armv7",
+     "format": "deb",
+     "kind": "file",
+     "store": "",
+     "url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.10/sing-box_1.14.10_linux_armhf.deb",
+     "name": "sing-box_1.14.10_linux_armhf.deb",
+     "version": "v1.14.10",
+     "prerelease": false,
+     "size": 28525214,
+     "published": "2026-12-18T08:28:58Z"
+    },
+    {
+     "platform": "linux",
+     "arch": "armv7",
+     "format": "rpm",
+     "kind": "file",
+     "store": "",
+     "url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.10/sing-box_1.14.10_linux_armv6hl.rpm",
+     "name": "sing-box_1.14.10_linux_armv6hl.rpm",
+     "version": "v1.14.10",
+     "prerelease": false,
+     "size": 23760361,
+     "published": "2026-12-18T08:28:58Z"
     },
     {
      "platform": "linux",
@@ -1376,12 +1376,12 @@
      "format": "deb",
      "kind": "file",
      "store": "",
-     "url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.9/SFL-1.14.9-amd64.deb",
-     "name": "SFL-1.14.9-amd64.deb",
-     "version": "v1.14.9",
+     "url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.10/SFL-1.14.10-amd64.deb",
+     "name": "SFL-1.14.10-amd64.deb",
+     "version": "v1.14.10",
      "prerelease": false,
-     "size": 113092094,
-     "published": "2026-12-11T00:53:01Z"
+     "size": 119288134,
+     "published": "2026-12-18T08:28:58Z"
     },
     {
      "platform": "linux",
@@ -1389,12 +1389,12 @@
      "format": "rpm",
      "kind": "file",
      "store": "",
-     "url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.9/SFL-1.14.9-x86_64.rpm",
-     "name": "SFL-1.14.9-x86_64.rpm",
-     "version": "v1.14.9",
+     "url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.10/SFL-1.14.10-x86_64.rpm",
+     "name": "SFL-1.14.10-x86_64.rpm",
+     "version": "v1.14.10",
      "prerelease": false,
-     "size": 113064345,
-     "published": "2026-12-11T00:53:01Z"
+     "size": 119285165,
+     "published": "2026-12-18T08:28:58Z"
     },
     {
      "platform": "linux",
@@ -1402,12 +1402,12 @@
      "format": "archive",
      "kind": "file",
      "store": "",
-     "url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.9/sing-box-1.14.9-linux-amd64-glibc.tar.gz",
-     "name": "sing-box-1.14.9-linux-amd64-glibc.tar.gz",
-     "version": "v1.14.9",
+     "url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.10/sing-box-1.14.10-linux-amd64-glibc.tar.gz",
+     "name": "sing-box-1.14.10-linux-amd64-glibc.tar.gz",
+     "version": "v1.14.10",
      "prerelease": false,
-     "size": 32917425,
-     "published": "2026-12-11T00:53:01Z"
+     "size": 31188608,
+     "published": "2026-12-18T08:28:58Z"
     },
     {
      "platform": "linux",
@@ -1415,12 +1415,12 @@
      "format": "deb",
      "kind": "file",
      "store": "",
-     "url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.9/sing-box_1.14.9_linux_i386.deb",
-     "name": "sing-box_1.14.9_linux_i386.deb",
-     "version": "v1.14.9",
+     "url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.10/sing-box_1.14.10_linux_i386.deb",
+     "name": "sing-box_1.14.10_linux_i386.deb",
+     "version": "v1.14.10",
      "prerelease": false,
-     "size": 31364398,
-     "published": "2026-12-11T00:53:01Z"
+     "size": 29787622,
+     "published": "2026-12-18T08:28:58Z"
     },
     {
      "platform": "linux",
@@ -1428,12 +1428,12 @@
      "format": "rpm",
      "kind": "file",
      "store": "",
-     "url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.9/sing-box_1.14.9_linux_i386.rpm",
-     "name": "sing-box_1.14.9_linux_i386.rpm",
-     "version": "v1.14.9",
+     "url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.10/sing-box_1.14.10_linux_i386.rpm",
+     "name": "sing-box_1.14.10_linux_i386.rpm",
+     "version": "v1.14.10",
      "prerelease": false,
-     "size": 31286989,
-     "published": "2026-12-11T00:53:01Z"
+     "size": 29706082,
+     "published": "2026-12-18T08:28:58Z"
     }
    ]
   },
