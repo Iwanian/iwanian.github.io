@@ -1,5 +1,5 @@
 {
- "t": "2026-12-20T23:53:24.891Z",
+ "t": "2026-12-22T21:00:11.638Z",
  "links": {
   "https://github.com/hiddify/hiddify-app/releases": [
    {
@@ -62299,7 +62299,7 @@
     "name": "DefyxVPN-Android-arm64-v8a.apk",
     "size": 102514717,
     "tag": "v6.6.2",
-    "pre": true,
+    "pre": false,
     "date": "2026-12-20T08:43:05Z"
    },
    {
@@ -62313,7 +62313,7 @@
     "name": "DefyxVPN-Android-armeabi-v7a.apk",
     "size": 96836847,
     "tag": "v6.6.2",
-    "pre": true,
+    "pre": false,
     "date": "2026-12-20T08:43:05Z"
    },
    {
@@ -62327,7 +62327,7 @@
     "name": "DefyxVPN-Android-universal.apk",
     "size": 291349600,
     "tag": "v6.6.2",
-    "pre": true,
+    "pre": false,
     "date": "2026-12-20T08:43:05Z"
    },
    {
@@ -62341,7 +62341,7 @@
     "name": "DefyxVPN-Android-x86_64.apk",
     "size": 108584642,
     "tag": "v6.6.2",
-    "pre": true,
+    "pre": false,
     "date": "2026-12-20T08:43:05Z"
    },
    {
@@ -62355,7 +62355,7 @@
     "name": "DefyxVPN-Linux.AppImage",
     "size": 49015288,
     "tag": "v6.6.2",
-    "pre": true,
+    "pre": false,
     "date": "2026-12-20T08:43:05Z"
    },
    {
@@ -62369,7 +62369,7 @@
     "name": "DefyxVPN-Linux.deb",
     "size": 54543416,
     "tag": "v6.6.2",
-    "pre": true,
+    "pre": false,
     "date": "2026-12-20T08:43:05Z"
    },
    {
@@ -62383,7 +62383,7 @@
     "name": "DefyxVPN-Linux.rpm",
     "size": 68853539,
     "tag": "v6.6.2",
-    "pre": true,
+    "pre": false,
     "date": "2026-12-20T08:43:05Z"
    },
    {
@@ -62397,7 +62397,7 @@
     "name": "DefyxVPN-Windows-Installer-x64.exe",
     "size": 50558307,
     "tag": "v6.6.2",
-    "pre": true,
+    "pre": false,
     "date": "2026-12-20T08:43:05Z"
    },
    {
@@ -62411,7 +62411,7 @@
     "name": "DefyxVPN-Windows-Portable-x64.zip",
     "size": 43384473,
     "tag": "v6.6.2",
-    "pre": true,
+    "pre": false,
     "date": "2026-12-20T08:43:05Z"
    },
    {

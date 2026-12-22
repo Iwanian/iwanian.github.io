@@ -1,7 +1,16 @@
 {
- "generated": "2026-12-18T13:56:14.537Z",
- "seq": 208,
+ "generated": "2026-12-22T21:00:11.638Z",
+ "seq": 209,
  "updates": [
+  {
+   "app": "a5vuzzw",
+   "name": "DEFYX VPN",
+   "type": "update",
+   "version": "v6.6.2",
+   "previous": "v6.2.1",
+   "t": "2026-12-22T21:00:11.638Z",
+   "id": 209
+  },
   {
    "app": "singbox",
    "name": "sing-box",
@@ -892,15 +901,6 @@
    "previous": "2.3.11",
    "t": "2026-10-18T09:09:06.098Z",
    "id": 110
-  },
-  {
-   "app": "a7lmtvl",
-   "name": "WHITE DNS",
-   "type": "update",
-   "version": "1.6.7-beta2",
-   "previous": "1.6.6",
-   "t": "2026-10-18T09:09:06.098Z",
-   "id": 109
   }
  ]
 }
