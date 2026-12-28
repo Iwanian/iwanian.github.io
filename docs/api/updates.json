@@ -1,7 +1,25 @@
 {
- "generated": "2026-12-28T11:10:58.451Z",
- "seq": 213,
+ "generated": "2026-12-28T21:30:32.908Z",
+ "seq": 215,
  "updates": [
+  {
+   "app": "aciritu",
+   "name": "SHIROKHORSHID",
+   "type": "update",
+   "version": "v2026.12.28-9a55795",
+   "previous": "v2026.10.14-2c71930",
+   "t": "2026-12-28T21:30:32.908Z",
+   "id": 215
+  },
+  {
+   "app": "singbox",
+   "name": "sing-box",
+   "type": "update",
+   "version": "v1.14.12",
+   "previous": "v1.14.11",
+   "t": "2026-12-28T21:30:32.908Z",
+   "id": 214
+  },
   {
    "app": "a5vuzzw",
    "name": "DEFYX VPN",
@@ -883,24 +901,6 @@
    "previous": "v10.0.3-beta-8",
    "t": "2026-10-20T06:05:05.312Z",
    "id": 116
-  },
-  {
-   "app": "ab128fb",
-   "name": "LANTERN",
-   "type": "update",
-   "version": "v10.0.3-beta-8",
-   "previous": "v10.0.3-beta-6",
-   "t": "2026-10-19T18:54:23.372Z",
-   "id": 115
-  },
-  {
-   "app": "a5vuzzw",
-   "name": "DEFYX VPN",
-   "type": "update",
-   "version": "v5.12.5",
-   "previous": "v5.12.4",
-   "t": "2026-10-19T18:54:23.372Z",
-   "id": 114
   }
  ]
 }
