@@ -1,7 +1,16 @@
 {
- "generated": "2026-12-31T16:43:07.532Z",
- "seq": 216,
+ "generated": "2027-01-01T02:44:58.715Z",
+ "seq": 217,
  "updates": [
+  {
+   "app": "hiddify",
+   "name": "Hiddify",
+   "type": "update",
+   "version": "v6.4.0",
+   "previous": "v5.9.15",
+   "t": "2027-01-01T02:44:58.715Z",
+   "id": 217
+  },
   {
    "app": "singbox",
    "name": "sing-box",
@@ -892,15 +901,6 @@
    "previous": "2.3.12",
    "t": "2026-10-22T05:32:43.223Z",
    "id": 118
-  },
-  {
-   "app": "a7lmtvl",
-   "name": "WHITE DNS",
-   "type": "update",
-   "version": "1.6.9",
-   "previous": "1.6.8",
-   "t": "2026-10-22T05:32:43.223Z",
-   "id": 117
   }
  ]
 }
