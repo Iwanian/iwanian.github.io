@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-01T02:44:58.715Z",
+ "generated": "2027-01-02T03:41:01.449Z",
  "site": "https://iwanian.github.io/",
  "count": 25,
  "apps": [
@@ -19,8 +19,8 @@
     "پروفایل را انتخاب و دکمهٔ اتصال را بزنید.",
     "اگر وصل نشد، حالت اتصال (پراکسی یا VPN) را عوض کنید."
    ],
-   "version": "v6.4.0",
-   "published": "2026-12-31T23:39:21Z",
+   "version": "v6.5.0",
+   "published": "2027-01-02T00:17:35Z",
    "downloads": [
     {
      "platform": "android",
@@ -28,12 +28,12 @@
      "format": "apk",
      "kind": "file",
      "store": "",
-     "url": "https://github.com/hiddify/hiddify-app/releases/download/v6.4.0/Hiddify-Android-arm7.apk",
+     "url": "https://github.com/hiddify/hiddify-app/releases/download/v6.5.0/Hiddify-Android-arm7.apk",
      "name": "Hiddify-Android-arm7.apk",
-     "version": "v6.4.0",
+     "version": "v6.5.0",
      "prerelease": false,
-     "size": 70055060,
-     "published": "2026-12-31T23:39:21Z"
+     "size": 70559772,
+     "published": "2027-01-02T00:17:35Z"
     },
     {
      "platform": "android",
@@ -54,12 +54,12 @@
      "format": "apk",
      "kind": "file",
      "store": "",
-     "url": "https://github.com/hiddify/hiddify-app/releases/download/v6.4.0/Hiddify-Android-arm64.apk",
+     "url": "https://github.com/hiddify/hiddify-app/releases/download/v6.5.0/Hiddify-Android-arm64.apk",
      "name": "Hiddify-Android-arm64.apk",
-     "version": "v6.4.0",
+     "version": "v6.5.0",
      "prerelease": false,
-     "size": 68624564,
-     "published": "2026-12-31T23:39:21Z"
+     "size": 69075544,
+     "published": "2027-01-02T00:17:35Z"
     },
     {
      "platform": "android",
@@ -67,12 +67,12 @@
      "format": "apk",
      "kind": "file",
      "store": "",
-     "url": "https://github.com/hiddify/hiddify-app/releases/download/v6.4.0/Hiddify-Android-universal.apk",
+     "url": "https://github.com/hiddify/hiddify-app/releases/download/v6.5.0/Hiddify-Android-universal.apk",
      "name": "Hiddify-Android-universal.apk",
-     "version": "v6.4.0",
+     "version": "v6.5.0",
      "prerelease": false,
-     "size": 192368318,
-     "published": "2026-12-31T23:39:21Z"
+     "size": 193801258,
+     "published": "2027-01-02T00:17:35Z"
     },
     {
      "platform": "android",
@@ -80,12 +80,12 @@
      "format": "apk",
      "kind": "file",
      "store": "",
-     "url": "https://github.com/hiddify/hiddify-app/releases/download/v6.4.0/Hiddify-Android-x86_64.apk",
+     "url": "https://github.com/hiddify/hiddify-app/releases/download/v6.5.0/Hiddify-Android-x86_64.apk",
      "name": "Hiddify-Android-x86_64.apk",
-     "version": "v6.4.0",
+     "version": "v6.5.0",
      "prerelease": false,
-     "size": 72049970,
-     "published": "2026-12-31T23:39:21Z"
+     "size": 72529214,
+     "published": "2027-01-02T00:17:35Z"
     },
     {
      "platform": "ios",
@@ -93,12 +93,12 @@
      "format": "ipa",
      "kind": "file",
      "store": "",
-     "url": "https://github.com/hiddify/hiddify-app/releases/download/v6.4.0/Hiddify-iOS.ipa",
+     "url": "https://github.com/hiddify/hiddify-app/releases/download/v6.5.0/Hiddify-iOS.ipa",
      "name": "Hiddify-iOS.ipa",
-     "version": "v6.4.0",
+     "version": "v6.5.0",
      "prerelease": false,
-     "size": 129194803,
-     "published": "2026-12-31T23:39:21Z"
+     "size": 130091043,
+     "published": "2027-01-02T00:17:35Z"
     },
     {
      "platform": "ios",
@@ -119,12 +119,12 @@
      "format": "portable",
      "kind": "file",
      "store": "",
-     "url": "https://github.com/hiddify/hiddify-app/releases/download/v6.4.0/Hiddify-Windows-Portable-x64.zip",
+     "url": "https://github.com/hiddify/hiddify-app/releases/download/v6.5.0/Hiddify-Windows-Portable-x64.zip",
      "name": "Hiddify-Windows-Portable-x64.zip",
-     "version": "v6.4.0",
+     "version": "v6.5.0",
      "prerelease": false,
-     "size": 72763931,
-     "published": "2026-12-31T23:39:21Z"
+     "size": 73260962,
+     "published": "2027-01-02T00:17:35Z"
     },
     {
      "platform": "windows",
@@ -132,12 +132,12 @@
      "format": "installer",
      "kind": "file",
      "store": "",
-     "url": "https://github.com/hiddify/hiddify-app/releases/download/v6.4.0/Hiddify-Windows-Setup-x64.exe",
+     "url": "https://github.com/hiddify/hiddify-app/releases/download/v6.5.0/Hiddify-Windows-Setup-x64.exe",
      "name": "Hiddify-Windows-Setup-x64.exe",
-     "version": "v6.4.0",
+     "version": "v6.5.0",
      "prerelease": false,
-     "size": 54793704,
-     "published": "2026-12-31T23:39:21Z"
+     "size": 55129304,
+     "published": "2027-01-02T00:17:35Z"
     },
     {
      "platform": "macos",
@@ -145,12 +145,12 @@
      "format": "pkg",
      "kind": "file",
      "store": "",
-     "url": "https://github.com/hiddify/hiddify-app/releases/download/v6.4.0/Hiddify-MacOS-Installer.pkg",
+     "url": "https://github.com/hiddify/hiddify-app/releases/download/v6.5.0/Hiddify-MacOS-Installer.pkg",
      "name": "Hiddify-MacOS-Installer.pkg",
-     "version": "v6.4.0",
+     "version": "v6.5.0",
      "prerelease": false,
-     "size": 139302137,
-     "published": "2026-12-31T23:39:21Z"
+     "size": 140284223,
+     "published": "2027-01-02T00:17:35Z"
     },
     {
      "platform": "macos",
@@ -158,12 +158,12 @@
      "format": "dmg",
      "kind": "file",
      "store": "",
-     "url": "https://github.com/hiddify/hiddify-app/releases/download/v6.4.0/Hiddify-MacOS.dmg",
+     "url": "https://github.com/hiddify/hiddify-app/releases/download/v6.5.0/Hiddify-MacOS.dmg",
      "name": "Hiddify-MacOS.dmg",
-     "version": "v6.4.0",
+     "version": "v6.5.0",
      "prerelease": false,
-     "size": 138736918,
-     "published": "2026-12-31T23:39:21Z"
+     "size": 139708650,
+     "published": "2027-01-02T00:17:35Z"
     },
     {
      "platform": "linux",
@@ -171,12 +171,12 @@
      "format": "deb",
      "kind": "file",
      "store": "",
-     "url": "https://github.com/hiddify/hiddify-app/releases/download/v6.4.0/Hiddify-Debian-arm64.deb",
+     "url": "https://github.com/hiddify/hiddify-app/releases/download/v6.5.0/Hiddify-Debian-arm64.deb",
      "name": "Hiddify-Debian-arm64.deb",
-     "version": "v6.4.0",
+     "version": "v6.5.0",
      "prerelease": false,
-     "size": 52724924,
-     "published": "2026-12-31T23:39:21Z"
+     "size": 53091106,
+     "published": "2027-01-02T00:17:35Z"
     },
     {
      "platform": "linux",
@@ -184,12 +184,12 @@
      "format": "appimage",
      "kind": "file",
      "store": "",
-     "url": "https://github.com/hiddify/hiddify-app/releases/download/v6.4.0/Hiddify-Linux-arm64.AppImage",
+     "url": "https://github.com/hiddify/hiddify-app/releases/download/v6.5.0/Hiddify-Linux-arm64.AppImage",
      "name": "Hiddify-Linux-arm64.AppImage",
-     "version": "v6.4.0",
+     "version": "v6.5.0",
      "prerelease": false,
-     "size": 69339656,
-     "published": "2026-12-31T23:39:21Z"
+     "size": 69794312,
+     "published": "2027-01-02T00:17:35Z"
     },
     {
      "platform": "linux",
@@ -197,12 +197,12 @@
      "format": "archive",
      "kind": "file",
      "store": "",
-     "url": "https://github.com/hiddify/hiddify-app/releases/download/v6.4.0/Hiddify-Linux-arm64.AppImage.tar.gz",
+     "url": "https://github.com/hiddify/hiddify-app/releases/download/v6.5.0/Hiddify-Linux-arm64.AppImage.tar.gz",
      "name": "Hiddify-Linux-arm64.AppImage.tar.gz",
-     "version": "v6.4.0",
+     "version": "v6.5.0",
      "prerelease": false,
-     "size": 68748644,
-     "published": "2026-12-31T23:39:21Z"
+     "size": 69192550,
+     "published": "2027-01-02T00:17:35Z"
     },
     {
      "platform": "linux",
@@ -210,12 +210,12 @@
      "format": "rpm",
      "kind": "file",
      "store": "",
-     "url": "https://github.com/hiddify/hiddify-app/releases/download/v6.4.0/Hiddify-rpm-arm64.rpm",
+     "url": "https://github.com/hiddify/hiddify-app/releases/download/v6.5.0/Hiddify-rpm-arm64.rpm",
      "name": "Hiddify-rpm-arm64.rpm",
-     "version": "v6.4.0",
+     "version": "v6.5.0",
      "prerelease": false,
-     "size": 68410986,
-     "published": "2026-12-31T23:39:21Z"
+     "size": 68878560,
+     "published": "2027-01-02T00:17:35Z"
     },
     {
      "platform": "linux",
@@ -223,12 +223,12 @@
      "format": "deb",
      "kind": "file",
      "store": "",
-     "url": "https://github.com/hiddify/hiddify-app/releases/download/v6.4.0/Hiddify-Debian-x64.deb",
+     "url": "https://github.com/hiddify/hiddify-app/releases/download/v6.5.0/Hiddify-Debian-x64.deb",
      "name": "Hiddify-Debian-x64.deb",
-     "version": "v6.4.0",
+     "version": "v6.5.0",
      "prerelease": false,
-     "size": 55910926,
-     "published": "2026-12-31T23:39:21Z"
+     "size": 56329506,
+     "published": "2027-01-02T00:17:35Z"
     },
     {
      "platform": "linux",
@@ -236,12 +236,12 @@
      "format": "appimage",
      "kind": "file",
      "store": "",
-     "url": "https://github.com/hiddify/hiddify-app/releases/download/v6.4.0/Hiddify-Linux-x64.AppImage",
+     "url": "https://github.com/hiddify/hiddify-app/releases/download/v6.5.0/Hiddify-Linux-x64.AppImage",
      "name": "Hiddify-Linux-x64.AppImage",
-     "version": "v6.4.0",
+     "version": "v6.5.0",
      "prerelease": false,
-     "size": 74164728,
-     "published": "2026-12-31T23:39:21Z"
+     "size": 74631672,
+     "published": "2027-01-02T00:17:35Z"
     },
     {
      "platform": "linux",
@@ -249,12 +249,12 @@
      "format": "archive",
      "kind": "file",
      "store": "",
-     "url": "https://github.com/hiddify/hiddify-app/releases/download/v6.4.0/Hiddify-Linux-x64.AppImage.tar.gz",
+     "url": "https://github.com/hiddify/hiddify-app/releases/download/v6.5.0/Hiddify-Linux-x64.AppImage.tar.gz",
      "name": "Hiddify-Linux-x64.AppImage.tar.gz",
-     "version": "v6.4.0",
+     "version": "v6.5.0",
      "prerelease": false,
-     "size": 73569795,
-     "published": "2026-12-31T23:39:21Z"
+     "size": 74034636,
+     "published": "2027-01-02T00:17:35Z"
     },
     {
      "platform": "linux",
@@ -262,12 +262,12 @@
      "format": "rpm",
      "kind": "file",
      "store": "",
-     "url": "https://github.com/hiddify/hiddify-app/releases/download/v6.4.0/Hiddify-rpm-x64.rpm",
+     "url": "https://github.com/hiddify/hiddify-app/releases/download/v6.5.0/Hiddify-rpm-x64.rpm",
      "name": "Hiddify-rpm-x64.rpm",
-     "version": "v6.4.0",
+     "version": "v6.5.0",
      "prerelease": false,
-     "size": 71719488,
-     "published": "2026-12-31T23:39:21Z"
+     "size": 72213805,
+     "published": "2027-01-02T00:17:35Z"
     }
    ]
   },
