@@ -1,7 +1,16 @@
 {
- "generated": "2027-01-02T03:41:01.449Z",
- "seq": 218,
+ "generated": "2027-01-02T10:51:42.215Z",
+ "seq": 219,
  "updates": [
+  {
+   "app": "a5vuzzw",
+   "name": "DEFYX VPN",
+   "type": "update",
+   "version": "v6.12.0",
+   "previous": "v6.9.2",
+   "t": "2027-01-02T10:51:42.215Z",
+   "id": 219
+  },
   {
    "app": "hiddify",
    "name": "Hiddify",
@@ -892,15 +901,6 @@
    "previous": "1.6.10-beta1",
    "t": "2026-10-22T19:25:09.766Z",
    "id": 120
-  },
-  {
-   "app": "a7lmtvl",
-   "name": "WHITE DNS",
-   "type": "update",
-   "version": "1.6.10-beta1",
-   "previous": "1.6.9",
-   "t": "2026-10-22T15:34:12.010Z",
-   "id": 119
   }
  ]
 }

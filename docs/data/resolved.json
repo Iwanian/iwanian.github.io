@@ -1,5 +1,5 @@
 {
- "t": "2027-01-02T03:41:01.449Z",
+ "t": "2027-01-02T10:51:42.215Z",
  "links": {
   "https://github.com/hiddify/hiddify-app/releases": [
    {
@@ -501,7 +501,7 @@
     "fmt": "installer",
     "href": "https://github.com/hiddify/hiddify-app/releases/download/v6.5.0/Hiddify-Windows-Setup-x64.Msix",
     "name": "Hiddify-Windows-Setup-x64.Msix",
-    "size": 78103419,
+    "size": 78111034,
     "tag": "v6.5.0",
     "pre": false,
     "date": "2027-01-02T00:17:35Z"
@@ -62397,7 +62397,7 @@
     "name": "DefyxVPN-Android-arm64-v8a.apk",
     "size": 104405538,
     "tag": "v6.12.0",
-    "pre": true,
+    "pre": false,
     "date": "2027-01-02T00:27:10Z"
    },
    {
@@ -62411,7 +62411,7 @@
     "name": "DefyxVPN-Android-armeabi-v7a.apk",
     "size": 99144952,
     "tag": "v6.12.0",
-    "pre": true,
+    "pre": false,
     "date": "2027-01-02T00:27:10Z"
    },
    {
@@ -62425,7 +62425,7 @@
     "name": "DefyxVPN-Android-universal.apk",
     "size": 297625665,
     "tag": "v6.12.0",
-    "pre": true,
+    "pre": false,
     "date": "2027-01-02T00:27:10Z"
    },
    {
@@ -62439,7 +62439,7 @@
     "name": "DefyxVPN-Android-x86_64.apk",
     "size": 110731943,
     "tag": "v6.12.0",
-    "pre": true,
+    "pre": false,
     "date": "2027-01-02T00:27:10Z"
    },
    {
@@ -62453,7 +62453,7 @@
     "name": "DefyxVPN-Linux.AppImage",
     "size": 50113016,
     "tag": "v6.12.0",
-    "pre": true,
+    "pre": false,
     "date": "2027-01-02T00:27:10Z"
    },
    {
@@ -62467,7 +62467,7 @@
     "name": "DefyxVPN-Linux.deb",
     "size": 56115904,
     "tag": "v6.12.0",
-    "pre": true,
+    "pre": false,
     "date": "2027-01-02T00:27:10Z"
    },
    {
@@ -62481,7 +62481,7 @@
     "name": "DefyxVPN-Linux.rpm",
     "size": 70813323,
     "tag": "v6.12.0",
-    "pre": true,
+    "pre": false,
     "date": "2027-01-02T00:27:10Z"
    },
    {
@@ -62495,7 +62495,7 @@
     "name": "DefyxVPN-Windows-Installer-x64.exe",
     "size": 51510828,
     "tag": "v6.12.0",
-    "pre": true,
+    "pre": false,
     "date": "2027-01-02T00:27:10Z"
    },
    {
@@ -62509,7 +62509,7 @@
     "name": "DefyxVPN-Windows-Portable-x64.zip",
     "size": 44530845,
     "tag": "v6.12.0",
-    "pre": true,
+    "pre": false,
     "date": "2027-01-02T00:27:10Z"
    },
    {

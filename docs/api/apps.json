@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-02T03:41:01.449Z",
+ "generated": "2027-01-02T10:51:42.215Z",
  "site": "https://iwanian.github.io/",
  "count": 25,
  "apps": [
@@ -1941,8 +1941,8 @@
    "homepage": "https://github.com/UnboundTechCo/defyxVPN/",
    "guide_url": "",
    "guide_steps": [],
-   "version": "v6.9.2",
-   "published": "2026-12-27T05:18:00Z",
+   "version": "v6.12.0",
+   "published": "2027-01-02T00:27:10Z",
    "downloads": [
     {
      "platform": "android",
@@ -1963,12 +1963,12 @@
      "format": "apk",
      "kind": "file",
      "store": "",
-     "url": "https://github.com/UnboundTechCo/defyxVPN/releases/download/v6.9.2/DefyxVPN-Android-arm64-v8a.apk",
+     "url": "https://github.com/UnboundTechCo/defyxVPN/releases/download/v6.12.0/DefyxVPN-Android-arm64-v8a.apk",
      "name": "DefyxVPN-Android-arm64-v8a.apk",
-     "version": "v6.9.2",
+     "version": "v6.12.0",
      "prerelease": false,
-     "size": 104218861,
-     "published": "2026-12-27T05:18:00Z"
+     "size": 104405538,
+     "published": "2027-01-02T00:27:10Z"
     },
     {
      "platform": "android",
@@ -1976,12 +1976,12 @@
      "format": "apk",
      "kind": "file",
      "store": "",
-     "url": "https://github.com/UnboundTechCo/defyxVPN/releases/download/v6.9.2/DefyxVPN-Android-armeabi-v7a.apk",
+     "url": "https://github.com/UnboundTechCo/defyxVPN/releases/download/v6.12.0/DefyxVPN-Android-armeabi-v7a.apk",
      "name": "DefyxVPN-Android-armeabi-v7a.apk",
-     "version": "v6.9.2",
+     "version": "v6.12.0",
      "prerelease": false,
-     "size": 98929671,
-     "published": "2026-12-27T05:18:00Z"
+     "size": 99144952,
+     "published": "2027-01-02T00:27:10Z"
     },
     {
      "platform": "android",
@@ -1989,12 +1989,12 @@
      "format": "apk",
      "kind": "file",
      "store": "",
-     "url": "https://github.com/UnboundTechCo/defyxVPN/releases/download/v6.9.2/DefyxVPN-Android-universal.apk",
+     "url": "https://github.com/UnboundTechCo/defyxVPN/releases/download/v6.12.0/DefyxVPN-Android-universal.apk",
      "name": "DefyxVPN-Android-universal.apk",
-     "version": "v6.9.2",
+     "version": "v6.12.0",
      "prerelease": false,
-     "size": 296971184,
-     "published": "2026-12-27T05:18:00Z"
+     "size": 297625665,
+     "published": "2027-01-02T00:27:10Z"
     },
     {
      "platform": "android",
@@ -2002,12 +2002,12 @@
      "format": "apk",
      "kind": "file",
      "store": "",
-     "url": "https://github.com/UnboundTechCo/defyxVPN/releases/download/v6.9.2/DefyxVPN-Android-x86_64.apk",
+     "url": "https://github.com/UnboundTechCo/defyxVPN/releases/download/v6.12.0/DefyxVPN-Android-x86_64.apk",
      "name": "DefyxVPN-Android-x86_64.apk",
-     "version": "v6.9.2",
+     "version": "v6.12.0",
      "prerelease": false,
-     "size": 110470674,
-     "published": "2026-12-27T05:18:00Z"
+     "size": 110731943,
+     "published": "2027-01-02T00:27:10Z"
     },
     {
      "platform": "ios",
@@ -2028,12 +2028,12 @@
      "format": "installer",
      "kind": "file",
      "store": "",
-     "url": "https://github.com/UnboundTechCo/defyxVPN/releases/download/v6.9.2/DefyxVPN-Windows-Installer-x64.exe",
+     "url": "https://github.com/UnboundTechCo/defyxVPN/releases/download/v6.12.0/DefyxVPN-Windows-Installer-x64.exe",
      "name": "DefyxVPN-Windows-Installer-x64.exe",
-     "version": "v6.9.2",
+     "version": "v6.12.0",
      "prerelease": false,
-     "size": 51274962,
-     "published": "2026-12-27T05:18:00Z"
+     "size": 51510828,
+     "published": "2027-01-02T00:27:10Z"
     },
     {
      "platform": "windows",
@@ -2041,12 +2041,12 @@
      "format": "portable",
      "kind": "file",
      "store": "",
-     "url": "https://github.com/UnboundTechCo/defyxVPN/releases/download/v6.9.2/DefyxVPN-Windows-Portable-x64.zip",
+     "url": "https://github.com/UnboundTechCo/defyxVPN/releases/download/v6.12.0/DefyxVPN-Windows-Portable-x64.zip",
      "name": "DefyxVPN-Windows-Portable-x64.zip",
-     "version": "v6.9.2",
+     "version": "v6.12.0",
      "prerelease": false,
-     "size": 44232585,
-     "published": "2026-12-27T05:18:00Z"
+     "size": 44530845,
+     "published": "2027-01-02T00:27:10Z"
     },
     {
      "platform": "linux",
@@ -2054,12 +2054,12 @@
      "format": "appimage",
      "kind": "file",
      "store": "",
-     "url": "https://github.com/UnboundTechCo/defyxVPN/releases/download/v6.9.2/DefyxVPN-Linux.AppImage",
+     "url": "https://github.com/UnboundTechCo/defyxVPN/releases/download/v6.12.0/DefyxVPN-Linux.AppImage",
      "name": "DefyxVPN-Linux.AppImage",
-     "version": "v6.9.2",
+     "version": "v6.12.0",
      "prerelease": false,
-     "size": 49797624,
-     "published": "2026-12-27T05:18:00Z"
+     "size": 50113016,
+     "published": "2027-01-02T00:27:10Z"
     },
     {
      "platform": "linux",
@@ -2067,12 +2067,12 @@
      "format": "deb",
      "kind": "file",
      "store": "",
-     "url": "https://github.com/UnboundTechCo/defyxVPN/releases/download/v6.9.2/DefyxVPN-Linux.deb",
+     "url": "https://github.com/UnboundTechCo/defyxVPN/releases/download/v6.12.0/DefyxVPN-Linux.deb",
      "name": "DefyxVPN-Linux.deb",
-     "version": "v6.9.2",
+     "version": "v6.12.0",
      "prerelease": false,
-     "size": 55651736,
-     "published": "2026-12-27T05:18:00Z"
+     "size": 56115904,
+     "published": "2027-01-02T00:27:10Z"
     },
     {
      "platform": "linux",
@@ -2080,12 +2080,12 @@
      "format": "rpm",
      "kind": "file",
      "store": "",
-     "url": "https://github.com/UnboundTechCo/defyxVPN/releases/download/v6.9.2/DefyxVPN-Linux.rpm",
+     "url": "https://github.com/UnboundTechCo/defyxVPN/releases/download/v6.12.0/DefyxVPN-Linux.rpm",
      "name": "DefyxVPN-Linux.rpm",
-     "version": "v6.9.2",
+     "version": "v6.12.0",
      "prerelease": false,
-     "size": 70279450,
-     "published": "2026-12-27T05:18:00Z"
+     "size": 70813323,
+     "published": "2027-01-02T00:27:10Z"
     }
    ]
   },
